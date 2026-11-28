@@ -676,8 +676,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/icQ18kbk/SodiumTranslations.zip",
-                    "sha1": "c973cee802af897ea24706791903ef57ca7759be",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/FlcDHEv4/SodiumTranslations.zip",
+                    "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1066,8 +1066,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/icQ18kbk/SodiumTranslations.zip",
-                    "sha1": "c973cee802af897ea24706791903ef57ca7759be",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/FlcDHEv4/SodiumTranslations.zip",
+                    "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1608,9 +1608,9 @@
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.0.9.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/aaWGvSGa/polycompose-1.21.11-fabric-3.0.9.jar",
-                    "sha1": "71021f6a0195a4a233ba61d963c6ac309944f418",
+                    "name": "polycompose-1.21.11-fabric-3.0.10.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/MxP2amY7/polycompose-1.21.11-fabric-3.0.10.jar",
+                    "sha1": "b288aac8bea9a71472fa0b1e7a94ff483bd6f1ad",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1622,7 +1622,8 @@
                         "compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
                         "polycompose-1.21.11-fabric-3.0.1.jar",
                         "polycompose-1.21.11-fabric-3.0.2.jar",
-                        "polycompose-1.21.11-fabric-3.0.6.jar"
+                        "polycompose-1.21.11-fabric-3.0.6.jar",
+                        "polycompose-1.21.11-fabric-3.0.9.jar"
                     ]
                 }
             ],
@@ -2202,9 +2203,9 @@
                     ]
                 },
                 {
-                    "name": "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/lQIjpkZc/PlayerAnimationLibMerged-1.2.9%2Bmc.26.3.jar",
-                    "sha1": "15cba53655e1c71b67e6b04a3b2756e012cea0b5",
+                    "name": "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/caGZhbw9/PlayerAnimationLibMerged-1.2.10%2Bmc.26.3.jar",
+                    "sha1": "d578492077b46aa44d68312ee6b8dc9bd18e8b4c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2212,7 +2213,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "PlayerAnimationLibMerged-1.2.8+mc.26.3.jar"
+                        "PlayerAnimationLibMerged-1.2.8+mc.26.3.jar",
+                        "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar"
                     ]
                 },
                 {
@@ -2756,9 +2758,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "vanilla_timber-2.3.1-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/9845/544/vanilla_timber-2.3.1-26.3-fabric.jar",
-                    "sha1": "bc509bfdbd2a8adf73cdf56fe3dec2dda842a813",
+                    "name": "vanilla_timber-2.3.2-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/9871/16/vanilla_timber-2.3.2-26.3-fabric.jar",
+                    "sha1": "741f22ba25ba50999702ed51d4b987c89fc64efc",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2770,7 +2772,8 @@
                         "vanilla_timber-2.1.5-26.3-fabric.jar",
                         "vanilla_timber-2.2.0-26.3-fabric.jar",
                         "vanilla_timber-2.2.8-26.3-fabric.jar",
-                        "vanilla_timber-2.2.10-26.3-fabric.jar"
+                        "vanilla_timber-2.2.10-26.3-fabric.jar",
+                        "vanilla_timber-2.3.1-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2807,9 +2810,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "tidypockets-1.2.29-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/9854/827/tidypockets-1.2.29-26.3-fabric.jar",
-                    "sha1": "dbff8fd123d4139dfec31730cd0e6f08dd48636e",
+                    "name": "tidypockets-1.2.30-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/9870/965/tidypockets-1.2.30-26.3-fabric.jar",
+                    "sha1": "9b5cb10b5c09429a9020e451efb2ac7d04310969",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2819,7 +2822,8 @@
                     "replaces": [
                         "tidypockets-1.2.9-26.3-fabric.jar",
                         "tidypockets-1.2.25-26.3-fabric.jar",
-                        "tidypockets-1.2.28-26.3-fabric.jar"
+                        "tidypockets-1.2.28-26.3-fabric.jar",
+                        "tidypockets-1.2.29-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2915,10 +2919,14 @@
                 },
                 {
                     "name": "viph-ideas-8.5+26.3.jar",
-                    "display_name": "viph-ideas-8.5+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.5+26.3.jar",
                     "sha1": "8c64820a1fa4bf699102ecb754f8ad734bb9d9ef",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-8.5+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -4372,9 +4380,9 @@
             "allowed_users": null
         },
         {
-            "name": "Flashback-0.43.6-for-MC26.3.jar",
-            "url": "https://cdn.modrinth.com/data/4das1Fjq/versions/cV1pa0YV/Flashback-0.43.6-for-MC26.3.jar",
-            "sha1": "4fd7d2d677332f58b00107b27615379eadc6cfcb",
+            "name": "Flashback-0.50.0-for-MC26.3.jar",
+            "url": "https://cdn.modrinth.com/data/4das1Fjq/versions/U1mfuj15/Flashback-0.50.0-for-MC26.3.jar",
+            "sha1": "1ecb0a5a5b23bddb74301d181b8a20972af07b2b",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4386,6 +4394,9 @@
             "dependencies": null,
             "allowed_users": [
                 "6ViPh5"
+            ],
+            "replaces": [
+                "Flashback-0.43.6-for-MC26.3.jar"
             ]
         },
         {
@@ -5836,9 +5847,9 @@
             ]
         },
         {
-            "name": "snappy_blocks-0.0.63-26.3-fabric.jar",
-            "url": "https://edge.forgecdn.net/files/9858/785/snappy_blocks-0.0.63-26.3-fabric.jar",
-            "sha1": "e59c8ccc196757f9ed00ebf052c7e35b0cc078bc",
+            "name": "snappy_blocks-0.0.64-26.3-fabric.jar",
+            "url": "https://edge.forgecdn.net/files/9871/568/snappy_blocks-0.0.64-26.3-fabric.jar",
+            "sha1": "985d0b289cae670be060cdfcaed974db916a8017",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5852,7 +5863,8 @@
                 "snappy_blocks-0.0.30-26.3-fabric.jar",
                 "snappy_blocks-0.0.31-26.3-fabric.jar",
                 "snappy_blocks-0.0.53-26.3-fabric.jar",
-                "snappy_blocks-0.0.61-26.3-fabric.jar"
+                "snappy_blocks-0.0.61-26.3-fabric.jar",
+                "snappy_blocks-0.0.63-26.3-fabric.jar"
             ]
         },
         {
