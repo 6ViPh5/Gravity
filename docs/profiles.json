@@ -2849,9 +2849,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "eunomia-fabric-0.3.16+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/7FEZGqZs/eunomia-fabric-0.3.16%2B26.3.jar",
-                    "sha1": "a26993d26abceb5afb0a19b1df6e67a26be0a159",
+                    "name": "eunomia-fabric-0.3.17+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/6tBfqqWA/eunomia-fabric-0.3.17%2B26.3.jar",
+                    "sha1": "43c742aea32df528d8026a16f229e3a366da0e75",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2859,7 +2859,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "eunomia-fabric-0.3.15+26.3.jar"
+                        "eunomia-fabric-0.3.15+26.3.jar",
+                        "eunomia-fabric-0.3.16+26.3.jar"
                     ]
                 },
                 {
@@ -2918,15 +2919,11 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viph-ideas-8.5+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.5+26.3.jar",
-                    "sha1": "8c64820a1fa4bf699102ecb754f8ad734bb9d9ef",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viph-ideas-8.5+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "viph-ideas-8.6+26.3.jar",
+                    "display_name": "viph-ideas-8.6+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.6+26.3.jar",
+                    "sha1": "75ec24705d434b2b7e9656948e74b4173b429f4f",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
