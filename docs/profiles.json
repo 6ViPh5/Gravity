@@ -186,9 +186,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.13-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/6KjYg5Be/entity_model_features-3.3.13-26.3-fabric.jar",
-                    "sha1": "2458c1ba2daaa1414819da8489f48c49e8d7492c",
+                    "name": "entity_model_features-3.3.15-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/nFpkhGzf/entity_model_features-3.3.15-26.3-fabric.jar",
+                    "sha1": "119998973307a177bfcd78a1c64ec523e372bd07",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -198,7 +198,8 @@
                     "replaces": [
                         "entity_model_features-3.3.10-26.3-fabric.jar",
                         "entity_model_features-3.3.11-26.3-fabric.jar",
-                        "entity_model_features-3.3.12-26.3-fabric.jar"
+                        "entity_model_features-3.3.12-26.3-fabric.jar",
+                        "entity_model_features-3.3.13-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -1808,9 +1809,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.13-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/6KjYg5Be/entity_model_features-3.3.13-26.3-fabric.jar",
-                    "sha1": "2458c1ba2daaa1414819da8489f48c49e8d7492c",
+                    "name": "entity_model_features-3.3.15-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/nFpkhGzf/entity_model_features-3.3.15-26.3-fabric.jar",
+                    "sha1": "119998973307a177bfcd78a1c64ec523e372bd07",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -1820,7 +1821,8 @@
                     "replaces": [
                         "entity_model_features-3.3.10-26.3-fabric.jar",
                         "entity_model_features-3.3.11-26.3-fabric.jar",
-                        "entity_model_features-3.3.12-26.3-fabric.jar"
+                        "entity_model_features-3.3.12-26.3-fabric.jar",
+                        "entity_model_features-3.3.13-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2940,17 +2942,25 @@
                 },
                 {
                     "name": "gameboy-addon-1.0.6.jar",
-                    "display_name": "gameboy-addon-1.0.6.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.0.6.jar",
                     "sha1": "5695c419399ff7e342a6cd52bf9cd628f010dc30",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "gameboy-addon-1.0.6.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "viph-ideas-8.8+26.3.jar",
-                    "display_name": "viph-ideas-8.8+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.8+26.3.jar",
                     "sha1": "0fce13304539afec9f915c783dc9bbc724c3bf2f",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-8.8+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
