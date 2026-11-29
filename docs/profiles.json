@@ -427,9 +427,9 @@
                     ]
                 },
                 {
-                    "name": "optimizedcushions-fabric-mc26.3-1.3.1.jar",
-                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/yeQpfYSE/optimizedcushions-fabric-mc26.3-1.3.1.jar",
-                    "sha1": "2702532abc96f7f3adfdf9ea423b8dbbe1381a07",
+                    "name": "optimizedcushions-fabric-mc26.3-1.3.2.jar",
+                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/jNA2Ajat/optimizedcushions-fabric-mc26.3-1.3.2.jar",
+                    "sha1": "233aca76068ce9ec5684f107172bcb8e5082f27d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Optimized Cushions",
@@ -440,7 +440,8 @@
                         "optimizedcushions-fabric-mc26.3-1.0.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.1.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.2.0.jar",
-                        "optimizedcushions-fabric-mc26.3-1.3.0.jar"
+                        "optimizedcushions-fabric-mc26.3-1.3.0.jar",
+                        "optimizedcushions-fabric-mc26.3-1.3.1.jar"
                     ]
                 },
                 {
@@ -2045,9 +2046,9 @@
                     ]
                 },
                 {
-                    "name": "optimizedcushions-fabric-mc26.3-1.3.1.jar",
-                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/yeQpfYSE/optimizedcushions-fabric-mc26.3-1.3.1.jar",
-                    "sha1": "2702532abc96f7f3adfdf9ea423b8dbbe1381a07",
+                    "name": "optimizedcushions-fabric-mc26.3-1.3.2.jar",
+                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/jNA2Ajat/optimizedcushions-fabric-mc26.3-1.3.2.jar",
+                    "sha1": "233aca76068ce9ec5684f107172bcb8e5082f27d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Optimized Cushions",
@@ -2058,7 +2059,8 @@
                         "optimizedcushions-fabric-mc26.3-1.0.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.1.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.2.0.jar",
-                        "optimizedcushions-fabric-mc26.3-1.3.0.jar"
+                        "optimizedcushions-fabric-mc26.3-1.3.0.jar",
+                        "optimizedcushions-fabric-mc26.3-1.3.1.jar"
                     ]
                 },
                 {
@@ -2920,9 +2922,26 @@
                 },
                 {
                     "name": "viph-ideas-8.6+26.3.jar",
-                    "display_name": "viph-ideas-8.6+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.6+26.3.jar",
                     "sha1": "75ec24705d434b2b7e9656948e74b4173b429f4f",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-8.6+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "skindeep-antimatter-shard-1.0.0.jar",
+                    "display_name": "skindeep-antimatter-shard-1.0.0.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
+                    "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "skindeep-0.2.0-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/9869/626/skindeep-0.2.0-26.3-fabric.jar",
+                    "sha1": "7620046220fa69f3b58ed30babef1a7d3556edb5",
                     "file_type": "mod"
                 }
             ],
