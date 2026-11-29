@@ -186,9 +186,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.12-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vF6qLXsA/entity_model_features-3.3.12-26.3-fabric.jar",
-                    "sha1": "2d076285c7e0671165fc86a827e62ce88ddcd201",
+                    "name": "entity_model_features-3.3.13-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/6KjYg5Be/entity_model_features-3.3.13-26.3-fabric.jar",
+                    "sha1": "2458c1ba2daaa1414819da8489f48c49e8d7492c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -197,13 +197,14 @@
                     "allowed_users": null,
                     "replaces": [
                         "entity_model_features-3.3.10-26.3-fabric.jar",
-                        "entity_model_features-3.3.11-26.3-fabric.jar"
+                        "entity_model_features-3.3.11-26.3-fabric.jar",
+                        "entity_model_features-3.3.12-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.7-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/svwZ2o4d/entity_texture_features-7.2.7-26.3-fabric.jar",
-                    "sha1": "29f48f42d72007ce13b4678fac5b2ef5986879e4",
+                    "name": "entity_texture_features-7.2.8-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/tQx5oshc/entity_texture_features-7.2.8-26.3-fabric.jar",
+                    "sha1": "6768605286eb7f6719702dacf3390a838d20f141",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -212,7 +213,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
-                        "entity_texture_features-7.2.6-26.3-fabric.jar"
+                        "entity_texture_features-7.2.6-26.3-fabric.jar",
+                        "entity_texture_features-7.2.7-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -1560,9 +1562,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "evergreenhud-3.10.1+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/vM5kkmKi/evergreenhud-3.10.1%2B1.21.11.jar",
-                    "sha1": "ebb1b4e26a62d8cbd1e1c3e80ee7287b41d64c45",
+                    "name": "evergreenhud-3.10.2+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/xaJLCZJt/evergreenhud-3.10.2%2B1.21.11.jar",
+                    "sha1": "ceea7e74f53592b71e52c0df43c3c1ec11b78f99",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "EvergreenHUD (FPS / CPS / Keystrokes HUD)",
@@ -1579,7 +1581,8 @@
                         "evergreenhud-3.9.17+1.21.11.jar",
                         "evergreenhud-3.9.18+1.21.11.jar",
                         "evergreenhud-3.9.19+1.21.11.jar",
-                        "evergreenhud-3.10.0+1.21.11.jar"
+                        "evergreenhud-3.10.0+1.21.11.jar",
+                        "evergreenhud-3.10.1+1.21.11.jar"
                     ]
                 },
                 {
@@ -1805,9 +1808,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.12-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vF6qLXsA/entity_model_features-3.3.12-26.3-fabric.jar",
-                    "sha1": "2d076285c7e0671165fc86a827e62ce88ddcd201",
+                    "name": "entity_model_features-3.3.13-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/6KjYg5Be/entity_model_features-3.3.13-26.3-fabric.jar",
+                    "sha1": "2458c1ba2daaa1414819da8489f48c49e8d7492c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -1816,13 +1819,14 @@
                     "allowed_users": null,
                     "replaces": [
                         "entity_model_features-3.3.10-26.3-fabric.jar",
-                        "entity_model_features-3.3.11-26.3-fabric.jar"
+                        "entity_model_features-3.3.11-26.3-fabric.jar",
+                        "entity_model_features-3.3.12-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.7-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/svwZ2o4d/entity_texture_features-7.2.7-26.3-fabric.jar",
-                    "sha1": "29f48f42d72007ce13b4678fac5b2ef5986879e4",
+                    "name": "entity_texture_features-7.2.8-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/tQx5oshc/entity_texture_features-7.2.8-26.3-fabric.jar",
+                    "sha1": "6768605286eb7f6719702dacf3390a838d20f141",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -1831,7 +1835,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
-                        "entity_texture_features-7.2.6-26.3-fabric.jar"
+                        "entity_texture_features-7.2.6-26.3-fabric.jar",
+                        "entity_texture_features-7.2.7-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2425,9 +2430,9 @@
                     "pack_order": 1
                 },
                 {
-                    "name": "dreamdisplays-fabric-26.3-1.10.10.jar",
-                    "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/Xw79pR9R/dreamdisplays-fabric-26.3-1.10.10.jar",
-                    "sha1": "21c4ee30e49855d4335da12395c6bb64c5cf20f7",
+                    "name": "dreamdisplays-fabric-26.3-1.10.11.jar",
+                    "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/p6WZgznM/dreamdisplays-fabric-26.3-1.10.11.jar",
+                    "sha1": "9833affc28e117cc6566a71fa03037234ac2642b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Dream Displays",
@@ -2440,7 +2445,8 @@
                         "dreamdisplays-fabric-26.3-1.10.6.jar",
                         "dreamdisplays-fabric-26.3-1.10.7.jar",
                         "dreamdisplays-fabric-26.3-1.10.8.jar",
-                        "dreamdisplays-fabric-26.3-1.10.9.jar"
+                        "dreamdisplays-fabric-26.3-1.10.9.jar",
+                        "dreamdisplays-fabric-26.3-1.10.10.jar"
                     ]
                 },
                 {
@@ -2760,9 +2766,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "vanilla_timber-2.3.2-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/9871/16/vanilla_timber-2.3.2-26.3-fabric.jar",
-                    "sha1": "741f22ba25ba50999702ed51d4b987c89fc64efc",
+                    "name": "vanilla_timber-2.3.7-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/9915/710/vanilla_timber-2.3.7-26.3-fabric.jar",
+                    "sha1": "07bf81e886c378d5cc5f735b1def25e4c50cef35",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2775,7 +2781,8 @@
                         "vanilla_timber-2.2.0-26.3-fabric.jar",
                         "vanilla_timber-2.2.8-26.3-fabric.jar",
                         "vanilla_timber-2.2.10-26.3-fabric.jar",
-                        "vanilla_timber-2.3.1-26.3-fabric.jar"
+                        "vanilla_timber-2.3.1-26.3-fabric.jar",
+                        "vanilla_timber-2.3.2-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2835,17 +2842,6 @@
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "gameboy-addon-1.0.5.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.0.5.jar",
-                    "sha1": "b5763cb399c50cc9ed617f41f80c70716e21cc4e",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "gameboy-addon-1.0.5.jar",
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
@@ -2921,27 +2917,39 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viph-ideas-8.6+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.6+26.3.jar",
-                    "sha1": "75ec24705d434b2b7e9656948e74b4173b429f4f",
+                    "name": "skindeep-antimatter-shard-1.0.0.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
+                    "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
                     "file_type": "mod",
                     "install_path": null,
-                    "display_name": "viph-ideas-8.6+26.3.jar",
+                    "display_name": "skindeep-antimatter-shard-1.0.0.jar",
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
                 },
                 {
-                    "name": "skindeep-antimatter-shard-1.0.0.jar",
-                    "display_name": "skindeep-antimatter-shard-1.0.0.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
-                    "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
-                    "file_type": "mod"
-                },
-                {
                     "name": "skindeep-0.2.0-26.3-fabric.jar",
                     "url": "https://edge.forgecdn.net/files/9869/626/skindeep-0.2.0-26.3-fabric.jar",
                     "sha1": "7620046220fa69f3b58ed30babef1a7d3556edb5",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "gameboy-addon-1.0.6.jar",
+                    "display_name": "gameboy-addon-1.0.6.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.0.6.jar",
+                    "sha1": "5695c419399ff7e342a6cd52bf9cd628f010dc30",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "viph-ideas-8.8+26.3.jar",
+                    "display_name": "viph-ideas-8.8+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.8+26.3.jar",
+                    "sha1": "0fce13304539afec9f915c783dc9bbc724c3bf2f",
                     "file_type": "mod"
                 }
             ],
