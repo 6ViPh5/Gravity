@@ -4482,9 +4482,9 @@
             ]
         },
         {
-            "name": "showthelyrics-2.1.5-26.3.jar",
-            "url": "https://edge.forgecdn.net/files/9858/604/showthelyrics-2.1.5-26.3.jar",
-            "sha1": "cb7bf4f793643490d791d1c68b4fdc6bb6a49f6d",
+            "name": "showthelyrics-2.1.6-26.3.jar",
+            "url": "https://edge.forgecdn.net/files/9929/417/showthelyrics-2.1.6-26.3.jar",
+            "sha1": "81662f37ec19985eef6a975d302b1e0787395f6f",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4496,7 +4496,8 @@
             "dependencies": null,
             "allowed_users": null,
             "replaces": [
-                "showthelyrics-2.1.4-26.3.jar"
+                "showthelyrics-2.1.4-26.3.jar",
+                "showthelyrics-2.1.5-26.3.jar"
             ]
         },
         {
@@ -5884,9 +5885,9 @@
             ]
         },
         {
-            "name": "snappy_blocks-0.0.64-26.3-fabric.jar",
-            "url": "https://edge.forgecdn.net/files/9871/568/snappy_blocks-0.0.64-26.3-fabric.jar",
-            "sha1": "985d0b289cae670be060cdfcaed974db916a8017",
+            "name": "snappy_blocks-0.0.65-26.3-fabric.jar",
+            "url": "https://edge.forgecdn.net/files/9928/850/snappy_blocks-0.0.65-26.3-fabric.jar",
+            "sha1": "2969cee37996ecc0a4757e7efc9ec20764e84de9",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5901,7 +5902,8 @@
                 "snappy_blocks-0.0.31-26.3-fabric.jar",
                 "snappy_blocks-0.0.53-26.3-fabric.jar",
                 "snappy_blocks-0.0.61-26.3-fabric.jar",
-                "snappy_blocks-0.0.63-26.3-fabric.jar"
+                "snappy_blocks-0.0.63-26.3-fabric.jar",
+                "snappy_blocks-0.0.64-26.3-fabric.jar"
             ]
         },
         {
