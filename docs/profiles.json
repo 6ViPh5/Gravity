@@ -2984,7 +2984,70 @@
                     "name": "cosmeticarmornext-fabric-26.3-v7.jar",
                     "url": "https://edge.forgecdn.net/files/9796/44/cosmeticarmornext-fabric-26.3-v7.jar",
                     "sha1": "2f2ef9d8c46ca8340532469691ca38e323ad90b3",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "fancymenu_fabric_3.11.0_MC_26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/8YMAoxde/fancymenu_fabric_3.11.0_MC_26.3.jar",
+                    "sha1": "511d351ade0b0f4ab9db9429f77bae0e8674d993",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "konkrete_fabric_1.11.1_MC_26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/pQLA2B54/konkrete_fabric_1.11.1_MC_26.3.jar",
+                    "sha1": "61412064baed880464ad30ef54cba93be8dccd67",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "melody_fabric_1.0.17_MC_26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/gjl2Yw81/melody_fabric_1.0.17_MC_26.3.jar",
+                    "sha1": "c6ee7eacb54c23fce78fce8c084aa5b2fba910c8",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "customizablemenus.txt",
+                    "display_name": "customizablemenus.txt",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customizablemenus.txt",
+                    "sha1": "e6ffb2badf3910d3152b706e0e369cc6f3a84c42",
+                    "file_type": "config",
+                    "install_path": "config/fancymenu"
+                },
+                {
+                    "name": "options.txt",
+                    "display_name": "options.txt",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/options.txt",
+                    "sha1": "7d4fa531aa1d17e26985acb308e292f3ef374375",
+                    "file_type": "config",
+                    "install_path": "config/fancymenu"
+                },
+                {
+                    "name": "title_srvsurv.txt",
+                    "display_name": "title_srvsurv.txt",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customization/title_srvsurv.txt",
+                    "sha1": "3e2d7f191be392902785e1fadfb5572e41cb0c57",
+                    "file_type": "config",
+                    "install_path": "config/fancymenu/customization",
+                    "pack_mode": "install"
                 }
             ],
             "req_user_type": "exclusive",
