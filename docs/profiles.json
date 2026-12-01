@@ -3034,7 +3034,7 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null,
-                    "pack_mode": "install"
+                    "pack_mode": "forced"
                 },
                 {
                     "name": "options.txt",
@@ -3045,8 +3045,7 @@
                     "display_name": "options.txt",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null,
-                    "pack_mode": "install"
+                    "allowed_users": null
                 },
                 {
                     "name": "title_srvsurv.txt",
@@ -3058,7 +3057,7 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null,
-                    "pack_mode": "install"
+                    "pack_mode": "forced"
                 }
             ],
             "req_user_type": "exclusive",
