@@ -2946,14 +2946,10 @@
                 },
                 {
                     "name": "snoblex-minigames-1_13_1-26_3-patched.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_0-26_3-patched.jar",
-                    "sha1": "14bffad6d1669d9a9116b879cef7f9f68c01e75e",
-                    "file_type": "mod",
-                    "install_path": null,
                     "display_name": "snoblex-minigames-1_13_1-26_3-patched.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched.jar",
+                    "sha1": "14bffad6d1669d9a9116b879cef7f9f68c01e75e",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
