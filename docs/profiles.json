@@ -2992,17 +2992,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "fancymenu_fabric_3.11.0_MC_26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/8YMAoxde/fancymenu_fabric_3.11.0_MC_26.3.jar",
-                    "sha1": "511d351ade0b0f4ab9db9429f77bae0e8674d993",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "konkrete_fabric_1.11.1_MC_26.3.jar",
                     "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/pQLA2B54/konkrete_fabric_1.11.1_MC_26.3.jar",
                     "sha1": "61412064baed880464ad30ef54cba93be8dccd67",
@@ -3023,41 +3012,6 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
-                },
-                {
-                    "name": "customizablemenus.txt",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customizablemenus.txt",
-                    "sha1": "e6ffb2badf3910d3152b706e0e369cc6f3a84c42",
-                    "file_type": "config",
-                    "install_path": "config/fancymenu",
-                    "display_name": "customizablemenus.txt",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "pack_mode": "forced"
-                },
-                {
-                    "name": "options.txt",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/options.txt",
-                    "sha1": "7d4fa531aa1d17e26985acb308e292f3ef374375",
-                    "file_type": "config",
-                    "install_path": "config/fancymenu",
-                    "display_name": "options.txt",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "title_srvsurv.txt",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customization/title_srvsurv.txt",
-                    "sha1": "3e2d7f191be392902785e1fadfb5572e41cb0c57",
-                    "file_type": "config",
-                    "install_path": "config/fancymenu/customization",
-                    "display_name": "title_srvsurv.txt",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "pack_mode": "forced"
                 }
             ],
             "req_user_type": "exclusive",
