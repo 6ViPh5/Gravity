@@ -3057,28 +3057,99 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "EvergreenHUD-1.8.9-forge-2.1.7.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/YAwKwEPz/EvergreenHUD-1.8.9-forge-2.1.7.jar",
-                    "sha1": "652e6b2c45466bf3da781acb4f8395022c6f6646",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "CrashPatch-1.8.9-forge-2.0.2.jar",
+                    "display_name": "CrashPatch (Crash Preventer)",
+                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/qDhse9AS/CrashPatch-1.8.9-forge-2.0.2.jar",
+                    "sha1": "23f13fbf1f81133ed5bf0ad5278d8c51bac9a3d7",
+                    "file_type": "mod"
                 },
                 {
-                    "name": "rawinput-1.1.jar",
-                    "url": "https://edge.forgecdn.net/files/2975/944/rawinput-1.1.jar",
-                    "sha1": "77bd9b424f5699754a5869b84325e1c46285b3ba",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "DamageTint-1.8.9-forge-3.3.0.jar",
+                    "display_name": "DamageTint (HitColor)",
+                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/HdS6AFjo/DamageTint-1.8.9-forge-3.3.0.jar",
+                    "sha1": "37e88a359d215a7446d445aff15a525dda5e6543",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyHitbox-1.8.9-forge-1.0.3.jar",
+                    "display_name": "PolyHitbox (Custom Hitboxes)",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/tr8Mtf06/PolyHitbox-1.8.9-forge-1.0.3.jar",
+                    "sha1": "3b6e11f96e4969b9cef538d5014cc4fdd1cadc9c",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "ColorSaturation-1.8.9-forge-1.0.0.jar",
+                    "display_name": "ColorSaturation (Color Boost)",
+                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/UIoBGYDU/ColorSaturation-1.8.9-forge-1.0.0.jar",
+                    "sha1": "0935da52ba1091d098ad373ba5f28f71dc00ca88",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "Aoneconfigbootstrap-1.8.9-forge-1.0.3.jar",
+                    "display_name": "OneConfig",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/TcuRDj1R/Aoneconfigbootstrap-1.8.9-forge-1.0.3.jar",
+                    "sha1": "1c3a3ca214c936037e056ae3b619ec2ba6aef5c7",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyWeather-1.8.9-forge-1.0.0.jar",
+                    "display_name": "PolyWeather (Weather Changer)",
+                    "url": "https://cdn.modrinth.com/data/r8Cr8YRg/versions/1YxktDLt/PolyWeather-1.8.9-forge-1.0.0.jar",
+                    "sha1": "31b87f5615b94cfa2f0fede4d5561ab84138e504",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "OverflowAnimations-1.8.9-forge-2.2.5.jar",
+                    "display_name": "OverflowAnimations (Old Animations)",
+                    "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/elKb2H82/OverflowAnimations-1.8.9-forge-2.2.5.jar",
+                    "sha1": "66ef68df6a816a3b508c310bfef3e651793f6753",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "OverflowParticles-1.8.9-forge-1.0.2.jar",
+                    "display_name": "OverflowParticles (Particles Mod)",
+                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/4JC1SCCw/OverflowParticles-1.8.9-forge-1.0.2.jar",
+                    "sha1": "2f016ebcb2e233e0a8d571e1d3debc30e06d4ef4",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyCrosshair-1.8.9-forge-1.0.3.jar",
+                    "display_name": "PolyCrosshair (Custom Crosshairs)",
+                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/RzbXCuUy/PolyCrosshair-1.8.9-forge-1.0.3.jar",
+                    "sha1": "2c0cc44ae53f143d2a5f827d8c84c8df8004fa54",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "VanillaHUD-1.8.9-forge-2.2.11.jar",
+                    "display_name": "VanillaHUD (Scoreboard / Hotbar / More)",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/8vyi2lwa/VanillaHUD-1.8.9-forge-2.2.11.jar",
+                    "sha1": "016fd723a0539632483c54bef9772dc045a4b8cc",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyNametag-1.8.9-forge-1.0.9.jar",
+                    "display_name": "PolyNametag (Nametags)",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/Uh6Dnzem/PolyNametag-1.8.9-forge-1.0.9.jar",
+                    "sha1": "aad687a418f50a8e7529018ed47b6d8763a7b71d",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyTime-1.8.9-forge-1.0.2.jar",
+                    "display_name": "PolyTime (Time Changer)",
+                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/n5yBVXbc/PolyTime-1.8.9-forge-1.0.2.jar",
+                    "sha1": "ee8f0f9bd4d34d5dd690584e4d6852281cf187dc",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolySprint-1.8.9-forge-1.0.2.jar",
+                    "display_name": "PolySprint (Toggle Sprint / Sneak)",
+                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/95qrJcnP/PolySprint-1.8.9-forge-1.0.2.jar",
+                    "sha1": "a59bea66791790e0525ae472e4cd1ebaeb2474fb",
+                    "file_type": "mod"
                 }
             ],
+            "req_user_type": null,
+            "allowed_users": null,
             "is_upcoming": true
         }
     ],
