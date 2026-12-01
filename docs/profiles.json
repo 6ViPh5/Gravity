@@ -2886,17 +2886,6 @@
                     ]
                 },
                 {
-                    "name": "cosmeticarmornext-fabric-26.3-v7.jar",
-                    "url": "https://edge.forgecdn.net/files/9796/44/cosmeticarmornext-fabric-26.3-v7.jar",
-                    "sha1": "2f2ef9d8c46ca8340532469691ca38e323ad90b3",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "skindeep-antimatter-shard-1.0.0.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
                     "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
@@ -2985,6 +2974,17 @@
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Symbol Chat",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "armor_cosmetic-26.3-fabric-0.19.5-1.0.6.jar",
+                    "url": "https://edge.forgecdn.net/files/9871/409/armor_cosmetic-26.3-fabric-0.19.5-1.0.6.jar",
+                    "sha1": "efa7caa690895209fcc76c28f747af7cd4f3fa81",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Armor Cosmetic",
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
