@@ -2957,10 +2957,23 @@
                 },
                 {
                     "name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es.jar",
                     "sha1": "beef5b9ec4d04476d389ad8e050b000170d18092",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "simplehats.json5",
+                    "display_name": "simplehats.json5",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/simplehats.json5",
+                    "sha1": "eaa199821ab37c296106c992c5605cfeac99e424",
+                    "file_type": "config",
+                    "install_path": "config/",
+                    "pack_mode": "install"
                 }
             ],
             "req_user_type": "exclusive",
