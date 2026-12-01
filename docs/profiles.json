@@ -2897,20 +2897,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "fabric-api-0.168.0-26.3.jar",
-                    "url": "https://edge.forgecdn.net/files/9947/836/fabric-api-0.168.0-26.3.jar",
-                    "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "fabric-api-0.166.2-26.3.jar"
-                    ]
-                },
-                {
                     "name": "skindeep-antimatter-shard-1.0.0.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
                     "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
@@ -2959,10 +2945,14 @@
                 },
                 {
                     "name": "snoblex-minigames-1_13_1-26_3-patched.jar",
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_0-26_3-patched.jar",
                     "sha1": "14bffad6d1669d9a9116b879cef7f9f68c01e75e",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -2978,6 +2968,80 @@
                 "PabloR__"
             ],
             "is_upcoming": null
+        },
+        {
+            "id": "pvp1.8.9",
+            "name": "PvP 1.8.9",
+            "version": "1.8.9",
+            "loader": "forge",
+            "loader_version": "11.15.1.2318",
+            "is_upcoming": true,
+            "visuals": {
+                "background": ""
+            },
+            "mods": [
+                {
+                    "name": "!!!CrashAssistant-forge-1.8.9-1.11.12.jar",
+                    "display_name": "Crash Assistant",
+                    "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/UqYoRK1w/%21%21%21CrashAssistant-forge-1.8.9-1.11.12.jar",
+                    "sha1": "1f46e623a1bc6d3e48bd2df37120c8d23fbed047",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "BetterFps-1.2.0.jar",
+                    "display_name": "BetterFps",
+                    "url": "https://edge.forgecdn.net/files/2271/480/BetterFps-1.2.0.jar",
+                    "sha1": "ca71e5563ab5880ba6603f60d02350c83c827151",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "Controlling-7.0.0.1.jar",
+                    "display_name": "Controlling",
+                    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/2n09Nqpv/Controlling-7.0.0.1.jar",
+                    "sha1": "a4a92f90a04ac4feed6658cd52f2f1efc06552c7",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "entityculling-forge-mc1.8.9-1.5.0.jar",
+                    "display_name": "Entity Culling",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1.5.0-forge-1.8.9/entityculling-forge-mc1.8.9-1.5.0.jar",
+                    "sha1": "8486805fba71de6788f6c60baf2e69f6bc3c59e7",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "lefthand-forge-1.0.0.jar",
+                    "display_name": "Left Hand Implemented",
+                    "url": "https://mediafilez.forgecdn.net/files/8708/227/lefthand-forge-1.0.0.jar",
+                    "sha1": "ffdb66cc8164e81f4b82dd2196ca8884d818d16a",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "OptiFine_1.8.9_HD_U_M5.jar",
+                    "display_name": "OptiFine 1.8.x/1.19.x",
+                    "url": "https://edge.forgecdn.net/files/4178/295/OptiFine_1.8.9_HD_U_M5.jar",
+                    "sha1": "d362d58a28f5373b141b9e426e8e160638bfafcd",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "Resourcify (1.8.9-forge)-1.6.2.jar",
+                    "display_name": "Resourcify",
+                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/9z1sC7BC/Resourcify%20%281.8.9-forge%29-1.6.2.jar",
+                    "sha1": "c6bcfab575f40b00567708229b97c7645db39784",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "EvergreenHUD-1.8.9-forge-2.1.7.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/YAwKwEPz/EvergreenHUD-1.8.9-forge-2.1.7.jar",
+                    "sha1": "652e6b2c45466bf3da781acb4f8395022c6f6646",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "rawinput-1.1.jar",
+                    "url": "https://edge.forgecdn.net/files/2975/944/rawinput-1.1.jar",
+                    "sha1": "77bd9b424f5699754a5869b84325e1c46285b3ba",
+                    "file_type": "mod"
+                }
+            ]
         }
     ],
     "optional_mods": [
