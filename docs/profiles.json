@@ -2975,73 +2975,111 @@
             "version": "1.8.9",
             "loader": "forge",
             "loader_version": "11.15.1.2318",
-            "is_upcoming": true,
             "visuals": {
-                "background": "https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.reddit.com%2Fr%2FMinecraft%2Fcomments%2Fjgndmn%2Fmy_new_wallpaper_taken_on_a_realm_without_shaders%2F&ved=0CBcQjRxqFwoTCJjJqcjNspgDFQAAAAAdAAAAABB0&opi=89978449"
+                "background": "https://i.redd.it/x5f11srbmuu51.png"
             },
             "mods": [
                 {
                     "name": "!!!CrashAssistant-forge-1.8.9-1.11.12.jar",
-                    "display_name": "Crash Assistant",
                     "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/UqYoRK1w/%21%21%21CrashAssistant-forge-1.8.9-1.11.12.jar",
                     "sha1": "1f46e623a1bc6d3e48bd2df37120c8d23fbed047",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Crash Assistant",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "BetterFps-1.2.0.jar",
-                    "display_name": "BetterFps",
                     "url": "https://edge.forgecdn.net/files/2271/480/BetterFps-1.2.0.jar",
                     "sha1": "ca71e5563ab5880ba6603f60d02350c83c827151",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "BetterFps",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "Controlling-7.0.0.1.jar",
-                    "display_name": "Controlling",
                     "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/2n09Nqpv/Controlling-7.0.0.1.jar",
                     "sha1": "a4a92f90a04ac4feed6658cd52f2f1efc06552c7",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Controlling",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "entityculling-forge-mc1.8.9-1.5.0.jar",
-                    "display_name": "Entity Culling",
                     "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1.5.0-forge-1.8.9/entityculling-forge-mc1.8.9-1.5.0.jar",
                     "sha1": "8486805fba71de6788f6c60baf2e69f6bc3c59e7",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Entity Culling",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "lefthand-forge-1.0.0.jar",
-                    "display_name": "Left Hand Implemented",
                     "url": "https://mediafilez.forgecdn.net/files/8708/227/lefthand-forge-1.0.0.jar",
                     "sha1": "ffdb66cc8164e81f4b82dd2196ca8884d818d16a",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Left Hand Implemented",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "OptiFine_1.8.9_HD_U_M5.jar",
-                    "display_name": "OptiFine 1.8.x/1.19.x",
                     "url": "https://edge.forgecdn.net/files/4178/295/OptiFine_1.8.9_HD_U_M5.jar",
                     "sha1": "d362d58a28f5373b141b9e426e8e160638bfafcd",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "OptiFine 1.8.x/1.19.x",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "Resourcify (1.8.9-forge)-1.6.2.jar",
-                    "display_name": "Resourcify",
                     "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/9z1sC7BC/Resourcify%20%281.8.9-forge%29-1.6.2.jar",
                     "sha1": "c6bcfab575f40b00567708229b97c7645db39784",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Resourcify",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "EvergreenHUD-1.8.9-forge-2.1.7.jar",
                     "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/YAwKwEPz/EvergreenHUD-1.8.9-forge-2.1.7.jar",
                     "sha1": "652e6b2c45466bf3da781acb4f8395022c6f6646",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "rawinput-1.1.jar",
                     "url": "https://edge.forgecdn.net/files/2975/944/rawinput-1.1.jar",
                     "sha1": "77bd9b424f5699754a5869b84325e1c46285b3ba",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
-            ]
+            ],
+            "is_upcoming": true
         }
     ],
     "optional_mods": [
