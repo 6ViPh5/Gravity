@@ -489,9 +489,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/X9Cckxx9/matlib-1.0.1%2B26.3-fabric.jar",
-                    "sha1": "812a877dbf5ea7a5e8fc0283f8671fda98716c27",
+                    "name": "matlib-1.0.2+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/TeqyzWhd/matlib-1.0.2%2B26.3-fabric.jar",
+                    "sha1": "a4658ef5d07ab9ee79a0c3f65d441cca4b469b71",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -501,7 +501,8 @@
                     "replaces": [
                         "matlib-0.7.1+26.3-fabric.jar",
                         "matlib-0.7.3+26.3-fabric.jar",
-                        "matlib-1.0.0+26.3-fabric.jar"
+                        "matlib-1.0.0+26.3-fabric.jar",
+                        "matlib-1.0.1+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2116,9 +2117,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/X9Cckxx9/matlib-1.0.1%2B26.3-fabric.jar",
-                    "sha1": "812a877dbf5ea7a5e8fc0283f8671fda98716c27",
+                    "name": "matlib-1.0.2+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/TeqyzWhd/matlib-1.0.2%2B26.3-fabric.jar",
+                    "sha1": "a4658ef5d07ab9ee79a0c3f65d441cca4b469b71",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2128,7 +2129,8 @@
                     "replaces": [
                         "matlib-0.7.1+26.3-fabric.jar",
                         "matlib-0.7.3+26.3-fabric.jar",
-                        "matlib-1.0.0+26.3-fabric.jar"
+                        "matlib-1.0.0+26.3-fabric.jar",
+                        "matlib-1.0.1+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2979,15 +2981,10 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "armor_cosmetic-26.3-fabric-0.19.5-1.0.6.jar",
-                    "url": "https://edge.forgecdn.net/files/9871/409/armor_cosmetic-26.3-fabric-0.19.5-1.0.6.jar",
-                    "sha1": "efa7caa690895209fcc76c28f747af7cd4f3fa81",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Armor Cosmetic",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "cosmeticarmornext-fabric-26.3-v7.jar",
+                    "url": "https://edge.forgecdn.net/files/9796/44/cosmeticarmornext-fabric-26.3-v7.jar",
+                    "sha1": "2f2ef9d8c46ca8340532469691ca38e323ad90b3",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
