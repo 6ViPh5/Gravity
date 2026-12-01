@@ -2945,21 +2945,21 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "snoblex-minigames-1_13_1-26_3-patched.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched.jar",
-                    "sha1": "14bffad6d1669d9a9116b879cef7f9f68c01e75e",
+                    "name": "simplehats-fabric-26.3-0.4.1.jar",
+                    "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/sB91TMqR/simplehats-fabric-26.3-0.4.1.jar",
+                    "sha1": "49a183350017af0cbee0500546daa3ddf7ebe287",
                     "file_type": "mod",
                     "install_path": null,
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched.jar",
+                    "display_name": "Simple Hats",
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
                 },
                 {
-                    "name": "simplehats-fabric-26.3-0.4.1.jar",
-                    "display_name": "Simple Hats",
-                    "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/sB91TMqR/simplehats-fabric-26.3-0.4.1.jar",
-                    "sha1": "49a183350017af0cbee0500546daa3ddf7ebe287",
+                    "name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es.jar",
+                    "sha1": "beef5b9ec4d04476d389ad8e050b000170d18092",
                     "file_type": "mod"
                 }
             ],
