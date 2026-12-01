@@ -2791,17 +2791,6 @@
                     ]
                 },
                 {
-                    "name": "piggyback-fabric-26.3-1.1.1.jar",
-                    "url": "https://edge.forgecdn.net/files/9019/311/piggyback-fabric-26.3-1.1.1.jar",
-                    "sha1": "23d5db966029c71978a8acd424a2ed5b2e59a2bb",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Piggyback",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "snoblex-minigames-1_13_0-26_3-patched.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_0-26_3-patched.jar",
                     "sha1": "bee798ce10d8c7ce97ed6df57761ade2eb69ea1a",
@@ -4482,9 +4471,9 @@
             ]
         },
         {
-            "name": "showthelyrics-2.1.6-26.3.jar",
-            "url": "https://edge.forgecdn.net/files/9929/417/showthelyrics-2.1.6-26.3.jar",
-            "sha1": "81662f37ec19985eef6a975d302b1e0787395f6f",
+            "name": "showthelyrics-2.2.0-26.3.jar",
+            "url": "https://edge.forgecdn.net/files/9939/826/showthelyrics-2.2.0-26.3.jar",
+            "sha1": "62869d91e0c25aaa28af03b5911d5ab894020027",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4497,7 +4486,8 @@
             "allowed_users": null,
             "replaces": [
                 "showthelyrics-2.1.4-26.3.jar",
-                "showthelyrics-2.1.5-26.3.jar"
+                "showthelyrics-2.1.5-26.3.jar",
+                "showthelyrics-2.1.6-26.3.jar"
             ]
         },
         {
