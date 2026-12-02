@@ -3274,15 +3274,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "!mixinbooter-12.5.jar",
-                    "url": "https://edge.forgecdn.net/files/9752/773/!mixinbooter-12.5.jar",
-                    "sha1": "cc3fd29d5592f13dc762f8c9364a676f421e6046",
+                    "name": "!mixinbooter-12.6.jar",
+                    "url": "https://edge.forgecdn.net/files/9960/530/!mixinbooter-12.6.jar",
+                    "sha1": "8cf84bcb0ad97038632af3e14fbd9d14f510eb05",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "!mixinbooter-12.5.jar"
+                    ]
                 }
             ],
             "req_user_type": null,
