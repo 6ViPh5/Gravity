@@ -2898,32 +2898,6 @@
                     ]
                 },
                 {
-                    "name": "skindeep-antimatter-shard-1.0.0.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/skindeep-antimatter-shard-1.0.0.jar",
-                    "sha1": "aa3088a102a6a46b55ed36ac6ec7689bf416ddb8",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "skindeep-antimatter-shard-1.0.0.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "skindeep-0.4.0-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/9951/41/skindeep-0.4.0-26.3-fabric.jar",
-                    "sha1": "66b6e5e0dc847fea350fed07b7698a81a672a170",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "skindeep-0.2.0-26.3-fabric.jar",
-                        "skindeep-0.3.0-26.3-fabric.jar"
-                    ]
-                },
-                {
                     "name": "gameboy-addon-1.0.6.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.0.6.jar",
                     "sha1": "5695c419399ff7e342a6cd52bf9cd628f010dc30",
@@ -3739,8 +3713,7 @@
                     "replaces": null
                 }
             ],
-            "allowed_users": null,
-            "recommended": true
+            "allowed_users": null
         },
         {
             "name": "immersive-hotbar-1.4.0.alpha.1-26.3.jar",
@@ -4343,8 +4316,7 @@
             "display_name": "Better F1 Reborn",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null,
-            "recommended": true
+            "allowed_users": null
         },
         {
             "name": "DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar",
@@ -4378,8 +4350,7 @@
             "allowed_users": null,
             "replaces": [
                 "DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar"
-            ],
-            "recommended": true
+            ]
         },
         {
             "name": "appleskin-fabric-mc26.3-3.0.10.jar",
@@ -4394,8 +4365,7 @@
             "display_name": "AppleSkin",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null,
-            "recommended": true
+            "allowed_users": null
         },
         {
             "name": "zoomify-2.17.1+mc26.3-universal.jar",
@@ -4498,8 +4468,7 @@
             "display_name": "Bobby",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null,
-            "recommended": true
+            "allowed_users": null
         },
         {
             "name": "sounds-2.6.0+26.3-fabric.jar",
@@ -6134,8 +6103,7 @@
                 "fwa+26.3-1.3.7.jar",
                 "fwa+26.3-1.3.8.jar",
                 "fwa+26.3-1.3.10.jar"
-            ],
-            "recommended": true
+            ]
         },
         {
             "name": "eg_particle_interactions-0.10.5+26.3-fabric.jar",
@@ -6197,8 +6165,7 @@
             "dependencies": null,
             "allowed_users": null,
             "pack_mode": "install",
-            "pack_order": 4,
-            "recommended": true
+            "pack_order": 4
         },
         {
             "name": "durability-warning-1.3.0.jar",
@@ -6215,8 +6182,7 @@
             "allowed_users": null,
             "incompatible_with": [
                 "e258480f0be094de900c551f7c6de4e734bd4cfc"
-            ],
-            "recommended": true
+            ]
         },
         {
             "name": "durability_alert-1.2-26.2-fabric.jar",
