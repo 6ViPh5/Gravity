@@ -1,6 +1,6 @@
 {
 	"COMMON": {
-		"keepHatOnDeath": false,
+		"keepHatOnDeath": true,
 		"seasonalBagChance": 20,
 		"allowHatInHelmetSlot": true,
 		"entityLoot": {
