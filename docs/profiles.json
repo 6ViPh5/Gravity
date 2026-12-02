@@ -2909,17 +2909,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viph-ideas-8.8+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-8.8+26.3.jar",
-                    "sha1": "0fce13304539afec9f915c783dc9bbc724c3bf2f",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viph-ideas-8.8+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "simplehats-fabric-26.3-0.4.1.jar",
                     "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/sB91TMqR/simplehats-fabric-26.3-0.4.1.jar",
                     "sha1": "49a183350017af0cbee0500546daa3ddf7ebe287",
@@ -3051,6 +3040,13 @@
                     "file_type": "config",
                     "pack_mode": "forced",
                     "install_path": "config/"
+                },
+                {
+                    "name": "viph-ideas-9.0+26.3.jar",
+                    "display_name": "viph-ideas-9.0+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-9.0+26.3.jar",
+                    "sha1": "819afd24930eea2616d7f0d284d5e48b2da41e5d",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -3497,7 +3493,8 @@
             "allowed_users": null,
             "replaces": [
                 "chat_heads-1.3.2-fabric-26.3.jar"
-            ]
+            ],
+            "recommended": true
         },
         {
             "name": "chatanimation-fabric-1.3.5+mc26.3.jar",
@@ -3725,7 +3722,8 @@
                     "replaces": null
                 }
             ],
-            "allowed_users": null
+            "allowed_users": null,
+            "recommended": true
         },
         {
             "name": "immersive-hotbar-1.4.0.alpha.1-26.3.jar",
@@ -4328,7 +4326,8 @@
             "display_name": "Better F1 Reborn",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "recommended": true
         },
         {
             "name": "DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar",
@@ -4362,7 +4361,8 @@
             "allowed_users": null,
             "replaces": [
                 "DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar"
-            ]
+            ],
+            "recommended": true
         },
         {
             "name": "appleskin-fabric-mc26.3-3.0.10.jar",
@@ -4480,7 +4480,8 @@
             "display_name": "Bobby",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "recommended": true
         },
         {
             "name": "sounds-2.6.0+26.3-fabric.jar",
@@ -6095,7 +6096,8 @@
                 "fwa+26.3-1.3.7.jar",
                 "fwa+26.3-1.3.8.jar",
                 "fwa+26.3-1.3.10.jar"
-            ]
+            ],
+            "recommended": true
         },
         {
             "name": "eg_particle_interactions-0.10.5+26.3-fabric.jar",
@@ -6157,7 +6159,8 @@
             "dependencies": null,
             "allowed_users": null,
             "pack_mode": "install",
-            "pack_order": 4
+            "pack_order": 4,
+            "recommended": true
         },
         {
             "name": "durability-warning-1.3.0.jar",
@@ -6174,7 +6177,8 @@
             "allowed_users": null,
             "incompatible_with": [
                 "e258480f0be094de900c551f7c6de4e734bd4cfc"
-            ]
+            ],
+            "recommended": true
         },
         {
             "name": "durability_alert-1.2-26.2-fabric.jar",
