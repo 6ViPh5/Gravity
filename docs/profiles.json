@@ -2947,17 +2947,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es.jar",
-                    "sha1": "beef5b9ec4d04476d389ad8e050b000170d18092",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "symbol-chat-26.3-1.4.3.jar",
                     "url": "https://cdn.modrinth.com/data/NKvLVQMc/versions/Y9zsgkwF/symbol-chat-26.3-1.4.3.jar",
                     "sha1": "c0106f7fbed831d570b76bdb70a3fa1ce22aa8f7",
@@ -3049,12 +3038,22 @@
                 },
                 {
                     "name": "simplehats.json5",
-                    "display_name": "simplehats.json5",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/simplehats.json5",
                     "sha1": "a905cfe5279e7a09795ddff3ee54e0c78beb2b9a",
                     "file_type": "config",
                     "install_path": "config/",
+                    "display_name": "simplehats.json5",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
                     "pack_mode": "forced"
+                },
+                {
+                    "name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "sha1": "464d2bb1d7cef0434d6d5220bf9c1b8efbee0709",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -3069,7 +3068,8 @@
                 "MisticoGalactico",
                 "PabloR__",
                 "Fiumba2476"
-            ]
+            ],
+            "is_upcoming": null
         },
         {
             "id": "pvp1.8.9",
