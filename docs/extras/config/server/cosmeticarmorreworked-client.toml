@@ -1,0 +1,102 @@
+#These settings only affects client
+[Client]
+	#Whether or not to hide the button for opening Cosmetic Armor Inventory
+	CosArmorGuiButton_Hidden = false
+	#The horizontal pixel distance from the origin point of player inventory gui
+	# Default: 66
+	# Range: > -2147483648
+	CosArmorGuiButton_Left = 85
+	#The vertical pixel distance from the origin point of player inventory gui
+	# Default: 69
+	# Range: > -2147483648
+	CosArmorGuiButton_Top = 52
+	#Whether or not to hide the button for toggling the mod temporarily on client side
+	CosArmorToggleButton_Hidden = false
+	#The horizontal pixel distance from the origin point of player inventory gui
+	# Default: 59
+	# Range: > -2147483648
+	CosArmorToggleButton_Left = 78
+	#The vertical pixel distance from the origin point of player inventory gui
+	# Default: 72
+	# Range: > -2147483648
+	CosArmorToggleButton_Top = 53
+	#Whether or not to hide the button for opening Cosmetic Armor Inventory in Creative Inventory
+	CosArmorCreativeGuiButton_Hidden = false
+	#The horizontal pixel distance from the origin point of creative inventory gui
+	# Default: 96
+	# Range: > -2147483648
+	CosArmorCreativeGuiButton_Left = 96
+	#The vertical pixel distance from the origin point of creative inventory gui
+	# Default: 40
+	# Range: > -2147483648
+	CosArmorCreativeGuiButton_Top = 40
+	#Color of the Cosmetic Armor Button Text when Hovered
+	# Default: 16777215
+	# Range: 0 ~ 16777215
+	CosArmorTextColor = 16777215
+	#Color of the drawn Crafting Text
+	# Default: 4210752
+	# Range: 0 ~ 16777215
+	CosArmorCraftingTextColor = 4210752
+	#Whether or not to disable the update check messages whenever a world is joined
+	CosArmorDisableUpdateChecks = false
+
+	#Button Styling
+	[Client.ButtonStyling]
+		#Style of the Toggle Buttons
+		#Allowed Values: DEFAULT, CUSTOM_COLOR, GRADIENT
+		CosArmorToggleStyle = "CUSTOM_COLOR"
+		#Style of the Toggle Button when it's not active, only applied if CUSTOM_COLOR is used
+		# Default: 2894892
+		# Range: 0 ~ 16777215
+		CosArmorToggleStyle_Inactive = 65535
+		#Style of the Toggle Button when it's active, only applied if CUSTOM_COLOR is used
+		# Default: 15790320
+		# Range: 0 ~ 16777215
+		CosArmorToggleStyle_Active = 4210752
+		#Style of the Cosmetic Armor Button
+		#Allowed Values: DEFAULT, CUSTOM_COLOR, GRADIENT
+		CosArmorButtonStyle = "DEFAULT"
+		#Style of the Cosmetic Armor Button when it's not active, only applied if CUSTOM_COLOR is used
+		# Default: 2894892
+		# Range: 0 ~ 16777215
+		CosArmorButtonStyle_Inactive = 2894892
+		#Style of the Cosmetic Armor Button when it's active, only applied if CUSTOM_COLOR is used
+		# Default: 15790320
+		# Range: 0 ~ 16777215
+		CosArmorButtonStyle_Active = 15790320
+
+		#Gradient Button Styling
+		[Client.ButtonStyling.GradientButtonStyling]
+			#The starting color for the gradient on the Cosmetic Armor Button, while it is active
+			# Default: 15329769
+			# Range: 0 ~ 16777215
+			CosArmorButtonActiveGradientStart = 15329769
+			#The ending color for the gradient on the Cosmetic Armor Button, while it is active
+			# Default: 10132122
+			# Range: 0 ~ 16777215
+			CosArmorButtonActiveGradientEnd = 10132122
+			#The starting color for the gradient on the Cosmetic Armor Button, while it is inactive
+			# Default: 7368816
+			# Range: 0 ~ 16777215
+			CosArmorButtonInactiveGradientStart = 7368816
+			#The ending color for the gradient on the Cosmetic Armor Button, while it is inactive
+			# Default: 4539717
+			# Range: 0 ~ 16777215
+			CosArmorButtonInactiveGradientEnd = 4539717
+			#The starting color for the gradient on the Cosmetic Armor Toggle Button, while it is active
+			# Default: 15329769
+			# Range: 0 ~ 16777215
+			CosArmorToggleActiveGradientStart = 15329769
+			#The ending color for the gradient on the Cosmetic Armor Toggle Button, while it is active
+			# Default: 10132122
+			# Range: 0 ~ 16777215
+			CosArmorToggleActiveGradientEnd = 10132122
+			#The starting color for the gradient on the Cosmetic Armor Toggle Button, while it is inactive
+			# Default: 7368816
+			# Range: 0 ~ 16777215
+			CosArmorToggleInactiveGradientStart = 7368816
+			#The ending color for the gradient on the Cosmetic Armor Toggle Button, while it is inactive
+			# Default: 4539717
+			# Range: 0 ~ 16777215
+			CosArmorToggleInactiveGradientEnd = 4539717
