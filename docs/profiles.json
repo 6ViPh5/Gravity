@@ -3052,8 +3052,9 @@
                     "display_name": "simplehats.json5",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/simplehats.json5",
                     "sha1": "a905cfe5279e7a09795ddff3ee54e0c78beb2b9a",
-                    "file_type": "mod",
-                    "install_path": "config/"
+                    "file_type": "config",
+                    "install_path": "config/",
+                    "pack_mode": "forced"
                 }
             ],
             "req_user_type": "exclusive",
