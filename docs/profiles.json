@@ -3074,6 +3074,13 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "sha1": "6cb7fc27cf920504cea00b95ba0add51050cf956",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
