@@ -101,9 +101,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "AsyncParticles-26.3.2.3+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/bbeY1LI1/AsyncParticles-26.3.2.3%2B26.3.jar",
-                    "sha1": "a9f09fc627022e2d1efdc7c5f4ee95f7092d8fd5",
+                    "name": "AsyncParticles-26.3.2.4+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/gWJP3hPx/AsyncParticles-26.3.2.4%2B26.3.jar",
+                    "sha1": "effde7bf6f01fb961fe42d78c9ce6cc827967a1f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "AsyncParticles",
@@ -114,7 +114,8 @@
                         "AsyncParticles-26.3.2.0-alpha.3+26.3.jar",
                         "AsyncParticles-26.3.2.0+26.3.jar",
                         "AsyncParticles-26.3.2.1+26.3.jar",
-                        "AsyncParticles-26.3.2.2+26.3.jar"
+                        "AsyncParticles-26.3.2.2+26.3.jar",
+                        "AsyncParticles-26.3.2.3+26.3.jar"
                     ]
                 },
                 {
@@ -1736,9 +1737,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "AsyncParticles-26.3.2.3+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/bbeY1LI1/AsyncParticles-26.3.2.3%2B26.3.jar",
-                    "sha1": "a9f09fc627022e2d1efdc7c5f4ee95f7092d8fd5",
+                    "name": "AsyncParticles-26.3.2.4+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/gWJP3hPx/AsyncParticles-26.3.2.4%2B26.3.jar",
+                    "sha1": "effde7bf6f01fb961fe42d78c9ce6cc827967a1f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "AsyncParticles",
@@ -1749,7 +1750,8 @@
                         "AsyncParticles-26.3.2.0-alpha.3+26.3.jar",
                         "AsyncParticles-26.3.2.0+26.3.jar",
                         "AsyncParticles-26.3.2.1+26.3.jar",
-                        "AsyncParticles-26.3.2.2+26.3.jar"
+                        "AsyncParticles-26.3.2.2+26.3.jar",
+                        "AsyncParticles-26.3.2.3+26.3.jar"
                     ]
                 },
                 {
@@ -3064,10 +3066,14 @@
                 },
                 {
                     "name": "asphodel_api-1.4.1+26.3-fabric.jar",
-                    "display_name": "Asphodel API",
                     "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/HHVrqQJN/asphodel_api-1.4.1%2B26.3-fabric.jar",
                     "sha1": "82e0b4df8f5fe976f72acda277668c09eee9e3d0",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Asphodel API",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -3681,9 +3687,9 @@
             ]
         },
         {
-            "name": "Essential_1-5-2_fabric_26-3.jar",
-            "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/zwAMiQ2J/Essential_1-5-2_fabric_26-3.jar",
-            "sha1": "237dfb76c44d98a2adc163e2fce3c48b491da31f",
+            "name": "Essential_1-5-2-1_fabric_26-3.jar",
+            "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/hVhDGbCl/Essential_1-5-2-1_fabric_26-3.jar",
+            "sha1": "73cad8a785aa58e43522da460daa6727faf767f1",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3695,7 +3701,8 @@
             "allowed_users": null,
             "replaces": [
                 "Essential_1-5-0-1_fabric_26-3.jar",
-                "Essential_1-5-1_fabric_26-3.jar"
+                "Essential_1-5-1_fabric_26-3.jar",
+                "Essential_1-5-2_fabric_26-3.jar"
             ]
         },
         {
