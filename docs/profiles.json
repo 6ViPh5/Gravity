@@ -6260,6 +6260,34 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
+        },
+        {
+            "name": "PlayerLadder-fabric-0.8.1+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/RAkSewwA/versions/RGE2MQQY/PlayerLadder-fabric-0.8.1%2B26.3.jar",
+            "sha1": "7c50cd804f3d9291d263b60d255226283579b9f0",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "New Super Player Ladder",
+            "dependencies": [
+                {
+                    "name": "fconfiglib-1.1.1.jar",
+                    "url": "https://cdn.modrinth.com/data/8cuS4dwo/versions/VEwOoOSv/fconfiglib-1.1.1.jar",
+                    "sha1": "73358371247e19574c49aff207e8129e1e462d63",
+                    "file_type": "mod"
+                }
+            ]
+        },
+        {
+            "name": "grabvillager-1.0.13-26.3.jar",
+            "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/BxiwPS5v/grabvillager-1.0.13-26.3.jar",
+            "sha1": "f929073e968fc1190a981f5c785e6b4d2d340962",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Grab Villager"
         }
     ]
 }
