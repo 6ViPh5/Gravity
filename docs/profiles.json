@@ -3066,10 +3066,14 @@
                 },
                 {
                     "name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
                     "sha1": "6cb7fc27cf920504cea00b95ba0add51050cf956",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -5962,9 +5966,9 @@
             "allowed_users": null
         },
         {
-            "name": "hotbar-keys-1.0.0+mc26.2-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/3FUDYT8E/hotbar-keys-1.0.0%2Bmc26.2-26.3.jar",
-            "sha1": "0314f0a4a6f4124e977d93426c5d00bfa4a5450d",
+            "name": "hotbar-keys-1.0.1+mc26.2.jar",
+            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/NBpC5SuT/hotbar-keys-1.0.1%2Bmc26.2.jar",
+            "sha1": "b20451a04b2e50ae2531ff3749de08a882961800",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5976,6 +5980,9 @@
             "allowed_users": null,
             "incompatible_with": [
                 "6ccd7543937d252b4c3eb0fbcd314bf93ea4ad01"
+            ],
+            "replaces": [
+                "hotbar-keys-1.0.0+mc26.2-26.3.jar"
             ]
         },
         {
@@ -5992,7 +5999,7 @@
             "dependencies": null,
             "allowed_users": null,
             "incompatible_with": [
-                "0314f0a4a6f4124e977d93426c5d00bfa4a5450d"
+                "b20451a04b2e50ae2531ff3749de08a882961800"
             ]
         },
         {
@@ -6216,9 +6223,9 @@
             ]
         },
         {
-            "name": "snappy_blocks-0.0.69-26.3-fabric.jar",
-            "url": "https://edge.forgecdn.net/files/9954/556/snappy_blocks-0.0.69-26.3-fabric.jar",
-            "sha1": "324813e67f2c50fcbc10bf275a5f8af45eb8cc33",
+            "name": "snappy_blocks-0.0.82-26.3-fabric.jar",
+            "url": "https://edge.forgecdn.net/files/10014/421/snappy_blocks-0.0.82-26.3-fabric.jar",
+            "sha1": "6d024bed62999f2e40544233f4dadb6094251137",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -6236,7 +6243,8 @@
                 "snappy_blocks-0.0.63-26.3-fabric.jar",
                 "snappy_blocks-0.0.64-26.3-fabric.jar",
                 "snappy_blocks-0.0.65-26.3-fabric.jar",
-                "snappy_blocks-0.0.68-26.3-fabric.jar"
+                "snappy_blocks-0.0.68-26.3-fabric.jar",
+                "snappy_blocks-0.0.69-26.3-fabric.jar"
             ]
         },
         {
