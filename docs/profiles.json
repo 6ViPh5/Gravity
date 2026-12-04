@@ -3109,10 +3109,10 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "snoblex-minigames-1_14_0-26_3.jar",
-                    "display_name": "snoblex-minigames-1_14_0-26_3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_14_0-26_3.jar",
-                    "sha1": "828ff9aa8883029ab38c9c560a063f34e6aed6e5",
+                    "name": "snoblex-minigames-1_14_1-26_3.jar",
+                    "display_name": "snoblex-minigames-1_14_1-26_3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_14_1-26_3.jar",
+                    "sha1": "46ff5e442f990686f86cf125b9701f242d31633b",
                     "file_type": "mod"
                 }
             ],
