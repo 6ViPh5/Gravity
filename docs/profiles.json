@@ -780,15 +780,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "fabric-api-0.141.6+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
-                    "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+                    "name": "fabric-api-0.141.7+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+                    "sha1": "e5805026aba354802b6117cc69ec483650909a73",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "fabric-api-0.141.6+1.21.11.jar"
+                    ]
                 },
                 {
                     "name": "sodium-fabric-0.8.12+mc1.21.11.jar",
@@ -1171,15 +1174,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "fabric-api-0.141.6+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
-                    "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+                    "name": "fabric-api-0.141.7+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+                    "sha1": "e5805026aba354802b6117cc69ec483650909a73",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "fabric-api-0.141.6+1.21.11.jar"
+                    ]
                 },
                 {
                     "name": "sodium-fabric-0.8.12+mc1.21.11.jar",
@@ -3054,15 +3060,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "asphodel_api-1.4.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/HHVrqQJN/asphodel_api-1.4.1%2B26.3-fabric.jar",
-                    "sha1": "82e0b4df8f5fe976f72acda277668c09eee9e3d0",
+                    "name": "asphodel_api-1.4.2+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/2ORDTWQW/asphodel_api-1.4.2%2B26.3-fabric.jar",
+                    "sha1": "25bdf9f4380a2eac0c660f7e8f9adc76a2680dae",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Asphodel API",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "asphodel_api-1.4.1+26.3-fabric.jar"
+                    ]
                 },
                 {
                     "name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
@@ -3071,6 +3080,38 @@
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "PlayerLadder-fabric-0.8.1+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/RAkSewwA/versions/RGE2MQQY/PlayerLadder-fabric-0.8.1%2B26.3.jar",
+                    "sha1": "7c50cd804f3d9291d263b60d255226283579b9f0",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "New Super Player Ladder",
+                    "req_user_type": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "grabvillager-1.0.13-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/BxiwPS5v/grabvillager-1.0.13-26.3.jar",
+                    "sha1": "f929073e968fc1190a981f5c785e6b4d2d340962",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Grab Villager",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "fconfiglib-1.1.1.jar",
+                    "url": "https://cdn.modrinth.com/data/8cuS4dwo/versions/VEwOoOSv/fconfiglib-1.1.1.jar",
+                    "sha1": "73358371247e19574c49aff207e8129e1e462d63",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
@@ -4703,9 +4744,9 @@
             "allowed_users": null
         },
         {
-            "name": "spatial-gui-1.13.1+26.3-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/ydVjiJ8N/spatial-gui-1.13.1%2B26.3-fabric.jar",
-            "sha1": "829c0d5145d87b93c484d1af290fba586ea93d27",
+            "name": "spatial-gui-1.13.2+26.3-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/8b9CnPz7/spatial-gui-1.13.2%2B26.3-fabric.jar",
+            "sha1": "f6b0ce8cc5edc916d6675a11de78675ebad1eae3",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4725,7 +4766,8 @@
                 "spatial-gui-1.11.1+26.3-fabric.jar",
                 "spatial-gui-1.12.0+26.3-fabric.jar",
                 "spatial-gui-1.12.0-hotfix+26.3-fabric.jar",
-                "spatial-gui-1.13.0+26.3-fabric.jar"
+                "spatial-gui-1.13.0+26.3-fabric.jar",
+                "spatial-gui-1.13.1+26.3-fabric.jar"
             ]
         },
         {
@@ -5966,9 +6008,9 @@
             "allowed_users": null
         },
         {
-            "name": "hotbar-keys-1.0.1+mc26.2.jar",
-            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/NBpC5SuT/hotbar-keys-1.0.1%2Bmc26.2.jar",
-            "sha1": "b20451a04b2e50ae2531ff3749de08a882961800",
+            "name": "hotbar-keys-1.1.0+mc26.2.jar",
+            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/ogAo8Pg9/hotbar-keys-1.1.0%2Bmc26.2.jar",
+            "sha1": "895c7a009d08c990d206138f31e7b0fdf517bfe8",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5982,7 +6024,8 @@
                 "6ccd7543937d252b4c3eb0fbcd314bf93ea4ad01"
             ],
             "replaces": [
-                "hotbar-keys-1.0.0+mc26.2-26.3.jar"
+                "hotbar-keys-1.0.0+mc26.2-26.3.jar",
+                "hotbar-keys-1.0.1+mc26.2.jar"
             ]
         },
         {
@@ -5999,7 +6042,7 @@
             "dependencies": null,
             "allowed_users": null,
             "incompatible_with": [
-                "b20451a04b2e50ae2531ff3749de08a882961800"
+                "895c7a009d08c990d206138f31e7b0fdf517bfe8"
             ]
         },
         {
@@ -6260,34 +6303,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "PlayerLadder-fabric-0.8.1+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/RAkSewwA/versions/RGE2MQQY/PlayerLadder-fabric-0.8.1%2B26.3.jar",
-            "sha1": "7c50cd804f3d9291d263b60d255226283579b9f0",
-            "file_type": "mod",
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "New Super Player Ladder",
-            "dependencies": [
-                {
-                    "name": "fconfiglib-1.1.1.jar",
-                    "url": "https://cdn.modrinth.com/data/8cuS4dwo/versions/VEwOoOSv/fconfiglib-1.1.1.jar",
-                    "sha1": "73358371247e19574c49aff207e8129e1e462d63",
-                    "file_type": "mod"
-                }
-            ]
-        },
-        {
-            "name": "grabvillager-1.0.13-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/BxiwPS5v/grabvillager-1.0.13-26.3.jar",
-            "sha1": "f929073e968fc1190a981f5c785e6b4d2d340962",
-            "file_type": "mod",
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "Grab Villager"
         }
     ]
 }
