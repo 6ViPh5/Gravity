@@ -237,9 +237,9 @@
                     ]
                 },
                 {
-                    "name": "fabric-api-0.168.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
-                    "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+                    "name": "fabric-api-0.169.0+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+                    "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
@@ -255,7 +255,8 @@
                         "fabric-api-0.165.2+26.3.jar",
                         "fabric-api-0.166.0+26.3.jar",
                         "fabric-api-0.166.2+26.3.jar",
-                        "fabric-api-0.167.0+26.3.jar"
+                        "fabric-api-0.167.0+26.3.jar",
+                        "fabric-api-0.168.0+26.3.jar"
                     ]
                 },
                 {
@@ -1879,9 +1880,9 @@
                     ]
                 },
                 {
-                    "name": "fabric-api-0.168.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
-                    "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+                    "name": "fabric-api-0.169.0+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+                    "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
@@ -1897,7 +1898,8 @@
                         "fabric-api-0.165.2+26.3.jar",
                         "fabric-api-0.166.0+26.3.jar",
                         "fabric-api-0.166.2+26.3.jar",
-                        "fabric-api-0.167.0+26.3.jar"
+                        "fabric-api-0.167.0+26.3.jar",
+                        "fabric-api-0.168.0+26.3.jar"
                     ]
                 },
                 {
@@ -3063,17 +3065,6 @@
                     ]
                 },
                 {
-                    "name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
-                    "sha1": "6cb7fc27cf920504cea00b95ba0add51050cf956",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "snoblex-minigames-1_13_1-26_3-patched-es-pixel.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "PlayerLadder-fabric-0.8.1+26.3.jar",
                     "url": "https://cdn.modrinth.com/data/RAkSewwA/versions/RGE2MQQY/PlayerLadder-fabric-0.8.1%2B26.3.jar",
                     "sha1": "7c50cd804f3d9291d263b60d255226283579b9f0",
@@ -3108,9 +3099,20 @@
                 },
                 {
                     "name": "viph-ideas-10.0+26.3.jar",
-                    "display_name": "viph-ideas-10.0+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-10.0+26.3.jar",
                     "sha1": "fb856a89b5fdf13fcc3c6e0b2929ca0ef5613d1a",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-10.0+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "snoblex-minigames-1_14_0-26_3.jar",
+                    "display_name": "snoblex-minigames-1_14_0-26_3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/snoblex-minigames-1_14_0-26_3.jar",
+                    "sha1": "828ff9aa8883029ab38c9c560a063f34e6aed6e5",
                     "file_type": "mod"
                 }
             ],
