@@ -3413,9 +3413,9 @@
     ],
     "optional_mods": [
         {
-            "name": "iris-fabric-1.11.7+mc26.3.jar",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
-            "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+            "name": "iris-fabric-1.12.3+mc26.3.jar",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
+            "sha1": "49a06bbc38247351712248fcca0609e3e408a7aa",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3459,6 +3459,9 @@
             "allowed_users": null,
             "incompatible_with": [
                 "4535f7b2d81efd1683961468d47236595b066043"
+            ],
+            "replaces": [
+                "iris-fabric-1.11.7+mc26.3.jar"
             ]
         },
         {
@@ -4866,7 +4869,7 @@
             "dependencies": null,
             "allowed_users": null,
             "incompatible_with": [
-                "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c"
+                "49a06bbc38247351712248fcca0609e3e408a7aa"
             ]
         },
         {
@@ -6337,6 +6340,24 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
+        },
+        {
+            "name": "litematica-fabric-26.3-0.29.2.jar",
+            "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/wY6SgUwn/litematica-fabric-26.3-0.29.2.jar",
+            "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Litematica",
+            "dependencies": [
+                {
+                    "name": "malilib-fabric-26.3-0.30.3.jar",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
+                    "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
+                    "file_type": "mod"
+                }
+            ]
         }
     ]
 }
