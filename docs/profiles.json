@@ -529,13 +529,23 @@
                     "name": "sodium-fabric-0.9.3+mc26.3.jar",
                     "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
                     "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "sodium-extra-fabric-0.9.6+mc26.3.jar",
                     "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/OoLJ6law/sodium-extra-fabric-0.9.6%2Bmc26.3.jar",
                     "sha1": "34944ad8c8cda5cdb3ed16d0e899b8a2854dbf42",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -5174,23 +5184,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "mclogger-1.1.2.jar",
-            "url": "https://cdn.modrinth.com/data/d64ioX2q/versions/3guNTSaS/mclogger-1.1.2.jar",
-            "sha1": "91db065de2c106c67ab31f9c629f3eef9405a269",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "opt1.21",
-                "pvp1.9"
-            ],
-            "display_name": "Chat Logger",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": [
-                "6ViPh5"
-            ]
         },
         {
             "name": "skinlayers3d-fabric-1.11.4-mc1.21.11.jar",
