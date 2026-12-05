@@ -1,4 +1,5 @@
 {
+    "serverIp": "pgsql-sedative.tun.ply.gg",
     "profiles": [
         {
             "id": "vanilla",
@@ -319,15 +320,18 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.20-build.2.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/pa9cAfYg/modernfix-5.27.20-build.2.jar",
-                    "sha1": "b63337e801fbf2cb420a049d69220c56e083f514",
+                    "name": "modernfix-5.27.21-build.1.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar",
+                    "sha1": "a5d4217e63555d6076ee123128acec89bdfb4682",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "modernfix-5.27.20-build.2.jar"
+                    ]
                 },
                 {
                     "name": "modmenu-21.0.2.jar",
@@ -520,6 +524,18 @@
                     "replaces": [
                         "Ixeris-4.6.10+26.3-fabric.jar"
                     ]
+                },
+                {
+                    "name": "sodium-fabric-0.9.3+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+                    "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "sodium-extra-fabric-0.9.6+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/OoLJ6law/sodium-extra-fabric-0.9.6%2Bmc26.3.jar",
+                    "sha1": "34944ad8c8cda5cdb3ed16d0e899b8a2854dbf42",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -685,8 +701,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/FlcDHEv4/SodiumTranslations.zip",
-                    "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/b44ffYLN/SodiumTranslations.zip",
+                    "sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -734,9 +750,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "cursorcenteredfix-1.4.1-fabric+1.14.4-1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/3Vf97jLY/versions/3IwwB1QA/cursorcenteredfix-1.4.1-fabric%2B1.14.4-1.21.11.jar",
-                    "sha1": "13bb561acbe3ab6147a4645a2e7d687e3e4a3e9e",
+                    "name": "cursorcenteredfix-1.4.2-fabric+1.14.4-1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/3Vf97jLY/versions/jIi2e61F/cursorcenteredfix-1.4.2-fabric%2B1.14.4-1.21.11.jar",
+                    "sha1": "3727e62342495bc17bac8f3995ece93885d51298",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "CursorCentered Fix",
@@ -744,7 +760,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "cursorcenteredfix-1.3.0-fabric+1.14.4-1.21.11.jar"
+                        "cursorcenteredfix-1.3.0-fabric+1.14.4-1.21.11.jar",
+                        "cursorcenteredfix-1.4.1-fabric+1.14.4-1.21.11.jar"
                     ]
                 },
                 {
@@ -1079,8 +1096,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/FlcDHEv4/SodiumTranslations.zip",
-                    "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/b44ffYLN/SodiumTranslations.zip",
+                    "sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1128,9 +1145,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "cursorcenteredfix-1.4.1-fabric+1.14.4-1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/3Vf97jLY/versions/3IwwB1QA/cursorcenteredfix-1.4.1-fabric%2B1.14.4-1.21.11.jar",
-                    "sha1": "13bb561acbe3ab6147a4645a2e7d687e3e4a3e9e",
+                    "name": "cursorcenteredfix-1.4.2-fabric+1.14.4-1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/3Vf97jLY/versions/jIi2e61F/cursorcenteredfix-1.4.2-fabric%2B1.14.4-1.21.11.jar",
+                    "sha1": "3727e62342495bc17bac8f3995ece93885d51298",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "CursorCentered Fix",
@@ -1138,7 +1155,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "cursorcenteredfix-1.3.0-fabric+1.14.4-1.21.11.jar"
+                        "cursorcenteredfix-1.3.0-fabric+1.14.4-1.21.11.jar",
+                        "cursorcenteredfix-1.4.1-fabric+1.14.4-1.21.11.jar"
                     ]
                 },
                 {
@@ -1603,9 +1621,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.21.11-fabric-1.10.4.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/U0BXcWdK/OneConfig-1.21.11-fabric-1.10.4.jar",
-                    "sha1": "1a75681649bfffe3663bc1aa3a08acee290f084f",
+                    "name": "OneConfig-1.21.11-fabric-1.11.0.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/LHkUjKP2/OneConfig-1.21.11-fabric-1.11.0.jar",
+                    "sha1": "8278fac570bcdf4af87efc07252a32b6d806d2e1",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1627,13 +1645,14 @@
                         "OneConfig-1.21.11-fabric-1.9.3.jar",
                         "OneConfig-1.21.11-fabric-1.9.4.jar",
                         "OneConfig-1.21.11-fabric-1.9.5.jar",
-                        "OneConfig-1.21.11-fabric-1.10.1.jar"
+                        "OneConfig-1.21.11-fabric-1.10.1.jar",
+                        "OneConfig-1.21.11-fabric-1.10.4.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.1.2.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/eCVfhBpC/polycompose-1.21.11-fabric-3.1.2.jar",
-                    "sha1": "952090834b7cafc9874919972e2016a9fa881a0c",
+                    "name": "polycompose-1.21.11-fabric-3.1.3.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/NZXLrjno/polycompose-1.21.11-fabric-3.1.3.jar",
+                    "sha1": "23ca08a5fec0adafce7ea13e4ac873d149d5f926",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1648,7 +1667,8 @@
                         "polycompose-1.21.11-fabric-3.0.6.jar",
                         "polycompose-1.21.11-fabric-3.0.9.jar",
                         "polycompose-1.21.11-fabric-3.0.10.jar",
-                        "polycompose-1.21.11-fabric-3.1.1.jar"
+                        "polycompose-1.21.11-fabric-3.1.1.jar",
+                        "polycompose-1.21.11-fabric-3.1.2.jar"
                     ]
                 }
             ],
@@ -1962,15 +1982,18 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.20-build.2.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/pa9cAfYg/modernfix-5.27.20-build.2.jar",
-                    "sha1": "b63337e801fbf2cb420a049d69220c56e083f514",
+                    "name": "modernfix-5.27.21-build.1.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar",
+                    "sha1": "a5d4217e63555d6076ee123128acec89bdfb4682",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "modernfix-5.27.20-build.2.jar"
+                    ]
                 },
                 {
                     "name": "modmenu-21.0.2.jar",
@@ -2564,15 +2587,18 @@
                     ]
                 },
                 {
-                    "name": "lithostitched-2.0.6-fabric-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/pZgI6b2t/lithostitched-2.0.6-fabric-26.3.jar",
-                    "sha1": "c1b73f95795985bbede0b6d43513304448bc5603",
+                    "name": "lithostitched-2.0.8-fabric-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/bP80o08Y/lithostitched-2.0.8-fabric-26.3.jar",
+                    "sha1": "fd225c6407c1e104c70be0d35ffd9f6ae241eb77",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "lithostitched-2.0.6-fabric-26.3.jar"
+                    ]
                 },
                 {
                     "name": "naturalist-2.0.7-fabric-26.3.jar",
@@ -2879,15 +2905,18 @@
                     ]
                 },
                 {
-                    "name": "decorationx_christmas-1.2.0-fabric-26.3.jar",
-                    "url": "https://edge.forgecdn.net/files/9846/847/decorationx_christmas-1.2.0-fabric-26.3.jar",
-                    "sha1": "65353f3a46de1e1f43fde63d973b1f9540f98ab2",
+                    "name": "decorationx_christmas-1.2.1-fabric-26.3.jar",
+                    "url": "https://edge.forgecdn.net/files/10058/350/decorationx_christmas-1.2.1-fabric-26.3.jar",
+                    "sha1": "8928b48892305b4accae698af0a6fe29b7e99dba",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "DecorationX: Christmas",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "decorationx_christmas-1.2.0-fabric-26.3.jar"
+                    ]
                 },
                 {
                     "name": "bettersmoke-0.1.2+26.3.jar",
@@ -2948,15 +2977,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "cosmeticarmornext-fabric-26.3-v7.jar",
-                    "url": "https://edge.forgecdn.net/files/9796/44/cosmeticarmornext-fabric-26.3-v7.jar",
-                    "sha1": "2f2ef9d8c46ca8340532469691ca38e323ad90b3",
+                    "name": "cosmeticarmornext-fabric-26.3-v8.jar",
+                    "url": "https://edge.forgecdn.net/files/10045/309/cosmeticarmornext-fabric-26.3-v8.jar",
+                    "sha1": "3c321dabb5bf8c3ecf0178c35dce59bf0cf3569f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "cosmeticarmornext-fabric-26.3-v7.jar"
+                    ]
                 },
                 {
                     "name": "fancymenu_fabric_3.11.0_MC_26.3.jar",
@@ -3110,10 +3142,14 @@
                 },
                 {
                     "name": "viph-ideas-10.5+26.3.jar",
-                    "display_name": "viph-ideas-10.5+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-10.5+26.3.jar",
                     "sha1": "45bfe62d60f933505c55a476ff48dcbe1771d692",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-10.5+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -4743,9 +4779,9 @@
             "allowed_users": null
         },
         {
-            "name": "spatial-gui-1.13.2+26.3-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/8b9CnPz7/spatial-gui-1.13.2%2B26.3-fabric.jar",
-            "sha1": "f6b0ce8cc5edc916d6675a11de78675ebad1eae3",
+            "name": "spatial-gui-1.13.2-hotfix+26.3-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/s1XY1Onw/spatial-gui-1.13.2-hotfix%2B26.3-fabric.jar",
+            "sha1": "4dfd26280de5a8021b4a01e44c7e8535b6f2d917",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4766,7 +4802,8 @@
                 "spatial-gui-1.12.0+26.3-fabric.jar",
                 "spatial-gui-1.12.0-hotfix+26.3-fabric.jar",
                 "spatial-gui-1.13.0+26.3-fabric.jar",
-                "spatial-gui-1.13.1+26.3-fabric.jar"
+                "spatial-gui-1.13.1+26.3-fabric.jar",
+                "spatial-gui-1.13.2+26.3-fabric.jar"
             ]
         },
         {
@@ -4850,9 +4887,9 @@
             ]
         },
         {
-            "name": "showthelyrics-2.2.1-26.3.jar",
-            "url": "https://edge.forgecdn.net/files/9947/439/showthelyrics-2.2.1-26.3.jar",
-            "sha1": "d71027d6994bc3d164ee3a034306e8dfddbbf4c9",
+            "name": "showthelyrics-2.2.2-26.3.jar",
+            "url": "https://edge.forgecdn.net/files/10044/314/showthelyrics-2.2.2-26.3.jar",
+            "sha1": "68e8f22bb027d5a7095cc9768554856fd220a107",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4867,7 +4904,8 @@
                 "showthelyrics-2.1.4-26.3.jar",
                 "showthelyrics-2.1.5-26.3.jar",
                 "showthelyrics-2.1.6-26.3.jar",
-                "showthelyrics-2.2.0-26.3.jar"
+                "showthelyrics-2.2.0-26.3.jar",
+                "showthelyrics-2.2.1-26.3.jar"
             ]
         },
         {
@@ -5329,7 +5367,7 @@
             "dependencies": [],
             "allowed_users": null,
             "incompatible_with": [
-                "bdce884a74289aa5b9d2d162dbf21f02ab368857"
+                "0f2d83ebfc127cf274f7ef36dbf6b4e3701cd24a"
             ]
         },
         {
@@ -5958,9 +5996,9 @@
             "allowed_users": null
         },
         {
-            "name": "hotbar-keys-1.0.2+mc1.21.11.jar",
-            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/lebivQyA/hotbar-keys-1.0.2%2Bmc1.21.11.jar",
-            "sha1": "bdce884a74289aa5b9d2d162dbf21f02ab368857",
+            "name": "hotbar-keys-fabric-1.1.1+mc1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/Z8NvN6kI/hotbar-keys-fabric-1.1.1%2Bmc1.21.11.jar",
+            "sha1": "0f2d83ebfc127cf274f7ef36dbf6b4e3701cd24a",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5972,6 +6010,9 @@
             "allowed_users": null,
             "incompatible_with": [
                 "BEDB628F9102357A55E0B0B0393B50A4BB714F3E"
+            ],
+            "replaces": [
+                "hotbar-keys-1.0.2+mc1.21.11.jar"
             ]
         },
         {
@@ -6007,9 +6048,9 @@
             "allowed_users": null
         },
         {
-            "name": "hotbar-keys-1.1.0+mc26.2.jar",
-            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/ogAo8Pg9/hotbar-keys-1.1.0%2Bmc26.2.jar",
-            "sha1": "895c7a009d08c990d206138f31e7b0fdf517bfe8",
+            "name": "hotbar-keys-fabric-1.1.2+mc26.2.jar",
+            "url": "https://cdn.modrinth.com/data/kXs8LCSd/versions/z4Dzcr1f/hotbar-keys-fabric-1.1.2%2Bmc26.2.jar",
+            "sha1": "332f0126761760b3536ac8946290ce33ce888e91",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -6024,7 +6065,8 @@
             ],
             "replaces": [
                 "hotbar-keys-1.0.0+mc26.2-26.3.jar",
-                "hotbar-keys-1.0.1+mc26.2.jar"
+                "hotbar-keys-1.0.1+mc26.2.jar",
+                "hotbar-keys-1.1.0+mc26.2.jar"
             ]
         },
         {
@@ -6041,7 +6083,7 @@
             "dependencies": null,
             "allowed_users": null,
             "incompatible_with": [
-                "895c7a009d08c990d206138f31e7b0fdf517bfe8"
+                "332f0126761760b3536ac8946290ce33ce888e91"
             ]
         },
         {
