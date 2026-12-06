@@ -305,9 +305,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "lithium-fabric-0.26.4+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar",
-                    "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
+                    "name": "lithium-fabric-0.26.5+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+                    "sha1": "ea61a6f4b777b6ed9fad82fae361fd72ead710ec",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Lithium",
@@ -316,7 +316,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "lithium-fabric-0.26.2+mc26.3.jar",
-                        "lithium-fabric-0.26.3+mc26.3.jar"
+                        "lithium-fabric-0.26.3+mc26.3.jar",
+                        "lithium-fabric-0.26.4+mc26.3.jar"
                     ]
                 },
                 {
@@ -1977,9 +1978,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "lithium-fabric-0.26.4+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar",
-                    "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
+                    "name": "lithium-fabric-0.26.5+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+                    "sha1": "ea61a6f4b777b6ed9fad82fae361fd72ead710ec",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Lithium",
@@ -1988,7 +1989,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "lithium-fabric-0.26.2+mc26.3.jar",
-                        "lithium-fabric-0.26.3+mc26.3.jar"
+                        "lithium-fabric-0.26.3+mc26.3.jar",
+                        "lithium-fabric-0.26.4+mc26.3.jar"
                     ]
                 },
                 {
@@ -2445,9 +2447,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diorama-0.11.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/tczgYwKG/diorama-0.11.0%2B26.3.jar",
-                    "sha1": "ebe694063a132a7fa558f922ef390448ffb4bbd3",
+                    "name": "diorama-0.13.0+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar",
+                    "sha1": "7698651ecba04c7d321b719705dd9333aaf94eec",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Diorama",
@@ -2465,7 +2467,8 @@
                         "diorama-0.9.0+26.3.jar",
                         "diorama-0.10.0+26.3.jar",
                         "diorama-0.10.1+26.3.jar",
-                        "diorama-0.10.2+26.3.jar"
+                        "diorama-0.10.2+26.3.jar",
+                        "diorama-0.11.0+26.3.jar"
                     ]
                 },
                 {
@@ -3151,15 +3154,11 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viph-ideas-10.5+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-10.5+26.3.jar",
-                    "sha1": "45bfe62d60f933505c55a476ff48dcbe1771d692",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viph-ideas-10.5+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "viph-ideas-10.8+26.3.jar",
+                    "display_name": "viph-ideas-10.8+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-10.8+26.3.jar",
+                    "sha1": "6a0000da34bd8f7f57a67358aaff7d87deb8ce48",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -4873,9 +4872,9 @@
             ]
         },
         {
-            "name": "diorama-0.11.0+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/tczgYwKG/diorama-0.11.0%2B26.3.jar",
-            "sha1": "ebe694063a132a7fa558f922ef390448ffb4bbd3",
+            "name": "diorama-0.13.0+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar",
+            "sha1": "7698651ecba04c7d321b719705dd9333aaf94eec",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4896,7 +4895,8 @@
                 "diorama-0.9.0+26.3.jar",
                 "diorama-0.10.0+26.3.jar",
                 "diorama-0.10.1+26.3.jar",
-                "diorama-0.10.2+26.3.jar"
+                "diorama-0.10.2+26.3.jar",
+                "diorama-0.11.0+26.3.jar"
             ]
         },
         {
