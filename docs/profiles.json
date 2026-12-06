@@ -2959,17 +2959,6 @@
                     ]
                 },
                 {
-                    "name": "gameboy-addon-1.0.6.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.0.6.jar",
-                    "sha1": "5695c419399ff7e342a6cd52bf9cd628f010dc30",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "gameboy-addon-1.0.6.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "simplehats-fabric-26.3-0.4.1.jar",
                     "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/sB91TMqR/simplehats-fabric-26.3-0.4.1.jar",
                     "sha1": "49a183350017af0cbee0500546daa3ddf7ebe287",
@@ -3006,15 +2995,18 @@
                     ]
                 },
                 {
-                    "name": "fancymenu_fabric_3.11.0_MC_26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/8YMAoxde/fancymenu_fabric_3.11.0_MC_26.3.jar",
-                    "sha1": "511d351ade0b0f4ab9db9429f77bae0e8674d993",
+                    "name": "fancymenu_fabric_3.11.1_MC_26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/qeRUHtnx/fancymenu_fabric_3.11.1_MC_26.3.jar",
+                    "sha1": "712f40202289d14753ce8b9e7d882029c5097ebd",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "fancymenu_fabric_3.11.0_MC_26.3.jar"
+                    ]
                 },
                 {
                     "name": "konkrete_fabric_1.11.1_MC_26.3.jar",
@@ -3165,6 +3157,13 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "gameboy-addon-1.2.0.jar",
+                    "display_name": "gameboy-addon-1.2.0.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.2.0.jar",
+                    "sha1": "3d5cc6a7162bfae8bb4d8d9658ce5ef84f4b6b3e",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -6291,13 +6290,17 @@
         },
         {
             "name": "iris-fabric-1.11.7+mc26.3.jar",
-            "display_name": "Iris Shaders",
             "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
             "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
             "file_type": "mod",
+            "install_path": null,
             "target_profiles": [
                 "srvsurv"
             ],
+            "display_name": "Iris Shaders",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
             "locked": true
         }
     ]
