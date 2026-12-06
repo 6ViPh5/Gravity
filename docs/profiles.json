@@ -6290,14 +6290,14 @@
             "allowed_users": null
         },
         {
-            "name": "iris-fabric-1.12.3+mc26.3.jar",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
-            "sha1": "49a06bbc38247351712248fcca0609e3e408a7aa",
+            "name": "iris-fabric-1.11.7+mc26.3.jar",
+            "display_name": "Iris Shaders",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
+            "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
             "file_type": "mod",
             "target_profiles": [
                 "srvsurv"
             ],
-            "display_name": "Iris Shaders",
             "locked": true
         }
     ]
