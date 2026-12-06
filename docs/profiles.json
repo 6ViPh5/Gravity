@@ -6340,24 +6340,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "litematica-fabric-26.3-0.29.2.jar",
-            "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/wY6SgUwn/litematica-fabric-26.3-0.29.2.jar",
-            "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
-            "file_type": "mod",
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "Litematica",
-            "dependencies": [
-                {
-                    "name": "malilib-fabric-26.3-0.30.3.jar",
-                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
-                    "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
-                    "file_type": "mod"
-                }
-            ]
         }
     ]
 }
