@@ -528,26 +528,32 @@
                     ]
                 },
                 {
-                    "name": "sodium-fabric-0.9.3+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
-                    "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f",
+                    "name": "sodium-fabric-0.9.4-beta.3+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/iIO4qf2H/sodium-fabric-0.9.4-beta.3%2Bmc26.3.jar",
+                    "sha1": "343394801cc350d779da4b1551f92f74eb8684ee",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "sodium-fabric-0.9.3+mc26.3.jar"
+                    ]
                 },
                 {
-                    "name": "sodium-extra-fabric-0.9.6+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/OoLJ6law/sodium-extra-fabric-0.9.6%2Bmc26.3.jar",
-                    "sha1": "34944ad8c8cda5cdb3ed16d0e899b8a2854dbf42",
+                    "name": "sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/9bFF8JOV/sodium-extra-fabric-0.9.7-beta.2%2Bmc26.3.jar",
+                    "sha1": "36559611e726a886aa4391c922cbc609d0935bdd",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "sodium-extra-fabric-0.9.6+mc26.3.jar"
+                    ]
                 }
             ],
             "req_user_type": null,
@@ -1609,9 +1615,9 @@
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.2+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/xaJLCZJt/evergreenhud-3.10.2%2B1.21.11.jar",
-                    "sha1": "ceea7e74f53592b71e52c0df43c3c1ec11b78f99",
+                    "name": "evergreenhud-3.10.3+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/dA9JZJ7q/evergreenhud-3.10.3%2B1.21.11.jar",
+                    "sha1": "d279c82cded39e09e5987b95390c108b40507712",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "EvergreenHUD (FPS / CPS / Keystrokes HUD)",
@@ -1629,7 +1635,8 @@
                         "evergreenhud-3.9.18+1.21.11.jar",
                         "evergreenhud-3.9.19+1.21.11.jar",
                         "evergreenhud-3.10.0+1.21.11.jar",
-                        "evergreenhud-3.10.1+1.21.11.jar"
+                        "evergreenhud-3.10.1+1.21.11.jar",
+                        "evergreenhud-3.10.2+1.21.11.jar"
                     ]
                 },
                 {
@@ -3160,10 +3167,14 @@
                 },
                 {
                     "name": "gameboy-addon-1.2.0.jar",
-                    "display_name": "gameboy-addon-1.2.0.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.2.0.jar",
                     "sha1": "3d5cc6a7162bfae8bb4d8d9658ce5ef84f4b6b3e",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "gameboy-addon-1.2.0.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -3396,9 +3407,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "!mixinbooter-12.6.jar",
-                    "url": "https://edge.forgecdn.net/files/9960/530/!mixinbooter-12.6.jar",
-                    "sha1": "8cf84bcb0ad97038632af3e14fbd9d14f510eb05",
+                    "name": "!mixinbooter-12.7.jar",
+                    "url": "https://edge.forgecdn.net/files/10090/201/!mixinbooter-12.7.jar",
+                    "sha1": "2e54c4689397c5a1f95fd1c4f65986d695d09808",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3406,7 +3417,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "!mixinbooter-12.5.jar"
+                        "!mixinbooter-12.5.jar",
+                        "!mixinbooter-12.6.jar"
                     ]
                 }
             ],
