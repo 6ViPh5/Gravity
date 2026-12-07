@@ -3170,10 +3170,14 @@
                 },
                 {
                     "name": "viph-ideas-11.2+26.3.jar",
-                    "display_name": "viph-ideas-11.2+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-11.2+26.3.jar",
                     "sha1": "f202bc4f65a29f4badce1c623c642960c53bcca9",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-11.2+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -3187,9 +3191,9 @@
                 "joaco_mh_eli",
                 "MisticoGalactico",
                 "PabloR__",
-                "Fiumba2476"
-            ],
-            "is_upcoming": null
+                "Fiumba2476",
+                "Jefffrito"
+            ]
         },
         {
             "id": "pvp1.8.9",
