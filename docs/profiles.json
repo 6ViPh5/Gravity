@@ -3177,10 +3177,14 @@
                 },
                 {
                     "name": "gameboy-addon-1.3.0.jar",
-                    "display_name": "gameboy-addon-1.3.0.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/gameboy-addon-1.3.0.jar",
                     "sha1": "3501d272bbd2230073f07afdfb862eade768f416",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "gameboy-addon-1.3.0.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -5088,6 +5092,9 @@
             ],
             "allowed_users": null,
             "exclusive_group": "sky",
+            "incompatible_with": [
+                "8b9a8f7afd8a7adc9b6ae66c197566ec855e94f2"
+            ],
             "replaces": [
                 "nuit-fabric-1.0.0-beta.2+mc1.21.11.jar"
             ]
@@ -5264,7 +5271,10 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null,
-            "exclusive_group": "sky"
+            "exclusive_group": "sky",
+            "incompatible_with": [
+                "55c7e574c5b7254d8faba1ee13a484ae23c6abf7"
+            ]
         },
         {
             "name": "immersive-hotbar-1.3.0-1.21.9-1.21.11.jar",
