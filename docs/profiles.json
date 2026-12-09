@@ -190,9 +190,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.15-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/nFpkhGzf/entity_model_features-3.3.15-26.3-fabric.jar",
-                    "sha1": "119998973307a177bfcd78a1c64ec523e372bd07",
+                    "name": "entity_model_features-3.3.16-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/GVxY2L5M/entity_model_features-3.3.16-26.3-fabric.jar",
+                    "sha1": "66860286e2e3a87e684734d238449401b68e4423",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -203,13 +203,14 @@
                         "entity_model_features-3.3.10-26.3-fabric.jar",
                         "entity_model_features-3.3.11-26.3-fabric.jar",
                         "entity_model_features-3.3.12-26.3-fabric.jar",
-                        "entity_model_features-3.3.13-26.3-fabric.jar"
+                        "entity_model_features-3.3.13-26.3-fabric.jar",
+                        "entity_model_features-3.3.15-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.8-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/tQx5oshc/entity_texture_features-7.2.8-26.3-fabric.jar",
-                    "sha1": "6768605286eb7f6719702dacf3390a838d20f141",
+                    "name": "entity_texture_features-7.2.9-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/vkh5x5qi/entity_texture_features-7.2.9-26.3-fabric.jar",
+                    "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -219,7 +220,8 @@
                     "replaces": [
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
-                        "entity_texture_features-7.2.7-26.3-fabric.jar"
+                        "entity_texture_features-7.2.7-26.3-fabric.jar",
+                        "entity_texture_features-7.2.8-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -724,8 +726,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/b44ffYLN/SodiumTranslations.zip",
-                    "sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/TIpF6VOz/SodiumTranslations.zip",
+                    "sha1": "e183920fe24c610967d164dc998f2eef986d2319",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1120,8 +1122,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/b44ffYLN/SodiumTranslations.zip",
-                    "sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/TIpF6VOz/SodiumTranslations.zip",
+                    "sha1": "e183920fe24c610967d164dc998f2eef986d2319",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1880,9 +1882,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.15-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/nFpkhGzf/entity_model_features-3.3.15-26.3-fabric.jar",
-                    "sha1": "119998973307a177bfcd78a1c64ec523e372bd07",
+                    "name": "entity_model_features-3.3.16-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/GVxY2L5M/entity_model_features-3.3.16-26.3-fabric.jar",
+                    "sha1": "66860286e2e3a87e684734d238449401b68e4423",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -1893,13 +1895,14 @@
                         "entity_model_features-3.3.10-26.3-fabric.jar",
                         "entity_model_features-3.3.11-26.3-fabric.jar",
                         "entity_model_features-3.3.12-26.3-fabric.jar",
-                        "entity_model_features-3.3.13-26.3-fabric.jar"
+                        "entity_model_features-3.3.13-26.3-fabric.jar",
+                        "entity_model_features-3.3.15-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.8-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/tQx5oshc/entity_texture_features-7.2.8-26.3-fabric.jar",
-                    "sha1": "6768605286eb7f6719702dacf3390a838d20f141",
+                    "name": "entity_texture_features-7.2.9-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/vkh5x5qi/entity_texture_features-7.2.9-26.3-fabric.jar",
+                    "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -1909,7 +1912,8 @@
                     "replaces": [
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
-                        "entity_texture_features-7.2.7-26.3-fabric.jar"
+                        "entity_texture_features-7.2.7-26.3-fabric.jar",
+                        "entity_texture_features-7.2.8-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2397,15 +2401,18 @@
                     ]
                 },
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 },
                 {
                     "name": "accelerated-decay-fabric-26.3.0.1.jar",
@@ -2745,9 +2752,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.88.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/8HffVXqM/collective-26.3.0-8.88.jar",
-                    "sha1": "8d4e1db8affe763b7a574cae7ec2ecf1c1489d89",
+                    "name": "collective-26.3.0-8.89.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/ZCSR6kTO/collective-26.3.0-8.89.jar",
+                    "sha1": "12ec2532198651758ecf17bd333d9da038e53b46",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2763,7 +2770,8 @@
                         "collective-26.3.0-8.84.jar",
                         "collective-26.3.0-8.85.jar",
                         "collective-26.3.0-8.86.jar",
-                        "collective-26.3.0-8.87.jar"
+                        "collective-26.3.0-8.87.jar",
+                        "collective-26.3.0-8.88.jar"
                     ]
                 },
                 {
@@ -3538,9 +3546,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -3550,7 +3558,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 }
             ],
             "allowed_users": null,
@@ -3633,9 +3643,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -3645,7 +3655,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 }
             ],
             "allowed_users": null,
@@ -3845,9 +3857,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -3857,7 +3869,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 }
             ],
             "allowed_users": null,
@@ -4523,9 +4537,9 @@
                     ]
                 },
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4535,7 +4549,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 }
             ],
             "allowed_users": null,
@@ -4628,9 +4644,9 @@
                     ]
                 },
                 {
-                    "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-                    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+                    "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4640,7 +4656,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
+                    ]
                 }
             ],
             "allowed_users": null
@@ -5215,9 +5233,9 @@
             ]
         },
         {
-            "name": "cirrus-fabric-1.21.11-1.4.2.jar",
-            "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/aBq02wPt/cirrus-fabric-1.21.11-1.4.2.jar",
-            "sha1": "3ba96347b8c6a0c021850e55fccc2d38da8dc1ce",
+            "name": "cirrus-fabric-1.21.11-1.4.3.jar",
+            "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/MfI010Km/cirrus-fabric-1.21.11-1.4.3.jar",
+            "sha1": "60802e3c7cca56629328dd703f050651fc1a3e0d",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5247,7 +5265,8 @@
             "exclusive_group": "sky",
             "replaces": [
                 "cirrus-fabric-1.21.11-1.2.1.jar",
-                "cirrus-fabric-1.21.11-1.4.1.jar"
+                "cirrus-fabric-1.21.11-1.4.1.jar",
+                "cirrus-fabric-1.21.11-1.4.2.jar"
             ]
         },
         {
