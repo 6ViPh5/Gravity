@@ -3340,10 +3340,14 @@
                 },
                 {
                     "name": "viph-ideas-12.6+26.3.jar",
-                    "display_name": "viph-ideas-12.6+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-12.6+26.3.jar",
                     "sha1": "bf687c454c57508f55185826d42f64e160e6802e",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-12.6+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -6502,7 +6506,20 @@
             ],
             "display_name": "Iris Shaders",
             "req_user_type": null,
-            "dependencies": null,
+            "dependencies": [
+                {
+                    "name": "Mellow v3.5.zip",
+                    "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
+                    "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
+                    "file_type": "shader"
+                },
+                {
+                    "name": "miniature-shader-2.19.zip",
+                    "url": "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip",
+                    "sha1": "f66501ebcc5197f72ef19065eb0fa851707d7f9f",
+                    "file_type": "shader"
+                }
+            ],
             "allowed_users": null,
             "locked": true
         },
