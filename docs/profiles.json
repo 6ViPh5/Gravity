@@ -519,9 +519,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.6.11+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mj30lAl8/Ixeris-4.6.11%2B26.3-fabric.jar",
-                    "sha1": "c45c38e918fa8565abe03904d366faac7ec6b229",
+                    "name": "Ixeris-4.7.0+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ZCwnMaxu/Ixeris-4.7.0%2B26.3-fabric.jar",
+                    "sha1": "7b5a8cfe221dee7cc74822a03eebfafb6fb22d38",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -529,7 +529,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "Ixeris-4.6.10+26.3-fabric.jar"
+                        "Ixeris-4.6.10+26.3-fabric.jar",
+                        "Ixeris-4.6.11+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -945,9 +946,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.6.11+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric.jar",
-                    "sha1": "821da405050266e18618f92b7493f590d4c3dbf5",
+                    "name": "Ixeris-4.7.0+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric.jar",
+                    "sha1": "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -955,7 +956,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "Ixeris-4.6.10+1.21.11-fabric.jar"
+                        "Ixeris-4.6.10+1.21.11-fabric.jar",
+                        "Ixeris-4.6.11+1.21.11-fabric.jar"
                     ]
                 }
             ],
@@ -1341,9 +1343,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.6.11+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric.jar",
-                    "sha1": "821da405050266e18618f92b7493f590d4c3dbf5",
+                    "name": "Ixeris-4.7.0+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric.jar",
+                    "sha1": "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1351,7 +1353,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "Ixeris-4.6.10+1.21.11-fabric.jar"
+                        "Ixeris-4.6.10+1.21.11-fabric.jar",
+                        "Ixeris-4.6.11+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -1559,9 +1562,9 @@
                     ]
                 },
                 {
-                    "name": "notenoughanimations-fabric-1.12.7-mc1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/qr1Bu9qK/notenoughanimations-fabric-1.12.7-mc1.21.11.jar",
-                    "sha1": "6af0c07e9963a45a5d4673b1f7f519437fa21fb7",
+                    "name": "notenoughanimations-fabric-1.12.8-mc1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/UXdzulF8/notenoughanimations-fabric-1.12.8-mc1.21.11.jar",
+                    "sha1": "91aa6e874b65271357d19f3d078dfb752c336770",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Not Enough Animations",
@@ -1570,7 +1573,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "notenoughanimations-fabric-1.12.4-mc1.21.11.jar",
-                        "notenoughanimations-fabric-1.12.6-mc1.21.11.jar"
+                        "notenoughanimations-fabric-1.12.6-mc1.21.11.jar",
+                        "notenoughanimations-fabric-1.12.7-mc1.21.11.jar"
                     ]
                 },
                 {
@@ -1649,9 +1653,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.21.11-fabric-1.11.1.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/xjaKmAcs/OneConfig-1.21.11-fabric-1.11.1.jar",
-                    "sha1": "a41d4ecbc32c96d50181f976dee922c8fc364a96",
+                    "name": "OneConfig-1.21.11-fabric-1.11.2.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/lekkY0wW/OneConfig-1.21.11-fabric-1.11.2.jar",
+                    "sha1": "6593e7df2964bcf8d57dd016e1c3243cd16eed0f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1675,13 +1679,14 @@
                         "OneConfig-1.21.11-fabric-1.9.5.jar",
                         "OneConfig-1.21.11-fabric-1.10.1.jar",
                         "OneConfig-1.21.11-fabric-1.10.4.jar",
-                        "OneConfig-1.21.11-fabric-1.11.0.jar"
+                        "OneConfig-1.21.11-fabric-1.11.0.jar",
+                        "OneConfig-1.21.11-fabric-1.11.1.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.1.4.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/ig5KjxUb/polycompose-1.21.11-fabric-3.1.4.jar",
-                    "sha1": "2fc48e721fb5aa1a9ec794d08e7c1d5bd91f2758",
+                    "name": "polycompose-1.21.11-fabric-3.1.5.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/t3ric9mO/polycompose-1.21.11-fabric-3.1.5.jar",
+                    "sha1": "c701c0b0ccdd17c0872978b85aed0d0ae245c34d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1698,7 +1703,8 @@
                         "polycompose-1.21.11-fabric-3.0.10.jar",
                         "polycompose-1.21.11-fabric-3.1.1.jar",
                         "polycompose-1.21.11-fabric-3.1.2.jar",
-                        "polycompose-1.21.11-fabric-3.1.3.jar"
+                        "polycompose-1.21.11-fabric-3.1.3.jar",
+                        "polycompose-1.21.11-fabric-3.1.4.jar"
                     ]
                 }
             ],
@@ -2211,9 +2217,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.6.11+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mj30lAl8/Ixeris-4.6.11%2B26.3-fabric.jar",
-                    "sha1": "c45c38e918fa8565abe03904d366faac7ec6b229",
+                    "name": "Ixeris-4.7.0+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ZCwnMaxu/Ixeris-4.7.0%2B26.3-fabric.jar",
+                    "sha1": "7b5a8cfe221dee7cc74822a03eebfafb6fb22d38",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2221,7 +2227,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "Ixeris-4.6.10+26.3-fabric.jar"
+                        "Ixeris-4.6.10+26.3-fabric.jar",
+                        "Ixeris-4.6.11+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2586,35 +2593,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "JEB-1.1.3-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/vCHGW3kJ/versions/dseRXiOV/JEB-1.1.3-26.3.jar",
-                    "sha1": "10375be2286cf144076a433c4b1ab0535da8fb75",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Just Enough Book",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "JEB-1.1.1-26.3.jar",
-                        "JEB-1.1.2-26.3.jar"
-                    ]
-                },
-                {
                     "name": "norealmsbutton-3.0.4+26.2-fabric.jar",
                     "url": "https://cdn.modrinth.com/data/AMMUyCdF/versions/MXWSaFmO/norealmsbutton-3.0.4%2B26.2-fabric.jar",
                     "sha1": "97b760ee746ed5c2f20d233ee88661e8ecd208ca",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "scribble-2.1.0+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/yXAvIk0x/versions/aXAUZoEb/scribble-2.1.0%2Bmc26.3.jar",
-                    "sha1": "cac789e572d205e933f597a03e9e03b5a089d1f6",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2752,9 +2733,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.89.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/ZCSR6kTO/collective-26.3.0-8.89.jar",
-                    "sha1": "12ec2532198651758ecf17bd333d9da038e53b46",
+                    "name": "collective-26.3.0-8.90.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/mef3AzjQ/collective-26.3.0-8.90.jar",
+                    "sha1": "89e89f1d48366506e826a3d1d900f06cae1f25cb",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2771,7 +2752,8 @@
                         "collective-26.3.0-8.85.jar",
                         "collective-26.3.0-8.86.jar",
                         "collective-26.3.0-8.87.jar",
-                        "collective-26.3.0-8.88.jar"
+                        "collective-26.3.0-8.88.jar",
+                        "collective-26.3.0-8.89.jar"
                     ]
                 },
                 {
@@ -2909,9 +2891,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "tidypockets-1.3.0-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/9964/469/tidypockets-1.3.0-26.3-fabric.jar",
-                    "sha1": "cdbdb0825021f785e83e771ccf3124313a604cb2",
+                    "name": "tidypockets-1.4.0-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/10163/231/tidypockets-1.4.0-26.3-fabric.jar",
+                    "sha1": "a5da3a5c65f539437e57cc3ddd67f4c9f6771f63",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2923,7 +2905,8 @@
                         "tidypockets-1.2.25-26.3-fabric.jar",
                         "tidypockets-1.2.28-26.3-fabric.jar",
                         "tidypockets-1.2.29-26.3-fabric.jar",
-                        "tidypockets-1.2.30-26.3-fabric.jar"
+                        "tidypockets-1.2.30-26.3-fabric.jar",
+                        "tidypockets-1.3.0-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2956,9 +2939,9 @@
                     ]
                 },
                 {
-                    "name": "decorationx_christmas-1.2.1-fabric-26.3.jar",
-                    "url": "https://edge.forgecdn.net/files/10058/350/decorationx_christmas-1.2.1-fabric-26.3.jar",
-                    "sha1": "8928b48892305b4accae698af0a6fe29b7e99dba",
+                    "name": "decorationx_christmas-1.3.0-fabric-26.3.jar",
+                    "url": "https://edge.forgecdn.net/files/10155/148/decorationx_christmas-1.3.0-fabric-26.3.jar",
+                    "sha1": "bd8941af6a6355d5df3dcafc80e598ccaa8b43aa",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "DecorationX: Christmas",
@@ -2966,7 +2949,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "decorationx_christmas-1.2.0-fabric-26.3.jar"
+                        "decorationx_christmas-1.2.0-fabric-26.3.jar",
+                        "decorationx_christmas-1.2.1-fabric-26.3.jar"
                     ]
                 },
                 {
@@ -3065,18 +3049,6 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
-                },
-                {
-                    "name": "customizablemenus.txt",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customizablemenus.txt",
-                    "sha1": "e6ffb2badf3910d3152b706e0e369cc6f3a84c42",
-                    "file_type": "config",
-                    "install_path": "config/fancymenu/",
-                    "display_name": "customizablemenus.txt",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "pack_mode": "forced"
                 },
                 {
                     "name": "options.txt",
@@ -3205,6 +3177,177 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "§eTorches§8-§eReimagined§0_§8[v1.10]§0.zip",
+                    "url": "https://cdn.modrinth.com/data/pfnQDIWs/versions/8LDDztpb/%C2%A7eTorches%C2%A78-%C2%A7eReimagined%C2%A70_%C2%A78%5Bv1.10%5D%C2%A70.zip",
+                    "sha1": "ad11f146736e4cbecb427e87edb7770393382fc4",
+                    "file_type": "resourcepack",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "pack_mode": "install",
+                    "pack_order": 5
+                },
+                {
+                    "name": "HopoBetterRuinedPortals-[26.3]-1.5.2.jar",
+                    "url": "https://cdn.modrinth.com/data/hIpLSyga/versions/hPiCEWrD/HopoBetterRuinedPortals-%5B26.3%5D-1.5.2.jar",
+                    "sha1": "544e6e82055c2a5eda9079d678c7a9f5e4cf38fe",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "resourcepackoverrides-v26.3.0-mc26.3.x+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/YsFycamt/versions/SpIS4iHy/resourcepackoverrides-v26.3.0-mc26.3.x%2Bfabric.jar",
+                    "sha1": "05903eafba8088eb3c6ac3b224d7f3c21a7ec627",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "easyanvils-v26.3.1-mc26.3.x+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/Unluz4cP/easyanvils-v26.3.1-mc26.3.x%2Bfabric.jar",
+                    "sha1": "5ecc428a87752385bd587e66f4e26500a5ba14f0",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "puzzleslib-v26.3.19-mc26.3.x+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/DD11hxwX/puzzleslib-v26.3.19-mc26.3.x%2Bfabric.jar",
+                    "sha1": "55fda18d4f90799340ccc0c61769a9ea4e3a9495",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "gpumemleakfix-fabric-26.3-1.9.jar",
+                    "url": "https://edge.forgecdn.net/files/8910/991/gpumemleakfix-fabric-26.3-1.9.jar",
+                    "sha1": "f5ba48d34bc369083e9271dcb9201df130580e7c",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "cupboard-fabric-26.3-4.2.jar",
+                    "url": "https://edge.forgecdn.net/files/8890/593/cupboard-fabric-26.3-4.2.jar",
+                    "sha1": "a3d53b259c44513fd27d1a1ccc998824c574c0c2",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "scholar-fabric-26.3-1.2.13.jar",
+                    "url": "https://edge.forgecdn.net/files/9745/344/scholar-fabric-26.3-1.2.13.jar",
+                    "sha1": "95af0d583864caf77888241efbbcfea25239ce64",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "2.0.2+26.3+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/TfSvU3a3/versions/GMv7pih4/2.0.2%2B26.3%2Bfabric.jar",
+                    "sha1": "8607d3e530e2223153ae823be9fd6e59af4ae9ef",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "nerb-fabric-0.6.2+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/Tle5TQt1/nerb-fabric-0.6.2%2B26.3.jar",
+                    "sha1": "a417327f1956c76ae8747c0fb3d5c1d7063f154c",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "shatterlib-fabric-0.7.0-beta.5+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/yGChlg17/shatterlib-fabric-0.7.0-beta.5%2B26.3.jar",
+                    "sha1": "aa8f665090411c55be93d86af5ed87eba78d9771",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "customizablemenus.txt",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customizablemenus.txt",
+                    "sha1": "a05d29f93cd9ab06ee8227b1d009f69f907c7f99",
+                    "file_type": "config",
+                    "install_path": "config/fancymenu/",
+                    "display_name": "customizablemenus.txt",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "pack_mode": "forced"
+                },
+                {
+                    "name": "pause_screen_layout.txt",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/fancymenu/customization/pause_screen_layout.txt",
+                    "sha1": "5a23f82d464944cd4e11f6f8bdabdea49f99aab7",
+                    "file_type": "config",
+                    "install_path": "config/fancymenu/customization/",
+                    "display_name": "pause_screen_layout.txt",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "pack_mode": "forced"
+                },
+                {
+                    "name": "emi.css",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/emi.css",
+                    "sha1": "a84175e554a6e249cd2b87f81011c9b824782e8b",
+                    "file_type": "config",
+                    "install_path": "config/",
+                    "display_name": "emi.css",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "pack_mode": "forced"
+                },
+                {
+                    "name": "notenoughanimations.json",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/extras/config/server/notenoughanimations.json",
+                    "sha1": "de84b8a31e6bd6a566436020a4ed6d5b525653b4",
+                    "file_type": "config",
+                    "install_path": "config/",
+                    "display_name": "notenoughanimations.json",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "pack_mode": "forced"
                 }
             ],
             "req_user_type": "exclusive",
@@ -3219,7 +3362,8 @@
                 "PabloR__",
                 "Fiumba2476",
                 "Jefffrito"
-            ]
+            ],
+            "is_upcoming": null
         },
         {
             "id": "pvp1.8.9",
@@ -3519,14 +3663,15 @@
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
-                "optimizado"
+                "optimizado",
+                "srvsurv"
             ],
             "display_name": "ATMOSPHERICS",
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null,
             "incompatible_with": [
-                "9186df0205cb95a873277b1ed674b53d2b5beae7"
+                "8b30096a6d201f40eddeeaef153ad79c8b381243"
             ],
             "replaces": [
                 "atmospherics-2.6.6-mc-26.3.jar",
@@ -3631,9 +3776,9 @@
             ]
         },
         {
-            "name": "cirrus-fabric-26.3-1.4.2.jar",
-            "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/eYWl8ES1/cirrus-fabric-26.3-1.4.2.jar",
-            "sha1": "9186df0205cb95a873277b1ed674b53d2b5beae7",
+            "name": "cirrus-fabric-26.3-1.4.3.jar",
+            "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/V4ftZoOI/cirrus-fabric-26.3-1.4.3.jar",
+            "sha1": "8b30096a6d201f40eddeeaef153ad79c8b381243",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3665,7 +3810,8 @@
                 "63327837ebd9bf782b3169e8cd789804d660757f"
             ],
             "replaces": [
-                "cirrus-fabric-26.3-1.4.1.jar"
+                "cirrus-fabric-26.3-1.4.1.jar",
+                "cirrus-fabric-26.3-1.4.2.jar"
             ]
         },
         {
@@ -3757,9 +3903,9 @@
             "allowed_users": null
         },
         {
-            "name": "elytratrails-1.6.10-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/dWMHBEAQ/versions/8dPqoJzO/elytratrails-1.6.10-26.3.jar",
-            "sha1": "0465210ba2392aec4f8c7697531644aff0aa59cd",
+            "name": "elytratrails-1.6.11-26.3.jar",
+            "url": "https://cdn.modrinth.com/data/dWMHBEAQ/versions/wVXBJaHh/elytratrails-1.6.11-26.3.jar",
+            "sha1": "758fa4e83a0e64fbcff5eedad41f505f8081a514",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3774,13 +3920,14 @@
                 "elytratrails-1.6.6-26.3.jar",
                 "elytratrails-1.6.7-26.3.jar",
                 "elytratrails-1.6.8-26.3.jar",
-                "elytratrails-1.6.9-26.3.jar"
+                "elytratrails-1.6.9-26.3.jar",
+                "elytratrails-1.6.10-26.3.jar"
             ]
         },
         {
-            "name": "Essential_1-5-2-1_fabric_26-3.jar",
-            "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/hVhDGbCl/Essential_1-5-2-1_fabric_26-3.jar",
-            "sha1": "73cad8a785aa58e43522da460daa6727faf767f1",
+            "name": "Essential_1-5-3_fabric_26-3.jar",
+            "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/wexdDE9W/Essential_1-5-3_fabric_26-3.jar",
+            "sha1": "a383e54998c092a630d049a8d81ae02794be8590",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3793,7 +3940,8 @@
             "replaces": [
                 "Essential_1-5-0-1_fabric_26-3.jar",
                 "Essential_1-5-1_fabric_26-3.jar",
-                "Essential_1-5-2_fabric_26-3.jar"
+                "Essential_1-5-2_fabric_26-3.jar",
+                "Essential_1-5-2-1_fabric_26-3.jar"
             ]
         },
         {
@@ -4010,9 +4158,9 @@
             "allowed_users": null
         },
         {
-            "name": "notenoughanimations-fabric-1.12.7-mc26.3.jar",
-            "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/bznXVEiI/notenoughanimations-fabric-1.12.7-mc26.3.jar",
-            "sha1": "34c07d208e1b7e35b9723322266eb415fd60f1bf",
+            "name": "notenoughanimations-fabric-1.12.8-mc26.3.jar",
+            "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/U91Zwupb/notenoughanimations-fabric-1.12.8-mc26.3.jar",
+            "sha1": "49559285350cf3f95d255f177439f788797180c3",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4024,7 +4172,8 @@
             "dependencies": null,
             "allowed_users": null,
             "replaces": [
-                "notenoughanimations-fabric-1.12.6-mc26.3.jar"
+                "notenoughanimations-fabric-1.12.6-mc26.3.jar",
+                "notenoughanimations-fabric-1.12.7-mc26.3.jar"
             ]
         },
         {
@@ -4332,9 +4481,9 @@
             ]
         },
         {
-            "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/bQR5qyoO/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-26.3.jar",
-            "sha1": "dd0df07534ccc5220179c3dc2fcd9cf310e59e04",
+            "name": "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
+            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/wwJBKQ1d/AccurateBlockPlacement-Reborn-1.4.9%2Bmc-26.3-26.4.jar",
+            "sha1": "aaaeaf7c9c7b9ee2fff2bd9fb1a4b52f9658dfaf",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4345,13 +4494,14 @@
             "dependencies": null,
             "allowed_users": null,
             "replaces": [
-                "AccurateBlockPlacement-Reborn-1.4.7+mc-26.3.jar"
+                "AccurateBlockPlacement-Reborn-1.4.7+mc-26.3.jar",
+                "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar"
             ]
         },
         {
-            "name": "xaerominimap-fabric-26.3-26.6.2.jar",
-            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
-            "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a",
+            "name": "xaerominimap-fabric-26.3-26.6.3.jar",
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/nlWMQvIZ/xaerominimap-fabric-26.3-26.6.3.jar",
+            "sha1": "eb94e39d8ebaac93757b6249c7b013c81be08a19",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4361,9 +4511,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "xaeroworldmap-fabric-26.3-1.47.2.jar",
-                    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/VM8lNSSM/xaeroworldmap-fabric-26.3-1.47.2.jar",
-                    "sha1": "1282302b6c92050cfab7c1db45cf3d92d9a331c5",
+                    "name": "xaeroworldmap-fabric-26.3-1.47.3.jar",
+                    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/WcnIWnOg/xaeroworldmap-fabric-26.3-1.47.3.jar",
+                    "sha1": "1edd445b5b9e477f3833fa83139334cb8bcbd020",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4375,7 +4525,8 @@
                     "incompatible_with": null,
                     "replaces": [
                         "xaeroworldmap-fabric-26.3-1.46.4.jar",
-                        "xaeroworldmap-fabric-26.3-1.47.1.jar"
+                        "xaeroworldmap-fabric-26.3-1.47.1.jar",
+                        "xaeroworldmap-fabric-26.3-1.47.2.jar"
                     ]
                 },
                 {
@@ -4419,7 +4570,8 @@
             "replaces": [
                 "xaerominimap-fabric-26.3-26.5.3.jar",
                 "xaerominimap-fabric-26.3-26.6.0.jar",
-                "xaerominimap-fabric-26.3-26.6.1.jar"
+                "xaerominimap-fabric-26.3-26.6.1.jar",
+                "xaerominimap-fabric-26.3-26.6.2.jar"
             ]
         },
         {
@@ -4507,9 +4659,9 @@
             "allowed_users": null
         },
         {
-            "name": "zoomify-2.17.1+mc26.3-universal.jar",
-            "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/x1VV74PR/zoomify-2.17.1%2Bmc26.3-universal.jar",
-            "sha1": "d8ec7d073d20ad570590bc5190eff1afb66d01de",
+            "name": "zoomify-2.17.2+mc26.3-universal.jar",
+            "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
+            "sha1": "e32d4b48c0e07cc38056594836834f5cafd5cbc9",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4556,7 +4708,8 @@
             ],
             "allowed_users": null,
             "replaces": [
-                "zoomify-2.17.0+mc26.3-universal.jar"
+                "zoomify-2.17.0+mc26.3-universal.jar",
+                "zoomify-2.17.1+mc26.3-universal.jar"
             ]
         },
         {
@@ -5090,9 +5243,9 @@
             "allowed_users": null
         },
         {
-            "name": "nuit-fabric-1.0.0-beta.6+mc1.21.11.jar",
-            "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/eZSrQJjm/nuit-fabric-1.0.0-beta.6%2Bmc1.21.11.jar",
-            "sha1": "55c7e574c5b7254d8faba1ee13a484ae23c6abf7",
+            "name": "nuit-fabric-1.0.0+mc1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/J8W7MU4w/nuit-fabric-1.0.0%2Bmc1.21.11.jar",
+            "sha1": "67cacb2a750b2fb607a743bc2c35b6c1baf1c4cb",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5103,9 +5256,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "nuit-interop-fabric-1.0.0-beta.5+mc1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/XwT74nbP/nuit-interop-fabric-1.0.0-beta.5%2Bmc1.21.11.jar",
-                    "sha1": "0d78a6b185bc6e64ea8ea1a965cc0b41d1c50891",
+                    "name": "nuit-interop-fabric-1.0.0+mc1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/iX8RuwMO/nuit-interop-fabric-1.0.0%2Bmc1.21.11.jar",
+                    "sha1": "0cfb8701dac230fccee7aba14e18c13fcb311084",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -5116,7 +5269,8 @@
                     "exclusive_group": null,
                     "incompatible_with": null,
                     "replaces": [
-                        "nuit-interop-fabric-1.0.0-beta.1+mc1.21.11.jar"
+                        "nuit-interop-fabric-1.0.0-beta.1+mc1.21.11.jar",
+                        "nuit-interop-fabric-1.0.0-beta.5+mc1.21.11.jar"
                     ]
                 }
             ],
@@ -5126,7 +5280,8 @@
                 "8b9a8f7afd8a7adc9b6ae66c197566ec855e94f2"
             ],
             "replaces": [
-                "nuit-fabric-1.0.0-beta.2+mc1.21.11.jar"
+                "nuit-fabric-1.0.0-beta.2+mc1.21.11.jar",
+                "nuit-fabric-1.0.0-beta.6+mc1.21.11.jar"
             ]
         },
         {
@@ -5304,7 +5459,7 @@
             "allowed_users": null,
             "exclusive_group": "sky",
             "incompatible_with": [
-                "55c7e574c5b7254d8faba1ee13a484ae23c6abf7"
+                "67cacb2a750b2fb607a743bc2c35b6c1baf1c4cb"
             ]
         },
         {
@@ -6293,27 +6448,7 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null,
-            "incompatible_with": [
-                "e258480f0be094de900c551f7c6de4e734bd4cfc"
-            ],
             "recommended": true
-        },
-        {
-            "name": "durability_alert-1.2-26.2-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/o16neCJJ/versions/ZrNRmMtQ/durability_alert-1.2-26.2-fabric.jar",
-            "sha1": "e258480f0be094de900c551f7c6de4e734bd4cfc",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "Durability Alert",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "7d84bb5b1e3cd68b17973f845f64faa6309da81a"
-            ]
         },
         {
             "name": "snappy_blocks-0.0.88-26.3-fabric.jar",
@@ -6369,6 +6504,20 @@
             "dependencies": null,
             "allowed_users": null,
             "locked": true
+        },
+        {
+            "name": "Jade-mc26.3-Fabric-26.3.5.jar",
+            "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
+            "sha1": "da61413c586c8918c14e2bbfdc808ce2d56ea9df",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Jade 🔍",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
         }
     ]
 }
