@@ -3348,6 +3348,22 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "pack_mode": "forced"
+                },
+                {
+                    "name": "havingablast-0.2.17-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
+                    "sha1": "f6c639663a48e933793b3369819866efe31832fc",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Having a Blast",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "replaces": [
+                        "havingablast-0.2.9-26.3-fabric.jar",
+                        "havingablast-0.2.11-26.3-fabric.jar",
+                        "havingablast-0.2.13-26.3-fabric.jar"
+                    ]
                 }
             ],
             "req_user_type": "exclusive",
@@ -6176,25 +6192,6 @@
             ]
         },
         {
-            "name": "havingablast-0.2.17-26.3-fabric.jar",
-            "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
-            "sha1": "f6c639663a48e933793b3369819866efe31832fc",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "Having a Blast",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "replaces": [
-                "havingablast-0.2.9-26.3-fabric.jar",
-                "havingablast-0.2.11-26.3-fabric.jar",
-                "havingablast-0.2.13-26.3-fabric.jar"
-            ]
-        },
-        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -6518,6 +6515,16 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
+        },
+        {
+            "name": "snappy_leaf_decay-0.2.0-26.3-fabric.jar",
+            "url": "https://edge.forgecdn.net/files/9760/515/snappy_leaf_decay-0.2.0-26.3-fabric.jar",
+            "sha1": "4d478c386edcdbd39c400cf095d5e95e0ccb9455",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Popping Leaves"
         }
     ]
 }
