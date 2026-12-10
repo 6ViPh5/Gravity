@@ -3346,17 +3346,6 @@
                     "pack_mode": "forced"
                 },
                 {
-                    "name": "viph-ideas-12.6+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-12.6+26.3.jar",
-                    "sha1": "bf687c454c57508f55185826d42f64e160e6802e",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viph-ideas-12.6+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "havingablast-0.2.17-26.3-fabric.jar",
                     "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
                     "sha1": "f6c639663a48e933793b3369819866efe31832fc",
@@ -3371,6 +3360,13 @@
                         "havingablast-0.2.11-26.3-fabric.jar",
                         "havingablast-0.2.13-26.3-fabric.jar"
                     ]
+                },
+                {
+                    "name": "viph-ideas-12.8+26.3.jar",
+                    "display_name": "viph-ideas-12.8+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-12.8+26.3.jar",
+                    "sha1": "a45d870e7897cce6aebbaff2741406bd47c51438",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -6552,18 +6548,30 @@
             "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/wY6SgUwn/litematica-fabric-26.3-0.29.2.jar",
             "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
             "file_type": "mod",
+            "install_path": null,
             "target_profiles": [
                 "srvsurv"
             ],
             "display_name": "Litematica",
+            "req_user_type": null,
             "dependencies": [
                 {
                     "name": "malilib-fabric-26.3-0.30.3.jar",
                     "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
                     "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "target_profiles": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "exclusive_group": null,
+                    "incompatible_with": null,
+                    "replaces": null
                 }
-            ]
+            ],
+            "allowed_users": null
         }
     ]
 }
