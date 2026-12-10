@@ -2925,10 +2925,10 @@
                     ]
                 },
                 {
-                    "name": "eunomia-fabric-0.3.17+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/6tBfqqWA/eunomia-fabric-0.3.17%2B26.3.jar",
-                    "sha1": "43c742aea32df528d8026a16f229e3a366da0e75",
-                    "file_type": "mod",
+                    "name": "eunomia-paper-0.3.17+paper.jar",
+                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/BAfZ27RZ/eunomia-paper-0.3.17%2Bpaper.jar",
+                    "sha1": "79148773f1eaaed959cf1a55c93b2da254cce260",
+                    "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
@@ -2936,7 +2936,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "eunomia-fabric-0.3.15+26.3.jar",
-                        "eunomia-fabric-0.3.16+26.3.jar"
+                        "eunomia-fabric-0.3.16+26.3.jar",
+                        "eunomia-fabric-0.3.17+26.3.jar"
                     ]
                 },
                 {
@@ -3349,6 +3350,22 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "havingablast-0.2.17-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
+                    "sha1": "f6c639663a48e933793b3369819866efe31832fc",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Having a Blast",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "replaces": [
+                        "havingablast-0.2.9-26.3-fabric.jar",
+                        "havingablast-0.2.11-26.3-fabric.jar",
+                        "havingablast-0.2.13-26.3-fabric.jar"
+                    ]
                 }
             ],
             "req_user_type": "exclusive",
@@ -6182,25 +6199,6 @@
             ],
             "replaces": [
                 "hotbar-keys-1.0.2+mc1.21.11.jar"
-            ]
-        },
-        {
-            "name": "havingablast-0.2.17-26.3-fabric.jar",
-            "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
-            "sha1": "f6c639663a48e933793b3369819866efe31832fc",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv"
-            ],
-            "display_name": "Having a Blast",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "replaces": [
-                "havingablast-0.2.9-26.3-fabric.jar",
-                "havingablast-0.2.11-26.3-fabric.jar",
-                "havingablast-0.2.13-26.3-fabric.jar"
             ]
         },
         {
