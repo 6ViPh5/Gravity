@@ -3963,21 +3963,6 @@
             ]
         },
         {
-            "name": "explosive-enhancement-1.4.2-26.2.jar",
-            "url": "https://cdn.modrinth.com/data/OSQ8mw2r/versions/q9vZmPqg/explosive-enhancement-1.4.2-26.2.jar",
-            "sha1": "18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "optimizado",
-                "srvsurv"
-            ],
-            "display_name": "Explosive Enhancement",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "Highlighter-26.3-fabric-1.2.3.jar",
             "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/aaau0F2w/Highlighter-26.3-fabric-1.2.3.jar",
             "sha1": "a6345c4d5687de857eeeeb5eebc37b8c111385c7",
