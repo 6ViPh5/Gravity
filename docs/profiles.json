@@ -2733,9 +2733,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.90.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/mef3AzjQ/collective-26.3.0-8.90.jar",
-                    "sha1": "89e89f1d48366506e826a3d1d900f06cae1f25cb",
+                    "name": "collective-26.3.0-8.91.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/Nbv2npNd/collective-26.3.0-8.91.jar",
+                    "sha1": "94bb3c3e8f0edb67b7783c4ef796c07cb259975e",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2753,7 +2753,8 @@
                         "collective-26.3.0-8.86.jar",
                         "collective-26.3.0-8.87.jar",
                         "collective-26.3.0-8.88.jar",
-                        "collective-26.3.0-8.89.jar"
+                        "collective-26.3.0-8.89.jar",
+                        "collective-26.3.0-8.90.jar"
                     ]
                 },
                 {
@@ -4418,9 +4419,9 @@
             "allowed_users": null
         },
         {
-            "name": "visuality-0.7.15+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/BNe9kpJ7/visuality-0.7.15%2B26.3.jar",
-            "sha1": "9c6c1554114150464716b8a82da8a8872ea3db8e",
+            "name": "visuality-0.8.0+26.4.jar",
+            "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/uSsqGbKU/visuality-0.8.0%2B26.4.jar",
+            "sha1": "6ae9c92a8ee1b01fa41f9e691958150384471b4a",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4430,7 +4431,10 @@
             "display_name": "Visuality",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "replaces": [
+                "visuality-0.7.15+26.3.jar"
+            ]
         },
         {
             "name": "voicechat-fabric-2.6.27+26.3.jar",
@@ -6511,13 +6515,31 @@
                     "name": "Mellow v3.5.zip",
                     "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
                     "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
-                    "file_type": "shader"
+                    "file_type": "shader",
+                    "install_path": null,
+                    "target_profiles": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "exclusive_group": null,
+                    "incompatible_with": null,
+                    "replaces": null
                 },
                 {
                     "name": "miniature-shader-2.19.zip",
                     "url": "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip",
                     "sha1": "f66501ebcc5197f72ef19065eb0fa851707d7f9f",
-                    "file_type": "shader"
+                    "file_type": "shader",
+                    "install_path": null,
+                    "target_profiles": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "exclusive_group": null,
+                    "incompatible_with": null,
+                    "replaces": null
                 }
             ],
             "allowed_users": null,
