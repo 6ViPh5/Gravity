@@ -74,9 +74,9 @@
                     "locked": true
                 },
                 {
-                    "name": "animatica-0.7.0+beta.4+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/pNFpFu4g/animatica-0.7.0%2Bbeta.4%2B26.3-fabric.jar",
-                    "sha1": "433c6b79e0d416c6c126e573531cd671836e40d0",
+                    "name": "animatica-0.7.1+beta.1+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/wNkjqMbi/animatica-0.7.1%2Bbeta.1%2B26.3-fabric.jar",
+                    "sha1": "c2166e54af3929f842dbd5918c0056566184b527",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Animatica Refabricated",
@@ -88,7 +88,8 @@
                         "animatica-0.6.3+26.3.jar",
                         "animatica-0.7.0+beta.1+26.3.jar",
                         "animatica-0.7.0+beta.2+26.3.jar",
-                        "animatica-0.7.0+beta.3+26.3-fabric.jar"
+                        "animatica-0.7.0+beta.3+26.3-fabric.jar",
+                        "animatica-0.7.0+beta.4+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -341,9 +342,9 @@
                     ]
                 },
                 {
-                    "name": "modmenu-21.0.2.jar",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Gu63yAGP/modmenu-21.0.2.jar",
-                    "sha1": "6c28c979161e173bf4225acf61c9d67813e02402",
+                    "name": "modmenu-21.0.3.jar",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+                    "sha1": "fbab367242194b331a0b143e668a4bd6a0e30278",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Mod Menu",
@@ -352,7 +353,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "modmenu-21.0.0.jar",
-                        "modmenu-21.0.1.jar"
+                        "modmenu-21.0.1.jar",
+                        "modmenu-21.0.2.jar"
                     ]
                 },
                 {
@@ -1772,9 +1774,9 @@
                     "locked": true
                 },
                 {
-                    "name": "animatica-0.7.0+beta.4+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/pNFpFu4g/animatica-0.7.0%2Bbeta.4%2B26.3-fabric.jar",
-                    "sha1": "433c6b79e0d416c6c126e573531cd671836e40d0",
+                    "name": "animatica-0.7.1+beta.1+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/wNkjqMbi/animatica-0.7.1%2Bbeta.1%2B26.3-fabric.jar",
+                    "sha1": "c2166e54af3929f842dbd5918c0056566184b527",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Animatica Refabricated",
@@ -1786,7 +1788,8 @@
                         "animatica-0.6.3+26.3.jar",
                         "animatica-0.7.0+beta.1+26.3.jar",
                         "animatica-0.7.0+beta.2+26.3.jar",
-                        "animatica-0.7.0+beta.3+26.3-fabric.jar"
+                        "animatica-0.7.0+beta.3+26.3-fabric.jar",
+                        "animatica-0.7.0+beta.4+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2039,9 +2042,9 @@
                     ]
                 },
                 {
-                    "name": "modmenu-21.0.2.jar",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Gu63yAGP/modmenu-21.0.2.jar",
-                    "sha1": "6c28c979161e173bf4225acf61c9d67813e02402",
+                    "name": "modmenu-21.0.3.jar",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+                    "sha1": "fbab367242194b331a0b143e668a4bd6a0e30278",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Mod Menu",
@@ -2050,7 +2053,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "modmenu-21.0.0.jar",
-                        "modmenu-21.0.1.jar"
+                        "modmenu-21.0.1.jar",
+                        "modmenu-21.0.2.jar"
                     ]
                 },
                 {
@@ -2733,9 +2737,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.91.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/Nbv2npNd/collective-26.3.0-8.91.jar",
-                    "sha1": "94bb3c3e8f0edb67b7783c4ef796c07cb259975e",
+                    "name": "collective-26.3.0-8.92.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/Cotdrdd2/collective-26.3.0-8.92.jar",
+                    "sha1": "2de3c6629dc0a46a8cf25442597dc77491654641",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2754,7 +2758,8 @@
                         "collective-26.3.0-8.87.jar",
                         "collective-26.3.0-8.88.jar",
                         "collective-26.3.0-8.89.jar",
-                        "collective-26.3.0-8.90.jar"
+                        "collective-26.3.0-8.90.jar",
+                        "collective-26.3.0-8.91.jar"
                     ]
                 },
                 {
@@ -6541,6 +6546,24 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
+        },
+        {
+            "name": "litematica-fabric-26.3-0.29.2.jar",
+            "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/wY6SgUwn/litematica-fabric-26.3-0.29.2.jar",
+            "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Litematica",
+            "dependencies": [
+                {
+                    "name": "malilib-fabric-26.3-0.30.3.jar",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
+                    "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
+                    "file_type": "mod"
+                }
+            ]
         }
     ]
 }
