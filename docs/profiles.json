@@ -1937,6 +1937,24 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "ColorSaturation-1.8.9-forge-1.0.0.jar",
+                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/UIoBGYDU/ColorSaturation-1.8.9-forge-1.0.0.jar",
+                    "sha1": "0935da52ba1091d098ad373ba5f28f71dc00ca88",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "Keystrokes-1.8.9-forge-1.0.0.jar",
+                    "url": "https://cdn.modrinth.com/data/G2Hmyf0G/versions/70oHEIpB/Keystrokes-1.8.9-forge-1.0.0.jar",
+                    "sha1": "86abfb0a51e1af21fb19ebf72cb0c62f73d499c5",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "OverflowParticles-1.8.9-forge-1.0.2.jar",
+                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/4JC1SCCw/OverflowParticles-1.8.9-forge-1.0.2.jar",
+                    "sha1": "2f016ebcb2e233e0a8d571e1d3debc30e06d4ef4",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6283,6 +6301,20 @@
             "allowed_users": null
         },
         {
+            "name": "InventoryHUD-1.8.9-3.2.1.jar",
+            "url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/vCIPqEwA/InventoryHUD-1.8.9-3.2.1.jar",
+            "sha1": "4e0e90cab037fb06282b14b6c5bb2c42cde96c87",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "InventoryHUD+",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -6667,16 +6699,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "InventoryHUD-1.8.9-3.2.1.jar",
-            "url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/vCIPqEwA/InventoryHUD-1.8.9-3.2.1.jar",
-            "sha1": "4e0e90cab037fb06282b14b6c5bb2c42cde96c87",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "InventoryHUD+"
         }
     ]
 }
