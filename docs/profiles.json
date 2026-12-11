@@ -3482,17 +3482,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "InventoryHUD-1.8.9-3.2.1.jar",
-                    "url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/vCIPqEwA/InventoryHUD-1.8.9-3.2.1.jar",
-                    "sha1": "4e0e90cab037fb06282b14b6c5bb2c42cde96c87",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "OverflowAnimations-1.8.9-forge-2.2.5.jar",
                     "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/elKb2H82/OverflowAnimations-1.8.9-forge-2.2.5.jar",
                     "sha1": "66ef68df6a816a3b508c310bfef3e651793f6753",
