@@ -3559,12 +3559,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "Fullbright-1.0.0.jar",
-                    "url": "https://cdn.modrinth.com/data/8L5i5hyX/versions/vHfx3jg3/Fullbright-1.0.0.jar",
-                    "sha1": "05d70a7c20b0c974e557c9766b9de3fd8fc0bb63",
-                    "file_type": "mod"
-                },
-                {
                     "name": "PerspectiveModRedux-1.8.9-0.0.4.jar",
                     "url": "https://cdn.modrinth.com/data/GwyFsKOX/versions/11/PerspectiveModRedux-1.8.9-0.0.4.jar",
                     "sha1": "fb125818f7213f312280547bcbe757a863587d98",
