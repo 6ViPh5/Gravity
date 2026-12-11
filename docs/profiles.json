@@ -1928,10 +1928,10 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viphcomandos-1.0.0.jar",
-                    "display_name": "viphcomandos-1.0.0.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/viphcomandos-1.0.0.jar",
-                    "sha1": "d8be9cfd658ed07042f7582d0235f6efb0b2ed6a",
+                    "name": "viphcomandos-1.1.0.jar",
+                    "display_name": "viphcomandos-1.1.0.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/viphcomandos-1.1.0.jar",
+                    "sha1": "0e73075fe2445171c5bff5797be4dc62b9187acd",
                     "file_type": "mod"
                 }
             ],
