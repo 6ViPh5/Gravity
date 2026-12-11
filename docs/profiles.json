@@ -447,9 +447,9 @@
                     ]
                 },
                 {
-                    "name": "optimizedcushions-fabric-mc26.3-1.3.2.jar",
-                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/jNA2Ajat/optimizedcushions-fabric-mc26.3-1.3.2.jar",
-                    "sha1": "233aca76068ce9ec5684f107172bcb8e5082f27d",
+                    "name": "optimizedcushions-fabric-mc26.3-1.3.3.jar",
+                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/ZAHGbQtd/optimizedcushions-fabric-mc26.3-1.3.3.jar",
+                    "sha1": "11a6e96374b29e8e354fdcf7129541ca5f4c187b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Optimized Cushions",
@@ -461,7 +461,8 @@
                         "optimizedcushions-fabric-mc26.3-1.1.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.2.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.3.0.jar",
-                        "optimizedcushions-fabric-mc26.3-1.3.1.jar"
+                        "optimizedcushions-fabric-mc26.3-1.3.1.jar",
+                        "optimizedcushions-fabric-mc26.3-1.3.2.jar"
                     ]
                 },
                 {
@@ -504,9 +505,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/TeqyzWhd/matlib-1.0.2%2B26.3-fabric.jar",
-                    "sha1": "a4658ef5d07ab9ee79a0c3f65d441cca4b469b71",
+                    "name": "matlib-1.0.2.3+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/VYaT5F6m/matlib-1.0.2.3%2B26.3-fabric.jar",
+                    "sha1": "30a5345d0b9ff4a9816e8006dd9e66c564236312",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -517,7 +518,8 @@
                         "matlib-0.7.1+26.3-fabric.jar",
                         "matlib-0.7.3+26.3-fabric.jar",
                         "matlib-1.0.0+26.3-fabric.jar",
-                        "matlib-1.0.1+26.3-fabric.jar"
+                        "matlib-1.0.1+26.3-fabric.jar",
+                        "matlib-1.0.2+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -931,9 +933,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/vu16t3Uk/matlib-1.0.2%2B1.21.11-fabric.jar",
-                    "sha1": "82664b4715a7daaf2c52426a9c3bd715bdc65b95",
+                    "name": "matlib-1.0.2.3+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/WCYthyi1/matlib-1.0.2.3%2B1.21.11-fabric.jar",
+                    "sha1": "bd0f7b76548a5aabbb965e09faf19b0d1f924594",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -944,7 +946,8 @@
                         "matlib-0.7.1+1.21.11-fabric.jar",
                         "matlib-0.7.3+1.21.11-fabric.jar",
                         "matlib-1.0.0+1.21.11-fabric.jar",
-                        "matlib-1.0.1+1.21.11-fabric.jar"
+                        "matlib-1.0.1+1.21.11-fabric.jar",
+                        "matlib-1.0.2+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -1328,9 +1331,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/vu16t3Uk/matlib-1.0.2%2B1.21.11-fabric.jar",
-                    "sha1": "82664b4715a7daaf2c52426a9c3bd715bdc65b95",
+                    "name": "matlib-1.0.2.3+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/WCYthyi1/matlib-1.0.2.3%2B1.21.11-fabric.jar",
+                    "sha1": "bd0f7b76548a5aabbb965e09faf19b0d1f924594",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1341,7 +1344,8 @@
                         "matlib-0.7.1+1.21.11-fabric.jar",
                         "matlib-0.7.3+1.21.11-fabric.jar",
                         "matlib-1.0.0+1.21.11-fabric.jar",
-                        "matlib-1.0.1+1.21.11-fabric.jar"
+                        "matlib-1.0.1+1.21.11-fabric.jar",
+                        "matlib-1.0.2+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -2147,9 +2151,9 @@
                     ]
                 },
                 {
-                    "name": "optimizedcushions-fabric-mc26.3-1.3.2.jar",
-                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/jNA2Ajat/optimizedcushions-fabric-mc26.3-1.3.2.jar",
-                    "sha1": "233aca76068ce9ec5684f107172bcb8e5082f27d",
+                    "name": "optimizedcushions-fabric-mc26.3-1.3.3.jar",
+                    "url": "https://cdn.modrinth.com/data/PD2xMNLQ/versions/ZAHGbQtd/optimizedcushions-fabric-mc26.3-1.3.3.jar",
+                    "sha1": "11a6e96374b29e8e354fdcf7129541ca5f4c187b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Optimized Cushions",
@@ -2161,7 +2165,8 @@
                         "optimizedcushions-fabric-mc26.3-1.1.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.2.0.jar",
                         "optimizedcushions-fabric-mc26.3-1.3.0.jar",
-                        "optimizedcushions-fabric-mc26.3-1.3.1.jar"
+                        "optimizedcushions-fabric-mc26.3-1.3.1.jar",
+                        "optimizedcushions-fabric-mc26.3-1.3.2.jar"
                     ]
                 },
                 {
@@ -2204,9 +2209,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/TeqyzWhd/matlib-1.0.2%2B26.3-fabric.jar",
-                    "sha1": "a4658ef5d07ab9ee79a0c3f65d441cca4b469b71",
+                    "name": "matlib-1.0.2.3+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/VYaT5F6m/matlib-1.0.2.3%2B26.3-fabric.jar",
+                    "sha1": "30a5345d0b9ff4a9816e8006dd9e66c564236312",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2217,7 +2222,8 @@
                         "matlib-0.7.1+26.3-fabric.jar",
                         "matlib-0.7.3+26.3-fabric.jar",
                         "matlib-1.0.0+26.3-fabric.jar",
-                        "matlib-1.0.1+26.3-fabric.jar"
+                        "matlib-1.0.1+26.3-fabric.jar",
+                        "matlib-1.0.2+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -3363,10 +3369,14 @@
                 },
                 {
                     "name": "viph-ideas-12.8+26.3.jar",
-                    "display_name": "viph-ideas-12.8+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-12.8+26.3.jar",
                     "sha1": "a45d870e7897cce6aebbaff2741406bd47c51438",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viph-ideas-12.8+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -3676,9 +3686,9 @@
             ]
         },
         {
-            "name": "atmospherics-2.6.8-mc-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/ft2cYBpB/versions/nptxMreF/atmospherics-2.6.8-mc-26.3.jar",
-            "sha1": "63327837ebd9bf782b3169e8cd789804d660757f",
+            "name": "atmospherics-2.6.9-mc-26.3.jar",
+            "url": "https://cdn.modrinth.com/data/ft2cYBpB/versions/RRH2s1uP/atmospherics-2.6.9-mc-26.3.jar",
+            "sha1": "8703a954849ffa2581087bcac440fd4f7aca2c08",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3694,13 +3704,14 @@
             ],
             "replaces": [
                 "atmospherics-2.6.6-mc-26.3.jar",
-                "atmospherics-2.6.7-mc-26.3.jar"
+                "atmospherics-2.6.7-mc-26.3.jar",
+                "atmospherics-2.6.8-mc-26.3.jar"
             ]
         },
         {
-            "name": "better-clouds-1.15.1+26.3-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/TgYkWqbC/better-clouds-1.15.1%2B26.3-fabric.jar",
-            "sha1": "bd8b631d44c8a2523969b654045f1020d9d94091",
+            "name": "better-clouds-1.15.2+26.3-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/naDsko0N/better-clouds-1.15.2%2B26.3-fabric.jar",
+            "sha1": "191662c1040cf181d5bc0d7c43ba14713e39e1ab",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -3734,7 +3745,8 @@
                 "better-clouds-1.15.0-beta.6+26.3-fabric.jar",
                 "better-clouds-1.15.0-beta.7+26.3-fabric.jar",
                 "better-clouds-1.15.0-beta.8+26.3-fabric.jar",
-                "better-clouds-1.15.0+26.3-fabric.jar"
+                "better-clouds-1.15.0+26.3-fabric.jar",
+                "better-clouds-1.15.1+26.3-fabric.jar"
             ]
         },
         {
@@ -3826,7 +3838,7 @@
             ],
             "allowed_users": null,
             "incompatible_with": [
-                "63327837ebd9bf782b3169e8cd789804d660757f"
+                "8703a954849ffa2581087bcac440fd4f7aca2c08"
             ],
             "replaces": [
                 "cirrus-fabric-26.3-1.4.1.jar",
@@ -4559,9 +4571,9 @@
                     ]
                 },
                 {
-                    "name": "xmmp-1.2.4+26.2-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/stTaMuWa/versions/Nt0Yoefe/xmmp-1.2.4%2B26.2-fabric.jar",
-                    "sha1": "89a95519e4adc698690d350cda98e1072b907e7f",
+                    "name": "xmmp-1.3.0+26.2-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/stTaMuWa/versions/EYkaKWDN/xmmp-1.3.0%2B26.2-fabric.jar",
+                    "sha1": "0ed26f16c46a38c0fda9014421d19bedeccdc6c4",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4573,7 +4585,8 @@
                     "incompatible_with": null,
                     "replaces": [
                         "xmmp-1.1.1+26.2-fabric.jar",
-                        "xmmp-1.2.3+26.2-fabric.jar"
+                        "xmmp-1.2.3+26.2-fabric.jar",
+                        "xmmp-1.2.4+26.2-fabric.jar"
                     ]
                 }
             ],
