@@ -3405,28 +3405,6 @@
             },
             "mods": [
                 {
-                    "name": "BetterFps-1.2.0.jar",
-                    "url": "https://edge.forgecdn.net/files/2271/480/BetterFps-1.2.0.jar",
-                    "sha1": "ca71e5563ab5880ba6603f60d02350c83c827151",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "BetterFps",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "Controlling-7.0.0.1.jar",
-                    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/2n09Nqpv/Controlling-7.0.0.1.jar",
-                    "sha1": "a4a92f90a04ac4feed6658cd52f2f1efc06552c7",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Controlling",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "entityculling-forge-mc1.8.9-1.5.0.jar",
                     "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1.5.0-forge-1.8.9/entityculling-forge-mc1.8.9-1.5.0.jar",
                     "sha1": "8486805fba71de6788f6c60baf2e69f6bc3c59e7",
@@ -3449,139 +3427,23 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "Resourcify (1.8.9-forge)-1.6.2.jar",
-                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/9z1sC7BC/Resourcify%20%281.8.9-forge%29-1.6.2.jar",
-                    "sha1": "c6bcfab575f40b00567708229b97c7645db39784",
+                    "name": "PolyPatcher-1.8.9-forge-1.10.4.jar",
+                    "url": "https://cdn.modrinth.com/data/YknNc5nN/versions/iNjGeSxM/PolyPatcher-1.8.9-forge-1.10.4.jar",
+                    "sha1": "fd5362fc9e74eec023e8ea3bbb7d348f059bee01",
                     "file_type": "mod",
                     "install_path": null,
-                    "display_name": "Resourcify",
+                    "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
                 },
                 {
-                    "name": "DamageTint-1.8.9-forge-3.3.0.jar",
-                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/HdS6AFjo/DamageTint-1.8.9-forge-3.3.0.jar",
-                    "sha1": "37e88a359d215a7446d445aff15a525dda5e6543",
+                    "name": "EvergreenHUD-1.8.9-forge-2.1.7.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/YAwKwEPz/EvergreenHUD-1.8.9-forge-2.1.7.jar",
+                    "sha1": "652e6b2c45466bf3da781acb4f8395022c6f6646",
                     "file_type": "mod",
                     "install_path": null,
-                    "display_name": "DamageTint (HitColor)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "PolyHitbox-1.8.9-forge-1.0.3.jar",
-                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/tr8Mtf06/PolyHitbox-1.8.9-forge-1.0.3.jar",
-                    "sha1": "3b6e11f96e4969b9cef538d5014cc4fdd1cadc9c",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "PolyHitbox (Custom Hitboxes)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "ColorSaturation-1.8.9-forge-1.0.0.jar",
-                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/UIoBGYDU/ColorSaturation-1.8.9-forge-1.0.0.jar",
-                    "sha1": "0935da52ba1091d098ad373ba5f28f71dc00ca88",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ColorSaturation (Color Boost)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "Aoneconfigbootstrap-1.8.9-forge-1.0.3.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/TcuRDj1R/Aoneconfigbootstrap-1.8.9-forge-1.0.3.jar",
-                    "sha1": "1c3a3ca214c936037e056ae3b619ec2ba6aef5c7",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "OneConfig",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "PolyWeather-1.8.9-forge-1.0.0.jar",
-                    "url": "https://cdn.modrinth.com/data/r8Cr8YRg/versions/1YxktDLt/PolyWeather-1.8.9-forge-1.0.0.jar",
-                    "sha1": "31b87f5615b94cfa2f0fede4d5561ab84138e504",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "PolyWeather (Weather Changer)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "OverflowAnimations-1.8.9-forge-2.2.5.jar",
-                    "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/elKb2H82/OverflowAnimations-1.8.9-forge-2.2.5.jar",
-                    "sha1": "66ef68df6a816a3b508c310bfef3e651793f6753",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "OverflowAnimations (Old Animations)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "OverflowParticles-1.8.9-forge-1.0.2.jar",
-                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/4JC1SCCw/OverflowParticles-1.8.9-forge-1.0.2.jar",
-                    "sha1": "2f016ebcb2e233e0a8d571e1d3debc30e06d4ef4",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "OverflowParticles (Particles Mod)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "PolyCrosshair-1.8.9-forge-1.0.3.jar",
-                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/RzbXCuUy/PolyCrosshair-1.8.9-forge-1.0.3.jar",
-                    "sha1": "2c0cc44ae53f143d2a5f827d8c84c8df8004fa54",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "PolyCrosshair (Custom Crosshairs)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
-                    "name": "VanillaHUD-1.8.9-forge-2.2.12.jar",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/hvJoY3aU/VanillaHUD-1.8.9-forge-2.2.12.jar",
-                    "sha1": "43fba32c85d60d3a8c687d5446ee1d23982603e3",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "VanillaHUD (Scoreboard / Hotbar / More)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "VanillaHUD-1.8.9-forge-2.2.11.jar"
-                    ]
-                },
-                {
-                    "name": "PolyNametag-1.8.9-forge-1.0.10.jar",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/hf9HKJuH/PolyNametag-1.8.9-forge-1.0.10.jar",
-                    "sha1": "cf4ab35cd775dd398bf58c993e6684debb099427",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "PolyNametag (Nametags)",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "PolyNametag-1.8.9-forge-1.0.9.jar"
-                    ]
-                },
-                {
-                    "name": "PolyTime-1.8.9-forge-1.0.2.jar",
-                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/n5yBVXbc/PolyTime-1.8.9-forge-1.0.2.jar",
-                    "sha1": "ee8f0f9bd4d34d5dd690584e4d6852281cf187dc",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "PolyTime (Time Changer)",
+                    "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
@@ -3592,25 +3454,120 @@
                     "sha1": "a59bea66791790e0525ae472e4cd1ebaeb2474fb",
                     "file_type": "mod",
                     "install_path": null,
-                    "display_name": "PolySprint (Toggle Sprint / Sneak)",
+                    "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
                 },
                 {
-                    "name": "!mixinbooter-12.7.jar",
-                    "url": "https://edge.forgecdn.net/files/10090/201/!mixinbooter-12.7.jar",
-                    "sha1": "2e54c4689397c5a1f95fd1c4f65986d695d09808",
+                    "name": "PolyCrosshair-1.8.9-forge-1.0.3.jar",
+                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/RzbXCuUy/PolyCrosshair-1.8.9-forge-1.0.3.jar",
+                    "sha1": "2c0cc44ae53f143d2a5f827d8c84c8df8004fa54",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "!mixinbooter-12.5.jar",
-                        "!mixinbooter-12.6.jar"
-                    ]
+                    "allowed_users": null
+                },
+                {
+                    "name": "DamageTint-1.8.9-forge-3.3.0.jar",
+                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/HdS6AFjo/DamageTint-1.8.9-forge-3.3.0.jar",
+                    "sha1": "37e88a359d215a7446d445aff15a525dda5e6543",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "InventoryHUD-1.8.9-3.2.1.jar",
+                    "url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/vCIPqEwA/InventoryHUD-1.8.9-3.2.1.jar",
+                    "sha1": "4e0e90cab037fb06282b14b6c5bb2c42cde96c87",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "OverflowAnimations-1.8.9-forge-2.2.5.jar",
+                    "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/elKb2H82/OverflowAnimations-1.8.9-forge-2.2.5.jar",
+                    "sha1": "66ef68df6a816a3b508c310bfef3e651793f6753",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "PolyHitbox-1.8.9-forge-1.0.3.jar",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/tr8Mtf06/PolyHitbox-1.8.9-forge-1.0.3.jar",
+                    "sha1": "3b6e11f96e4969b9cef538d5014cc4fdd1cadc9c",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "Chatting-1.8.9-forge-2.0.6.jar",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/TaaTviAI/Chatting-1.8.9-forge-2.0.6.jar",
+                    "sha1": "68b9960a2632e6a19e89c23daca78ecb8f11f46d",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "VanillaHUD-1.8.9-forge-2.2.12.jar",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/hvJoY3aU/VanillaHUD-1.8.9-forge-2.2.12.jar",
+                    "sha1": "43fba32c85d60d3a8c687d5446ee1d23982603e3",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "PolyNametag-1.8.9-forge-1.0.10.jar",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/hf9HKJuH/PolyNametag-1.8.9-forge-1.0.10.jar",
+                    "sha1": "cf4ab35cd775dd398bf58c993e6684debb099427",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "Resourcify (1.8.9-forge)-1.6.2.jar",
+                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/9z1sC7BC/Resourcify%20%281.8.9-forge%29-1.6.2.jar",
+                    "sha1": "c6bcfab575f40b00567708229b97c7645db39784",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "CrashPatch-1.8.9-forge-2.0.2.jar",
+                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/qDhse9AS/CrashPatch-1.8.9-forge-2.0.2.jar",
+                    "sha1": "23f13fbf1f81133ed5bf0ad5278d8c51bac9a3d7",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
