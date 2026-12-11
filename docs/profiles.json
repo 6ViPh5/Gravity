@@ -3568,11 +3568,38 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "Fullbright-1.0.0.jar",
+                    "url": "https://cdn.modrinth.com/data/8L5i5hyX/versions/vHfx3jg3/Fullbright-1.0.0.jar",
+                    "sha1": "05d70a7c20b0c974e557c9766b9de3fd8fc0bb63",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PerspectiveModRedux-1.8.9-0.0.4.jar",
+                    "url": "https://cdn.modrinth.com/data/GwyFsKOX/versions/11/PerspectiveModRedux-1.8.9-0.0.4.jar",
+                    "sha1": "fb125818f7213f312280547bcbe757a863587d98",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyTime-1.8.9-forge-1.0.2.jar",
+                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/n5yBVXbc/PolyTime-1.8.9-forge-1.0.2.jar",
+                    "sha1": "ee8f0f9bd4d34d5dd690584e4d6852281cf187dc",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "PolyWeather-1.8.9-forge-1.0.0.jar",
+                    "url": "https://cdn.modrinth.com/data/r8Cr8YRg/versions/1YxktDLt/PolyWeather-1.8.9-forge-1.0.0.jar",
+                    "sha1": "31b87f5615b94cfa2f0fede4d5561ab84138e504",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "GlintColorizer-1.8.9-forge-2.0.1.jar",
+                    "url": "https://cdn.modrinth.com/data/SevsTfWN/versions/i2vyXyRv/GlintColorizer-1.8.9-forge-2.0.1.jar",
+                    "sha1": "07311a8ae79ec842151c596fa9ce92a2b3c77b9b",
+                    "file_type": "mod"
                 }
-            ],
-            "req_user_type": null,
-            "allowed_users": null,
-            "is_upcoming": true
+            ]
         }
     ],
     "optional_mods": [
@@ -6547,6 +6574,39 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 1
+        },
+        {
+            "name": "3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
+            "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/1.2.0-forge-1.8.9/3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
+            "sha1": "309e954f11df7f73a3b8f9f7f55e4a1574173e31",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
+        },
+        {
+            "name": "BetterHurtCam-2.2.0.jar",
+            "url": "https://cdn.modrinth.com/data/DQKdq5re/versions/g4aoBppG/BetterHurtCam-2.2.0.jar",
+            "sha1": "148448b71cff737f98e6118b760bb4d0bc6d2016",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "incompatible_with": [
+                "b0061fc03cd59ccbeef45f3366811834e8455e0d"
+            ]
+        },
+        {
+            "name": "nohurtcam-1.0.0.jar",
+            "url": "https://cdn.modrinth.com/data/5uJtFIcj/versions/RLkvK4Y6/nohurtcam-1.0.0.jar",
+            "sha1": "b0061fc03cd59ccbeef45f3366811834e8455e0d",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "incompatible_with": [
+                "148448b71cff737f98e6118b760bb4d0bc6d2016"
+            ]
         }
     ]
 }
