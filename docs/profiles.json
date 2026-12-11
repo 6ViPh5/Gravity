@@ -6180,6 +6180,112 @@
             ]
         },
         {
+            "name": "Backport Everything 1.8-1.8.9 v1.8.zip",
+            "url": "https://cdn.modrinth.com/data/egcD59Ms/versions/eabeXCcg/Backport%20Everything%201.8-1.8.9%20v1.8.zip",
+            "sha1": "3c1b0757347dfd52633d71551898ab0fa31c21f5",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Backport Everything",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "pack_mode": "install",
+            "pack_order": 1
+        },
+        {
+            "name": "3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
+            "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/1.2.0-forge-1.8.9/3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
+            "sha1": "309e954f11df7f73a3b8f9f7f55e4a1574173e31",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "BetterHurtCam-2.2.0.jar",
+            "url": "https://cdn.modrinth.com/data/DQKdq5re/versions/g4aoBppG/BetterHurtCam-2.2.0.jar",
+            "sha1": "148448b71cff737f98e6118b760bb4d0bc6d2016",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "incompatible_with": [
+                "b0061fc03cd59ccbeef45f3366811834e8455e0d"
+            ]
+        },
+        {
+            "name": "nohurtcam-1.0.0.jar",
+            "url": "https://cdn.modrinth.com/data/5uJtFIcj/versions/RLkvK4Y6/nohurtcam-1.0.0.jar",
+            "sha1": "b0061fc03cd59ccbeef45f3366811834e8455e0d",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "incompatible_with": [
+                "148448b71cff737f98e6118b760bb4d0bc6d2016"
+            ]
+        },
+        {
+            "name": "numericaltabping-1.0.0-1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/SEDXFjuA/versions/a1QrRC36/numericaltabping-1.0.0-1.8.9.jar",
+            "sha1": "8103c91d5c5f418e2f7380fd7cd5729457a1c0d6",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "NumericalTabPing",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "[1.8.9] Lunar Ping Display-1.1.jar",
+            "url": "https://cdn.modrinth.com/data/rt1yNxnt/versions/FhOmxf2I/%5B1.8.9%5D%20Lunar%20Ping%20Display-1.1.jar",
+            "sha1": "81bd9690508773b3de0e531e70827e6e3176c373",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Lunar Ping Hud",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "chatemojis-1.1.jar",
+            "url": "https://cdn.modrinth.com/data/SF1HEWx8/versions/xB827PhZ/chatemojis-1.1.jar",
+            "sha1": "95aba30a5a7f580795be3d419d7512c1368caf6a",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ChatEmojis",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -6564,110 +6670,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "Backport Everything 1.8-1.8.9 v1.8.zip",
-            "url": "https://cdn.modrinth.com/data/egcD59Ms/versions/eabeXCcg/Backport%20Everything%201.8-1.8.9%20v1.8.zip",
-            "sha1": "3c1b0757347dfd52633d71551898ab0fa31c21f5",
-            "file_type": "resourcepack",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Backport Everything",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "pack_mode": "install",
-            "pack_order": 1
-        },
-        {
-            "name": "3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
-            "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/1.2.0-forge-1.8.9/3dSkinLayers-forge-mc1.8.9-1.2.0.jar",
-            "sha1": "309e954f11df7f73a3b8f9f7f55e4a1574173e31",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
-            "name": "BetterHurtCam-2.2.0.jar",
-            "url": "https://cdn.modrinth.com/data/DQKdq5re/versions/g4aoBppG/BetterHurtCam-2.2.0.jar",
-            "sha1": "148448b71cff737f98e6118b760bb4d0bc6d2016",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "b0061fc03cd59ccbeef45f3366811834e8455e0d"
-            ]
-        },
-        {
-            "name": "nohurtcam-1.0.0.jar",
-            "url": "https://cdn.modrinth.com/data/5uJtFIcj/versions/RLkvK4Y6/nohurtcam-1.0.0.jar",
-            "sha1": "b0061fc03cd59ccbeef45f3366811834e8455e0d",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "148448b71cff737f98e6118b760bb4d0bc6d2016"
-            ]
-        },
-        {
-            "name": "ping-1.8.9-2.0.4.jar",
-            "url": "https://cdn.modrinth.com/data/lUPtmik6/versions/J5u33sCw/ping-1.8.9-2.0.4.jar",
-            "sha1": "08d5a573601977035e28d0d3789d8749bacaa26d",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Ping!"
-        },
-        {
-            "name": "numericaltabping-1.0.0-1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/SEDXFjuA/versions/a1QrRC36/numericaltabping-1.0.0-1.8.9.jar",
-            "sha1": "8103c91d5c5f418e2f7380fd7cd5729457a1c0d6",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "NumericalTabPing"
-        },
-        {
-            "name": "[1.8.9] Lunar Ping Display-1.1.jar",
-            "url": "https://cdn.modrinth.com/data/rt1yNxnt/versions/FhOmxf2I/%5B1.8.9%5D%20Lunar%20Ping%20Display-1.1.jar",
-            "sha1": "81bd9690508773b3de0e531e70827e6e3176c373",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Lunar Ping Hud"
-        },
-        {
-            "name": "chatemojis-1.1.jar",
-            "url": "https://cdn.modrinth.com/data/SF1HEWx8/versions/xB827PhZ/chatemojis-1.1.jar",
-            "sha1": "95aba30a5a7f580795be3d419d7512c1368caf6a",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ChatEmojis"
         }
     ]
 }
