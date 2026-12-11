@@ -6258,20 +6258,6 @@
             "allowed_users": null
         },
         {
-            "name": "[1.8.9] Lunar Ping Display-1.1.jar",
-            "url": "https://cdn.modrinth.com/data/rt1yNxnt/versions/FhOmxf2I/%5B1.8.9%5D%20Lunar%20Ping%20Display-1.1.jar",
-            "sha1": "81bd9690508773b3de0e531e70827e6e3176c373",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Lunar Ping Hud",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "chatemojis-1.1.jar",
             "url": "https://cdn.modrinth.com/data/SF1HEWx8/versions/xB827PhZ/chatemojis-1.1.jar",
             "sha1": "95aba30a5a7f580795be3d419d7512c1368caf6a",
