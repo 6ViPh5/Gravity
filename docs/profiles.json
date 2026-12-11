@@ -6537,10 +6537,16 @@
             "url": "https://cdn.modrinth.com/data/egcD59Ms/versions/eabeXCcg/Backport%20Everything%201.8-1.8.9%20v1.8.zip",
             "sha1": "3c1b0757347dfd52633d71551898ab0fa31c21f5",
             "file_type": "resourcepack",
+            "install_path": null,
             "target_profiles": [
                 "pvp1.8.9"
             ],
-            "display_name": "Backport Everything"
+            "display_name": "Backport Everything",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "pack_mode": "install",
+            "pack_order": 1
         }
     ]
 }
