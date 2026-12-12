@@ -2103,13 +2103,23 @@
                     "name": "bettergamma-2.3.3+1.8.9.jar",
                     "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/wEseDRFf/bettergamma-2.3.3%2B1.8.9.jar",
                     "sha1": "b5fb7ca8e375d22ac4e7ccd2816a7fd1935525b1",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "smoothskies-2.12.2+1.8.9-fabric.jar",
                     "url": "https://cdn.modrinth.com/data/uvlgIwBD/versions/3WSoosE4/smoothskies-2.12.2%2B1.8.9-fabric.jar",
                     "sha1": "a29df4413daf5a1ac5819dbe27658f3f9dbb7555",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -6416,20 +6426,6 @@
             "allowed_users": null
         },
         {
-            "name": "EntityCrosshair-2.5.0-1.8.9_ornithe.jar",
-            "url": "https://cdn.modrinth.com/data/HBz1jJcy/versions/ILGAzr6O/EntityCrosshair-2.5.0-1.8.9_ornithe.jar",
-            "sha1": "7836aee6e025f50c77656e535a30cf32a463228b",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Entity Crosshair",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -6814,16 +6810,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "LeftHand-1.8.9-1.0.0.jar",
-            "url": "https://edge.forgecdn.net/files/9841/994/LeftHand-1.8.9-1.0.0.jar",
-            "sha1": "aed63eaba098277275694af4f1bba4d108d3fb45",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Left Hand Vision"
         }
     ]
 }
