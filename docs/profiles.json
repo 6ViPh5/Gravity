@@ -2034,15 +2034,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.6.7+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/fMwgsBmf/polyplus-2.6.7%2B1.8.9.jar",
-                    "sha1": "347ab676038e327ba76c00e4e48506ba0a2d73d6",
+                    "name": "polyplus-2.6.8+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/pHanb0iF/polyplus-2.6.8%2B1.8.9.jar",
+                    "sha1": "27db7dd4704de882623ed7ff39d7c32506e391f7",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polyplus-2.6.7+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "cera-1.2.0.jar",
@@ -6834,6 +6837,15 @@
                 }
             ],
             "allowed_users": null
+        },
+        {
+            "name": "MouseTweaks-2.6.2-mc1.8.9.jar",
+            "url": "https://edge.forgecdn.net/files/2287/384/MouseTweaks-2.6.2-mc1.8.9.jar",
+            "sha1": "46d91769523458413000cd1f5f9fe7824eb30187",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
