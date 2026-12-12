@@ -2070,13 +2070,34 @@
                     "name": "fovchanger-1.0.6+1.8.9.jar",
                     "url": "https://cdn.modrinth.com/data/JyeqOA7R/versions/ZsfT9fj9/fovchanger-1.0.6%2B1.8.9.jar",
                     "sha1": "1d6b1a3e49a8089df905919c6e39fa5bd7d31947",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "smartsearch-1.2.2-ornithe.jar",
                     "url": "https://cdn.modrinth.com/data/N5EQhK31/versions/93KATZ6d/smartsearch-1.2.2-ornithe.jar",
                     "sha1": "dc50192fb900bf65c81665194d6d61d9975649fe",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "pylon-0.3.3.jar",
+                    "url": "https://cdn.modrinth.com/data/wx17t6U9/versions/lerMc8P6/pylon-0.3.3.jar",
+                    "sha1": "0b6c531a101dd3429a706dd1165d9be4977ee51e",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Pylon (Raw Input)",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -6339,20 +6360,6 @@
             ]
         },
         {
-            "name": "pylon-0.3.3.jar",
-            "url": "https://cdn.modrinth.com/data/wx17t6U9/versions/lerMc8P6/pylon-0.3.3.jar",
-            "sha1": "0b6c531a101dd3429a706dd1165d9be4977ee51e",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Pylon (Raw Input)",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "Backport Everything 1.8-1.8.9 v1.8.zip",
             "url": "https://cdn.modrinth.com/data/egcD59Ms/versions/eabeXCcg/Backport%20Everything%201.8-1.8.9%20v1.8.zip",
             "sha1": "3c1b0757347dfd52633d71551898ab0fa31c21f5",
@@ -6406,6 +6413,20 @@
                 "pvp1.8.9"
             ],
             "display_name": "Entity Crosshair",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "modmenu-0.5.0+mc1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/LIGlLgiL/versions/71EHHNXc/modmenu-0.5.0%2Bmc1.8.9.jar",
+            "sha1": "9a00d331a8dfe2f478bf6b5ae834f260bc03dbc0",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
@@ -6795,15 +6816,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "modmenu-0.5.0+mc1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/LIGlLgiL/versions/71EHHNXc/modmenu-0.5.0%2Bmc1.8.9.jar",
-            "sha1": "9a00d331a8dfe2f478bf6b5ae834f260bc03dbc0",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
