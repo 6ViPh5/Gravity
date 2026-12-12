@@ -734,8 +734,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/TIpF6VOz/SodiumTranslations.zip",
-                    "sha1": "e183920fe24c610967d164dc998f2eef986d2319",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/12lpQkRG/SodiumTranslations.zip",
+                    "sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -1132,8 +1132,8 @@
                 },
                 {
                     "name": "SodiumTranslations.zip",
-                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/TIpF6VOz/SodiumTranslations.zip",
-                    "sha1": "e183920fe24c610967d164dc998f2eef986d2319",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/12lpQkRG/SodiumTranslations.zip",
+                    "sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": "Translations for Sodium",
@@ -3063,9 +3063,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "shulkerboxtooltip-fabric-5.4.4+26.4.jar",
-                    "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar",
-                    "sha1": "8222b4d1284fc0c381040991a6715fb70b8d6f34",
+                    "name": "shulkerboxtooltip-fabric-5.4.3+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
+                    "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Shulker Box Tooltip",
@@ -3074,7 +3074,7 @@
                     "allowed_users": null,
                     "replaces": [
                         "shulkerboxtooltip-fabric-5.4.2+26.3.jar",
-                        "shulkerboxtooltip-fabric-5.4.3+26.3.jar"
+                        "shulkerboxtooltip-fabric-5.4.4+26.4.jar"
                     ]
                 },
                 {
@@ -3154,9 +3154,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.94.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/37iurq40/collective-26.3.0-8.94.jar",
-                    "sha1": "28ac7a08502e8414ca29d104f83a6b1b6fb14368",
+                    "name": "collective-26.3.0-8.96.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/UIriog5t/collective-26.3.0-8.96.jar",
+                    "sha1": "05fc3660f9ead48dc445dee871530748072248bb",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3177,7 +3177,8 @@
                         "collective-26.3.0-8.89.jar",
                         "collective-26.3.0-8.90.jar",
                         "collective-26.3.0-8.91.jar",
-                        "collective-26.3.0-8.92.jar"
+                        "collective-26.3.0-8.92.jar",
+                        "collective-26.3.0-8.94.jar"
                     ]
                 },
                 {
@@ -3221,9 +3222,9 @@
                     ]
                 },
                 {
-                    "name": "stks-tool-trims-1.4.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/fcJsw206/versions/fmNn2VM7/stks-tool-trims-1.4.0%2B26.3.jar",
-                    "sha1": "75d8803e5d0301b686fdcbcd2b8b2c1b38afc951",
+                    "name": "stks-tool-trims-1.4.1+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/fcJsw206/versions/MDqEWBHn/stks-tool-trims-1.4.1%2B26.3.jar",
+                    "sha1": "28a1a3502fbe596197daa1e52ff517bdd0ca146c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "STK's Tool Trims",
@@ -3231,7 +3232,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "stks-tool-trims-1.3.0+26.3.jar"
+                        "stks-tool-trims-1.3.0+26.3.jar",
+                        "stks-tool-trims-1.4.0+26.3.jar"
                     ]
                 },
                 {
@@ -3551,15 +3553,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "grabvillager-1.0.13-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/U0wglsF0/grabvillager-1.0.13-26.3.jar",
-                    "sha1": "642a6908ba24519e9d03a0413e88214a8fe4b831",
+                    "name": "grabvillager-1.1.0-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/sm5NV3H5/grabvillager-1.1.0-26.3.jar",
+                    "sha1": "34b3db4b610c53d7360967f2ca7f9daea3838736",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Grab Villager",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "grabvillager-1.0.13-26.3.jar"
+                    ]
                 },
                 {
                     "name": "fconfiglib-1.1.1.jar",
@@ -3663,15 +3668,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "cupboard-fabric-26.3-4.2.jar",
-                    "url": "https://edge.forgecdn.net/files/8890/593/cupboard-fabric-26.3-4.2.jar",
-                    "sha1": "a3d53b259c44513fd27d1a1ccc998824c574c0c2",
+                    "name": "cupboard-fabric-26.3-4.4.1.jar",
+                    "url": "https://edge.forgecdn.net/files/10241/722/cupboard-fabric-26.3-4.4.1.jar",
+                    "sha1": "1f85103b7af704a6be6315d1067b61bc7a1e9b6c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "cupboard-fabric-26.3-4.2.jar"
+                    ]
                 },
                 {
                     "name": "scholar-fabric-26.3-1.2.13.jar",
@@ -4632,9 +4640,9 @@
             ]
         },
         {
-            "name": "voicechat-fabric-2.6.27+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar",
-            "sha1": "23442735927fe3839650196c0656eb82b0322d87",
+            "name": "voicechat-fabric-2.6.28+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar",
+            "sha1": "e61125ab74c9e7fc9b00ed7e585508710516e623",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4680,7 +4688,8 @@
             "replaces": [
                 "voicechat-fabric-2.6.24+26.3.jar",
                 "voicechat-fabric-2.6.25+26.3.jar",
-                "voicechat-fabric-2.6.26+26.3.jar"
+                "voicechat-fabric-2.6.26+26.3.jar",
+                "voicechat-fabric-2.6.27+26.3.jar"
             ]
         },
         {
@@ -4917,9 +4926,9 @@
             ]
         },
         {
-            "name": "shulkerboxtooltip-fabric-5.4.4+26.4.jar",
-            "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar",
-            "sha1": "8222b4d1284fc0c381040991a6715fb70b8d6f34",
+            "name": "shulkerboxtooltip-fabric-5.4.3+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
+            "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4931,7 +4940,7 @@
             "allowed_users": null,
             "replaces": [
                 "shulkerboxtooltip-fabric-5.4.2+26.3.jar",
-                "shulkerboxtooltip-fabric-5.4.3+26.3.jar"
+                "shulkerboxtooltip-fabric-5.4.4+26.4.jar"
             ]
         },
         {
@@ -4955,9 +4964,9 @@
             ]
         },
         {
-            "name": "bobby-5.2.16+mc26.3.jar",
-            "url": "https://cdn.modrinth.com/data/M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar",
-            "sha1": "0f4243dcc8298a109b5af511f959660b1a1a97db",
+            "name": "bobby-5.2.17+mc26.3.jar",
+            "url": "https://cdn.modrinth.com/data/M08ruV16/versions/qMenNNJu/bobby-5.2.17%2Bmc26.3.jar",
+            "sha1": "77826698128c05f66b0ff6f948a33176de503c29",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4968,6 +4977,9 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null,
+            "replaces": [
+                "bobby-5.2.16+mc26.3.jar"
+            ],
             "recommended": true
         },
         {
@@ -5573,9 +5585,9 @@
             ]
         },
         {
-            "name": "voicechat-fabric-1.21.11-2.6.27.jar",
-            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/arpQQSyx/voicechat-fabric-1.21.11-2.6.27.jar",
-            "sha1": "44f9697b0cbbd66201dba295093cdb758cffc029",
+            "name": "voicechat-fabric-1.21.11-2.6.28.jar",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar",
+            "sha1": "a28de3660683d3c77fbdf50ebe0f4098eff327cc",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5590,7 +5602,8 @@
                 "voicechat-fabric-1.21.11-2.6.22.jar",
                 "voicechat-fabric-1.21.11-2.6.24.jar",
                 "voicechat-fabric-1.21.11-2.6.25.jar",
-                "voicechat-fabric-1.21.11-2.6.26.jar"
+                "voicechat-fabric-1.21.11-2.6.26.jar",
+                "voicechat-fabric-1.21.11-2.6.27.jar"
             ]
         },
         {
@@ -6810,6 +6823,16 @@
                 }
             ],
             "allowed_users": null
+        },
+        {
+            "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhClient",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
+            "sha1": "068c3c93fb336dd18a1ed33535eceebcefbfc6bb",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
