@@ -2126,14 +2126,10 @@
                 },
                 {
                     "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "sha1": "068c3c93fb336dd18a1ed33535eceebcefbfc6bb",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "sha1": "ecff176e1791cbf58cbf46975056c900df4c3c37",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6453,6 +6449,20 @@
             "allowed_users": null
         },
         {
+            "name": "MouseTweaks-2.6.2-mc1.8.9.jar",
+            "url": "https://edge.forgecdn.net/files/2287/384/MouseTweaks-2.6.2-mc1.8.9.jar",
+            "sha1": "46d91769523458413000cd1f5f9fe7824eb30187",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -6837,15 +6847,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "MouseTweaks-2.6.2-mc1.8.9.jar",
-            "url": "https://edge.forgecdn.net/files/2287/384/MouseTweaks-2.6.2-mc1.8.9.jar",
-            "sha1": "46d91769523458413000cd1f5f9fe7824eb30187",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
