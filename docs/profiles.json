@@ -2098,6 +2098,18 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "bettergamma-2.3.3+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/wEseDRFf/bettergamma-2.3.3%2B1.8.9.jar",
+                    "sha1": "b5fb7ca8e375d22ac4e7ccd2816a7fd1935525b1",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "smoothskies-2.12.2+1.8.9-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/uvlgIwBD/versions/3WSoosE4/smoothskies-2.12.2%2B1.8.9-fabric.jar",
+                    "sha1": "a29df4413daf5a1ac5819dbe27658f3f9dbb7555",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6802,6 +6814,16 @@
                 }
             ],
             "allowed_users": null
+        },
+        {
+            "name": "LeftHand-1.8.9-1.0.0.jar",
+            "url": "https://edge.forgecdn.net/files/9841/994/LeftHand-1.8.9-1.0.0.jar",
+            "sha1": "aed63eaba098277275694af4f1bba4d108d3fb45",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Left Hand Vision"
         }
     ]
 }
