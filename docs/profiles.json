@@ -1884,17 +1884,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "PerspectiveModRedux-1.8.9-0.0.4.jar",
-                    "url": "https://cdn.modrinth.com/data/GwyFsKOX/versions/11/PerspectiveModRedux-1.8.9-0.0.4.jar",
-                    "sha1": "fb125818f7213f312280547bcbe757a863587d98",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "PolyTime-1.8.9-forge-1.0.2.jar",
                     "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/n5yBVXbc/PolyTime-1.8.9-forge-1.0.2.jar",
                     "sha1": "ee8f0f9bd4d34d5dd690584e4d6852281cf187dc",
@@ -1942,18 +1931,39 @@
                     "name": "ColorSaturation-1.8.9-forge-1.0.0.jar",
                     "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/UIoBGYDU/ColorSaturation-1.8.9-forge-1.0.0.jar",
                     "sha1": "0935da52ba1091d098ad373ba5f28f71dc00ca88",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "Keystrokes-1.8.9-forge-1.0.0.jar",
                     "url": "https://cdn.modrinth.com/data/G2Hmyf0G/versions/70oHEIpB/Keystrokes-1.8.9-forge-1.0.0.jar",
                     "sha1": "86abfb0a51e1af21fb19ebf72cb0c62f73d499c5",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "OverflowParticles-1.8.9-forge-1.0.2.jar",
                     "url": "https://cdn.modrinth.com/data/61g97TVF/versions/4JC1SCCw/OverflowParticles-1.8.9-forge-1.0.2.jar",
                     "sha1": "2f016ebcb2e233e0a8d571e1d3debc30e06d4ef4",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "Freelook-0.1.6+1.8.9-forge.jar",
+                    "url": "https://cdn.modrinth.com/data/S1v2ASLQ/versions/3PYYuY2M/Freelook-0.1.6%2B1.8.9-forge.jar",
+                    "sha1": "87e9be966f89d70c111b48f100d513731704e5f9",
                     "file_type": "mod"
                 }
             ],
