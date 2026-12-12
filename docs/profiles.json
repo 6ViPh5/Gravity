@@ -6418,20 +6418,6 @@
             "allowed_users": null
         },
         {
-            "name": "modmenu-0.5.0+mc1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/LIGlLgiL/versions/71EHHNXc/modmenu-0.5.0%2Bmc1.8.9.jar",
-            "sha1": "9a00d331a8dfe2f478bf6b5ae834f260bc03dbc0",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
