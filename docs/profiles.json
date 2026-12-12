@@ -267,15 +267,18 @@
                     ]
                 },
                 {
-                    "name": "fast-ip-ping-v1.0.12-mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/N6hOHbOO/fast-ip-ping-v1.0.12-mc26.3.jar",
-                    "sha1": "7db094c0a3f4c0d272d41c800838c57fe6bb823e",
+                    "name": "fast-ip-ping-v1.0.13-mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/WdFuB5yN/fast-ip-ping-v1.0.13-mc26.3.jar",
+                    "sha1": "52b30cd88060fa6988f6e22ae86c327f569da781",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fast IP Ping",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "fast-ip-ping-v1.0.12-mc26.3.jar"
+                    ]
                 },
                 {
                     "name": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
@@ -1690,9 +1693,9 @@
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.1.5.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/t3ric9mO/polycompose-1.21.11-fabric-3.1.5.jar",
-                    "sha1": "c701c0b0ccdd17c0872978b85aed0d0ae245c34d",
+                    "name": "polycompose-1.21.11-fabric-3.1.6.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/Ntn5pGJb/polycompose-1.21.11-fabric-3.1.6.jar",
+                    "sha1": "8c920bab0f8d7ccd5ded2d11f90cc5b0cfaee7de",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1710,7 +1713,8 @@
                         "polycompose-1.21.11-fabric-3.1.1.jar",
                         "polycompose-1.21.11-fabric-3.1.2.jar",
                         "polycompose-1.21.11-fabric-3.1.3.jar",
-                        "polycompose-1.21.11-fabric-3.1.4.jar"
+                        "polycompose-1.21.11-fabric-3.1.4.jar",
+                        "polycompose-1.21.11-fabric-3.1.5.jar"
                     ]
                 }
             ],
@@ -1964,7 +1968,12 @@
                     "name": "Freelook-0.1.6+1.8.9-forge.jar",
                     "url": "https://cdn.modrinth.com/data/S1v2ASLQ/versions/3PYYuY2M/Freelook-0.1.6%2B1.8.9-forge.jar",
                     "sha1": "87e9be966f89d70c111b48f100d513731704e5f9",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -2223,15 +2232,18 @@
                     ]
                 },
                 {
-                    "name": "fast-ip-ping-v1.0.12-mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/N6hOHbOO/fast-ip-ping-v1.0.12-mc26.3.jar",
-                    "sha1": "7db094c0a3f4c0d272d41c800838c57fe6bb823e",
+                    "name": "fast-ip-ping-v1.0.13-mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/WdFuB5yN/fast-ip-ping-v1.0.13-mc26.3.jar",
+                    "sha1": "52b30cd88060fa6988f6e22ae86c327f569da781",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fast IP Ping",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "fast-ip-ping-v1.0.12-mc26.3.jar"
+                    ]
                 },
                 {
                     "name": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
@@ -2905,9 +2917,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "shulkerboxtooltip-fabric-5.4.3+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
-                    "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
+                    "name": "shulkerboxtooltip-fabric-5.4.4+26.4.jar",
+                    "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar",
+                    "sha1": "8222b4d1284fc0c381040991a6715fb70b8d6f34",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Shulker Box Tooltip",
@@ -2915,7 +2927,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "shulkerboxtooltip-fabric-5.4.2+26.3.jar"
+                        "shulkerboxtooltip-fabric-5.4.2+26.3.jar",
+                        "shulkerboxtooltip-fabric-5.4.3+26.3.jar"
                     ]
                 },
                 {
@@ -2995,9 +3008,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.92.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/Cotdrdd2/collective-26.3.0-8.92.jar",
-                    "sha1": "2de3c6629dc0a46a8cf25442597dc77491654641",
+                    "name": "collective-26.3.0-8.94.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/37iurq40/collective-26.3.0-8.94.jar",
+                    "sha1": "28ac7a08502e8414ca29d104f83a6b1b6fb14368",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3017,7 +3030,8 @@
                         "collective-26.3.0-8.88.jar",
                         "collective-26.3.0-8.89.jar",
                         "collective-26.3.0-8.90.jar",
-                        "collective-26.3.0-8.91.jar"
+                        "collective-26.3.0-8.91.jar",
+                        "collective-26.3.0-8.92.jar"
                     ]
                 },
                 {
@@ -3188,9 +3202,9 @@
                     ]
                 },
                 {
-                    "name": "eunomia-paper-0.3.17+paper.jar",
-                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/BAfZ27RZ/eunomia-paper-0.3.17%2Bpaper.jar",
-                    "sha1": "79148773f1eaaed959cf1a55c93b2da254cce260",
+                    "name": "eunomia-paper-0.3.19+paper.jar",
+                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/ifxW3euL/eunomia-paper-0.3.19%2Bpaper.jar",
+                    "sha1": "483236d4f7013aae5f5cb1dbd2853b47e30932a8",
                     "file_type": "resourcepack",
                     "install_path": null,
                     "display_name": null,
@@ -3200,7 +3214,8 @@
                     "replaces": [
                         "eunomia-fabric-0.3.15+26.3.jar",
                         "eunomia-fabric-0.3.16+26.3.jar",
-                        "eunomia-fabric-0.3.17+26.3.jar"
+                        "eunomia-fabric-0.3.17+26.3.jar",
+                        "eunomia-paper-0.3.17+paper.jar"
                     ]
                 },
                 {
@@ -3280,9 +3295,9 @@
                     ]
                 },
                 {
-                    "name": "fancymenu_fabric_3.11.1_MC_26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/qeRUHtnx/fancymenu_fabric_3.11.1_MC_26.3.jar",
-                    "sha1": "712f40202289d14753ce8b9e7d882029c5097ebd",
+                    "name": "fancymenu_fabric_3.11.2_MC_26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/xnOSA1R4/fancymenu_fabric_3.11.2_MC_26.3.jar",
+                    "sha1": "b90f62adad7f1536c9901ed13dd21b93b0ed56c6",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3290,7 +3305,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "fancymenu_fabric_3.11.0_MC_26.3.jar"
+                        "fancymenu_fabric_3.11.0_MC_26.3.jar",
+                        "fancymenu_fabric_3.11.1_MC_26.3.jar"
                     ]
                 },
                 {
@@ -3390,8 +3406,8 @@
                 },
                 {
                     "name": "grabvillager-1.0.13-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/BxiwPS5v/grabvillager-1.0.13-26.3.jar",
-                    "sha1": "f929073e968fc1190a981f5c785e6b4d2d340962",
+                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/U0wglsF0/grabvillager-1.0.13-26.3.jar",
+                    "sha1": "642a6908ba24519e9d03a0413e88214a8fe4b831",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Grab Villager",
@@ -4755,9 +4771,9 @@
             ]
         },
         {
-            "name": "shulkerboxtooltip-fabric-5.4.3+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
-            "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
+            "name": "shulkerboxtooltip-fabric-5.4.4+26.4.jar",
+            "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar",
+            "sha1": "8222b4d1284fc0c381040991a6715fb70b8d6f34",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4768,7 +4784,8 @@
             "dependencies": null,
             "allowed_users": null,
             "replaces": [
-                "shulkerboxtooltip-fabric-5.4.2+26.3.jar"
+                "shulkerboxtooltip-fabric-5.4.2+26.3.jar",
+                "shulkerboxtooltip-fabric-5.4.3+26.3.jar"
             ]
         },
         {
