@@ -138,9 +138,9 @@
                     ]
                 },
                 {
-                    "name": "cloth-config-fabric-26.3.161.jar",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
-                    "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a",
+                    "name": "cloth-config-fabric-26.3.172.jar",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+                    "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Cloth Config API",
@@ -148,7 +148,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "cloth-config-fabric-26.3.159.jar"
+                        "cloth-config-fabric-26.3.159.jar",
+                        "cloth-config-fabric-26.3.161.jar"
                     ]
                 },
                 {
@@ -244,9 +245,9 @@
                     ]
                 },
                 {
-                    "name": "fabric-api-0.169.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
-                    "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
+                    "name": "fabric-api-0.169.4+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar",
+                    "sha1": "6f5c7266d20018659523cdc4e7a58a1474dcac74",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
@@ -263,7 +264,8 @@
                         "fabric-api-0.166.0+26.3.jar",
                         "fabric-api-0.166.2+26.3.jar",
                         "fabric-api-0.167.0+26.3.jar",
-                        "fabric-api-0.168.0+26.3.jar"
+                        "fabric-api-0.168.0+26.3.jar",
+                        "fabric-api-0.169.0+26.3.jar"
                     ]
                 },
                 {
@@ -331,9 +333,9 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.21-build.1.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar",
-                    "sha1": "a5d4217e63555d6076ee123128acec89bdfb4682",
+                    "name": "modernfix-5.27.21-build.2.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
+                    "sha1": "c5d8ef1c55daa321c7ec880e111376400d6d1c7b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
@@ -341,7 +343,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "modernfix-5.27.20-build.2.jar"
+                        "modernfix-5.27.20-build.2.jar",
+                        "modernfix-5.27.21-build.1.jar"
                     ]
                 },
                 {
@@ -2126,10 +2129,14 @@
                 },
                 {
                     "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
                     "sha1": "d1dbe359678ccab3647695e9523d8424840d0c01",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -2259,9 +2266,9 @@
                     ]
                 },
                 {
-                    "name": "cloth-config-fabric-26.3.161.jar",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
-                    "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a",
+                    "name": "cloth-config-fabric-26.3.172.jar",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+                    "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Cloth Config API",
@@ -2269,7 +2276,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "cloth-config-fabric-26.3.159.jar"
+                        "cloth-config-fabric-26.3.159.jar",
+                        "cloth-config-fabric-26.3.161.jar"
                     ]
                 },
                 {
@@ -2365,9 +2373,9 @@
                     ]
                 },
                 {
-                    "name": "fabric-api-0.169.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
-                    "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
+                    "name": "fabric-api-0.169.4+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar",
+                    "sha1": "6f5c7266d20018659523cdc4e7a58a1474dcac74",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Fabric API",
@@ -2384,7 +2392,8 @@
                         "fabric-api-0.166.0+26.3.jar",
                         "fabric-api-0.166.2+26.3.jar",
                         "fabric-api-0.167.0+26.3.jar",
-                        "fabric-api-0.168.0+26.3.jar"
+                        "fabric-api-0.168.0+26.3.jar",
+                        "fabric-api-0.169.0+26.3.jar"
                     ]
                 },
                 {
@@ -2452,9 +2461,9 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.21-build.1.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar",
-                    "sha1": "a5d4217e63555d6076ee123128acec89bdfb4682",
+                    "name": "modernfix-5.27.21-build.2.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
+                    "sha1": "c5d8ef1c55daa321c7ec880e111376400d6d1c7b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
@@ -2462,7 +2471,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "modernfix-5.27.20-build.2.jar"
+                        "modernfix-5.27.20-build.2.jar",
+                        "modernfix-5.27.21-build.1.jar"
                     ]
                 },
                 {
@@ -2917,9 +2927,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diorama-0.13.0+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar",
-                    "sha1": "7698651ecba04c7d321b719705dd9333aaf94eec",
+                    "name": "diorama-0.14.0+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/CidOsQU2/diorama-0.14.0%2B26.3.jar",
+                    "sha1": "c9cba5ec2c0203a3355c1cbdfe5745294e52f26d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Diorama",
@@ -2938,7 +2948,8 @@
                         "diorama-0.10.0+26.3.jar",
                         "diorama-0.10.1+26.3.jar",
                         "diorama-0.10.2+26.3.jar",
-                        "diorama-0.11.0+26.3.jar"
+                        "diorama-0.11.0+26.3.jar",
+                        "diorama-0.13.0+26.3.jar"
                     ]
                 },
                 {
@@ -3164,9 +3175,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.96.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/UIriog5t/collective-26.3.0-8.96.jar",
-                    "sha1": "05fc3660f9ead48dc445dee871530748072248bb",
+                    "name": "collective-26.3.0-8.97.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/L1rxlwBe/collective-26.3.0-8.97.jar",
+                    "sha1": "1c6e64bc28d00e94e047632a8f0725bd1e8dae43",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3188,7 +3199,8 @@
                         "collective-26.3.0-8.90.jar",
                         "collective-26.3.0-8.91.jar",
                         "collective-26.3.0-8.92.jar",
-                        "collective-26.3.0-8.94.jar"
+                        "collective-26.3.0-8.94.jar",
+                        "collective-26.3.0-8.96.jar"
                     ]
                 },
                 {
@@ -4243,9 +4255,9 @@
             ]
         },
         {
-            "name": "InventoryParticles-4.0.0+26.3+fabric.jar",
-            "url": "https://cdn.modrinth.com/data/XYnKrsxH/versions/Wz0ErbFp/InventoryParticles-4.0.0%2B26.3%2Bfabric.jar",
-            "sha1": "6e938b948aa4cd2977951e0414eff462d308ac8c",
+            "name": "InventoryParticles-5.0.0+26.3+fabric.jar",
+            "url": "https://cdn.modrinth.com/data/XYnKrsxH/versions/kqDjoG64/InventoryParticles-5.0.0%2B26.3%2Bfabric.jar",
+            "sha1": "ec50df404cb2f2aeb1f843f466d4e61128fb991f",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4256,9 +4268,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "MossyLib-2.0.0+26.3+fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/i8nUMMiv/MossyLib-2.0.0%2B26.3%2Bfabric.jar",
-                    "sha1": "c7d72da8d0b2cc7d8bff5385cc4ebdd6961cb5f6",
+                    "name": "MossyLib-2.1.0+26.3+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/q3Ih0SOY/MossyLib-2.1.0%2B26.3%2Bfabric.jar",
+                    "sha1": "b2269c86573efcaa6b817968a0c29e93ff302062",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4269,14 +4281,16 @@
                     "exclusive_group": null,
                     "incompatible_with": null,
                     "replaces": [
-                        "MossyLib-1.6.0+26.3+fabric.jar"
+                        "MossyLib-1.6.0+26.3+fabric.jar",
+                        "MossyLib-2.0.0+26.3+fabric.jar"
                     ]
                 }
             ],
             "allowed_users": null,
             "replaces": [
                 "InventoryParticles-3.2.0+26.3+fabric.jar",
-                "InventoryParticles-3.3.0+26.3+fabric.jar"
+                "InventoryParticles-3.3.0+26.3+fabric.jar",
+                "InventoryParticles-4.0.0+26.3+fabric.jar"
             ]
         },
         {
@@ -5253,9 +5267,9 @@
             "allowed_users": null
         },
         {
-            "name": "diorama-0.13.0+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar",
-            "sha1": "7698651ecba04c7d321b719705dd9333aaf94eec",
+            "name": "diorama-0.14.0+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/CidOsQU2/diorama-0.14.0%2B26.3.jar",
+            "sha1": "c9cba5ec2c0203a3355c1cbdfe5745294e52f26d",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5277,7 +5291,8 @@
                 "diorama-0.10.0+26.3.jar",
                 "diorama-0.10.1+26.3.jar",
                 "diorama-0.10.2+26.3.jar",
-                "diorama-0.11.0+26.3.jar"
+                "diorama-0.11.0+26.3.jar",
+                "diorama-0.13.0+26.3.jar"
             ]
         },
         {
