@@ -3581,17 +3581,6 @@
                     "pack_order": 5
                 },
                 {
-                    "name": "HopoBetterRuinedPortals-[26.3]-1.5.2.jar",
-                    "url": "https://cdn.modrinth.com/data/hIpLSyga/versions/hPiCEWrD/HopoBetterRuinedPortals-%5B26.3%5D-1.5.2.jar",
-                    "sha1": "544e6e82055c2a5eda9079d678c7a9f5e4cf38fe",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "resourcepackoverrides-v26.3.0-mc26.3.x+fabric.jar",
                     "url": "https://cdn.modrinth.com/data/YsFycamt/versions/SpIS4iHy/resourcepackoverrides-v26.3.0-mc26.3.x%2Bfabric.jar",
                     "sha1": "05903eafba8088eb3c6ac3b224d7f3c21a7ec627",
@@ -3770,18 +3759,26 @@
                 },
                 {
                     "name": "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
-                    "display_name": "Player Animation Library",
                     "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/caGZhbw9/PlayerAnimationLibMerged-1.2.10%2Bmc.26.3.jar",
                     "sha1": "d578492077b46aa44d68312ee6b8dc9bd18e8b4c",
                     "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Player Animation Library",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
                     "locked": true
                 },
                 {
                     "name": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
-                    "display_name": "Emotecraft",
                     "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/TYkuVa5C/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
                     "sha1": "286a800d23d7f00898146974aa914c5175b66de7",
                     "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Emotecraft",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
                     "locked": true
                 }
             ],
