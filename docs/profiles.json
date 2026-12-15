@@ -2885,20 +2885,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "BendableCuboidsMerged-2.2.0+mc.26.x.jar",
-                    "url": "https://cdn.modrinth.com/data/OI3FlFon/versions/GtmiJt0O/BendableCuboidsMerged-2.2.0%2Bmc.26.x.jar",
-                    "sha1": "30329c01dc22f3e0288438199067dcf79fd56d2d",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Bendable Cuboids",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "BendableCuboidsMerged-2.1.0+mc.26.3.jar"
-                    ]
-                },
-                {
                     "name": "bettercoppergolem-FABRIC-2.8.2-26.3.jar",
                     "url": "https://cdn.modrinth.com/data/FD3rofvj/versions/451mh8nk/bettercoppergolem-FABRIC-2.8.2-26.3.jar",
                     "sha1": "18c38716e430abe836d3448a669a051c755dd55e",
@@ -3796,7 +3782,8 @@
                 "Jefffrito",
                 "Rodri_vf",
                 "aluwjf2"
-            ]
+            ],
+            "is_upcoming": null
         }
     ],
     "optional_mods": [
