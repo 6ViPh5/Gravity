@@ -3079,20 +3079,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "enderscape-fabric-3.0.6+mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/btCrWvHr/versions/hXjjI2M9/enderscape-fabric-3.0.6%2Bmc26.3.jar",
-                    "sha1": "4b18a324e9c911c8c23faccd172b0d88f0d9ab9d",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "enderscape-fabric-3.0.5+mc26.3.jar"
-                    ]
-                },
-                {
                     "name": "lithostitched-2.0.8-fabric-26.3.jar",
                     "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/bP80o08Y/lithostitched-2.0.8-fabric-26.3.jar",
                     "sha1": "fd225c6407c1e104c70be0d35ffd9f6ae241eb77",
@@ -3421,21 +3407,6 @@
                         "eunomia-fabric-0.3.16+26.3.jar",
                         "eunomia-fabric-0.3.17+26.3.jar",
                         "eunomia-paper-0.3.17+paper.jar"
-                    ]
-                },
-                {
-                    "name": "decorationx_christmas-1.3.0-fabric-26.3.jar",
-                    "url": "https://edge.forgecdn.net/files/10155/148/decorationx_christmas-1.3.0-fabric-26.3.jar",
-                    "sha1": "bd8941af6a6355d5df3dcafc80e598ccaa8b43aa",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "DecorationX: Christmas",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "decorationx_christmas-1.2.0-fabric-26.3.jar",
-                        "decorationx_christmas-1.2.1-fabric-26.3.jar"
                     ]
                 },
                 {
