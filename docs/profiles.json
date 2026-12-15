@@ -1732,7 +1732,7 @@
         },
         {
             "id": "pvp1.8.9",
-            "name": "PvP 1.8.9",
+            "name": "OneClient 1.8.9",
             "version": "1.8.9",
             "loader": "ornithe",
             "loader_version": "0.20.1",
@@ -1769,9 +1769,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.8.9-ornithe-1.11.3.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/dEGPBqhq/OneConfig-1.8.9-ornithe-1.11.3.jar",
-                    "sha1": "b46d5b2eff07d16e1837a82e93e7f87315029ee1",
+                    "name": "OneConfig-1.8.9-ornithe-1.12.0.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/WiO927Zp/OneConfig-1.8.9-ornithe-1.12.0.jar",
+                    "sha1": "625361c247a25f6b99f3b3db032d486a4ebd929d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1779,13 +1779,14 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "OneConfig-1.8.9-ornithe-1.11.2.jar"
+                        "OneConfig-1.8.9-ornithe-1.11.2.jar",
+                        "OneConfig-1.8.9-ornithe-1.11.3.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.8.9-ornithe-3.1.7.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/YURTcSS9/polycompose-1.8.9-ornithe-3.1.7.jar",
-                    "sha1": "11ecd3049d71788fb570383d737ed27ec89a4619",
+                    "name": "polycompose-1.8.9-ornithe-3.2.1.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/jQANktwV/polycompose-1.8.9-ornithe-3.2.1.jar",
+                    "sha1": "f3f86b1989d52e2e53d4383f120811e546b2830b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1793,7 +1794,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "polycompose-1.8.9-ornithe-3.1.6.jar"
+                        "polycompose-1.8.9-ornithe-3.1.6.jar",
+                        "polycompose-1.8.9-ornithe-3.1.7.jar"
                     ]
                 },
                 {
@@ -2056,9 +2058,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.6.8+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/pHanb0iF/polyplus-2.6.8%2B1.8.9.jar",
-                    "sha1": "27db7dd4704de882623ed7ff39d7c32506e391f7",
+                    "name": "polyplus-2.7.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iJD9y8IU/polyplus-2.7.0%2B1.8.9.jar",
+                    "sha1": "9b97537c91915c0695a8e4ebf10c756b96d3ab7f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2066,7 +2068,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "polyplus-2.6.7+1.8.9.jar"
+                        "polyplus-2.6.7+1.8.9.jar",
+                        "polyplus-2.6.8+1.8.9.jar"
                     ]
                 },
                 {
@@ -2160,10 +2163,7 @@
                     "dependencies": null,
                     "allowed_users": null
                 }
-            ],
-            "req_user_type": null,
-            "allowed_users": null,
-            "is_upcoming": null
+            ]
         },
         {
             "id": "srvsurv",
@@ -3869,7 +3869,8 @@
                 "Jefffrito",
                 "Rodri_vf",
                 "aluwjf2"
-            ]
+            ],
+            "is_upcoming": null
         }
     ],
     "optional_mods": [
