@@ -2762,39 +2762,6 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
-                    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/T9OIqPwN/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
-                    "sha1": "aa65715af79844f491f47a7542e0f0607830a408",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Emotecraft",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "emotecraft-for-MC26.3-3.5.0-a.build.171.jar",
-                        "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
-                        "emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar"
-                    ]
-                },
-                {
-                    "name": "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
-                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
-                    "sha1": "0b00a694ab8a6cc75a917ea2e269cefb99ebd5d9",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "PlayerAnimationLibMerged-1.2.8+mc.26.3.jar",
-                        "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
-                        "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
-                        "PlayerAnimationLibMerged-1.3.0+mc.26.x.jar"
-                    ]
-                },
-                {
                     "name": "faewulf_lib-fabric-26.3-1.4.0.jar",
                     "url": "https://cdn.modrinth.com/data/q4N9H96q/versions/RvsgVlGl/faewulf_lib-fabric-26.3-1.4.0.jar",
                     "sha1": "1c58f4e92425d9935ed617f77357c6b1e640c3e2",
@@ -3800,6 +3767,22 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
+                    "display_name": "Player Animation Library",
+                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/caGZhbw9/PlayerAnimationLibMerged-1.2.10%2Bmc.26.3.jar",
+                    "sha1": "d578492077b46aa44d68312ee6b8dc9bd18e8b4c",
+                    "file_type": "mod",
+                    "locked": true
+                },
+                {
+                    "name": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+                    "display_name": "Emotecraft",
+                    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/TYkuVa5C/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+                    "sha1": "286a800d23d7f00898146974aa914c5175b66de7",
+                    "file_type": "mod",
+                    "locked": true
                 }
             ],
             "req_user_type": "exclusive",
