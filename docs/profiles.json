@@ -1755,37 +1755,46 @@
                     ]
                 },
                 {
-                    "name": "vanillahud-3.5.22+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/ugxx1nXS/vanillahud-3.5.22%2B1.8.9.jar",
-                    "sha1": "a68c8e699c73e1e3027a96acd2cdf822f6026448",
+                    "name": "vanillahud-3.5.25+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/aJTWYBaz/vanillahud-3.5.25%2B1.8.9.jar",
+                    "sha1": "796de1acccad170b4c7533b9768ff0395c769886",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "vanillahud-3.5.22+1.8.9.jar"
+                    ]
                 },
                 {
-                    "name": "OneConfig-1.8.9-ornithe-1.11.2.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/pmGhB7Pl/OneConfig-1.8.9-ornithe-1.11.2.jar",
-                    "sha1": "8cdac2cc7f15e68e63dbffce76bbee560bfa5f6d",
+                    "name": "OneConfig-1.8.9-ornithe-1.11.3.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/dEGPBqhq/OneConfig-1.8.9-ornithe-1.11.3.jar",
+                    "sha1": "b46d5b2eff07d16e1837a82e93e7f87315029ee1",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "OneConfig-1.8.9-ornithe-1.11.2.jar"
+                    ]
                 },
                 {
-                    "name": "polycompose-1.8.9-ornithe-3.1.6.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/uT9Qcnaf/polycompose-1.8.9-ornithe-3.1.6.jar",
-                    "sha1": "c6085514fbab03f4419d88ebd727c4e0f06f3ddb",
+                    "name": "polycompose-1.8.9-ornithe-3.1.7.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/YURTcSS9/polycompose-1.8.9-ornithe-3.1.7.jar",
+                    "sha1": "11ecd3049d71788fb570383d737ed27ec89a4619",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polycompose-1.8.9-ornithe-3.1.6.jar"
+                    ]
                 },
                 {
                     "name": "ornithe-standard-libraries-0.27.0.jar",
@@ -1821,15 +1830,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "CrashPatch-2.3.1+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/c0kCJrfw/CrashPatch-2.3.1%2B1.8.9.jar",
-                    "sha1": "1af5ced44d2fc7da2898877d5bf091ac7d413bd4",
+                    "name": "CrashPatch-2.3.3+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/OKZtEFBu/CrashPatch-2.3.3%2B1.8.9.jar",
+                    "sha1": "32f46f439f1efd3de45025f15f2227530aed6bac",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "CrashPatch-2.3.1+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "overflowanimations-5.1.13+1.8.9-fabric.jar",
@@ -1854,15 +1866,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "evergreenhud-3.10.3+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/9eAhlAnP/evergreenhud-3.10.3%2B1.8.9.jar",
-                    "sha1": "7ff31f7d6fe5518348ee39c4bd958ce35a9d93ba",
+                    "name": "evergreenhud-3.10.4+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/nOL4CuRf/evergreenhud-3.10.4%2B1.8.9.jar",
+                    "sha1": "63c65124f6064a7cab87aa9a4152d82cdc138f5b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "evergreenhud-3.10.3+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "overflowparticles-1.2.9+1.8.9.jar",
@@ -2110,15 +2125,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "bettergamma-2.3.3+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/wEseDRFf/bettergamma-2.3.3%2B1.8.9.jar",
-                    "sha1": "b5fb7ca8e375d22ac4e7ccd2816a7fd1935525b1",
+                    "name": "bettergamma-2.3.4+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/thkBl7K2/bettergamma-2.3.4%2B1.8.9.jar",
+                    "sha1": "8dca701ce6b341bcaa62d3d54859c50f1fc29287",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "bettergamma-2.3.3+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "smoothskies-2.12.2+1.8.9-fabric.jar",
@@ -3849,7 +3867,8 @@
                 "Fiumba2476",
                 "Jefffrito",
                 "Rodri_vf"
-            ]
+            ],
+            "is_upcoming": null
         }
     ],
     "optional_mods": [
