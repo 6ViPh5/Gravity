@@ -2154,10 +2154,14 @@
                 },
                 {
                     "name": "ViPhClient-2.0.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.0.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.0.0-1.8.9_ornithe.jar",
                     "sha1": "3f78e5ec37c3155cd42f667aa4239e436ae74f97",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.0.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -2758,9 +2762,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar",
-                    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/jjfj4MtR/emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar",
-                    "sha1": "b00aaba9d24b69ba675b9bf8dbc5a9af15f056c3",
+                    "name": "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+                    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/T9OIqPwN/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+                    "sha1": "aa65715af79844f491f47a7542e0f0607830a408",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Emotecraft",
@@ -2769,7 +2773,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "emotecraft-for-MC26.3-3.5.0-a.build.171.jar",
-                        "emotecraft-for-MC26.3-3.5.0-b.build.179.jar"
+                        "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+                        "emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar"
                     ]
                 },
                 {
