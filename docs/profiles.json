@@ -2153,10 +2153,10 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "sha1": "735d0770313d435afe7c49f94e1f4a7743cfcbf0",
+                    "name": "ViPhClient-2.0.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.0.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.0.0-1.8.9_ornithe.jar",
+                    "sha1": "3f78e5ec37c3155cd42f667aa4239e436ae74f97",
                     "file_type": "mod"
                 }
             ],
