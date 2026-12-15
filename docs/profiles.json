@@ -2151,10 +2151,14 @@
                 },
                 {
                     "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
                     "sha1": "e83c7ff28bec62b3303af990f408a0c17c4714d6",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -2770,9 +2774,9 @@
                     ]
                 },
                 {
-                    "name": "PlayerAnimationLibMerged-1.3.0+mc.26.x.jar",
-                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/fN0Xg4Uq/PlayerAnimationLibMerged-1.3.0%2Bmc.26.x.jar",
-                    "sha1": "d13ba11e867c49ace10205cc774a4a719ae6ade7",
+                    "name": "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
+                    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
+                    "sha1": "0b00a694ab8a6cc75a917ea2e269cefb99ebd5d9",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2782,7 +2786,8 @@
                     "replaces": [
                         "PlayerAnimationLibMerged-1.2.8+mc.26.3.jar",
                         "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
-                        "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar"
+                        "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
+                        "PlayerAnimationLibMerged-1.3.0+mc.26.x.jar"
                     ]
                 },
                 {
@@ -3862,9 +3867,9 @@
                 "PabloR__",
                 "Fiumba2476",
                 "Jefffrito",
-                "Rodri_vf"
-            ],
-            "is_upcoming": null
+                "Rodri_vf",
+                "aluwjf2"
+            ]
         }
     ],
     "optional_mods": [
