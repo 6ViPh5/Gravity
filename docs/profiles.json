@@ -3393,23 +3393,6 @@
                     ]
                 },
                 {
-                    "name": "eunomia-paper-0.3.19+paper.jar",
-                    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/ifxW3euL/eunomia-paper-0.3.19%2Bpaper.jar",
-                    "sha1": "483236d4f7013aae5f5cb1dbd2853b47e30932a8",
-                    "file_type": "resourcepack",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "eunomia-fabric-0.3.15+26.3.jar",
-                        "eunomia-fabric-0.3.16+26.3.jar",
-                        "eunomia-fabric-0.3.17+26.3.jar",
-                        "eunomia-paper-0.3.17+paper.jar"
-                    ]
-                },
-                {
                     "name": "bettersmoke-0.1.2+26.3.jar",
                     "url": "https://cdn.modrinth.com/data/Effrh3ze/versions/DSzD6WsI/bettersmoke-0.1.2%2B26.3.jar",
                     "sha1": "e63765d142db2779ea55a1cdd28c1d6e92fe9d87",
