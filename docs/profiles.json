@@ -2151,14 +2151,10 @@
                 },
                 {
                     "name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "sha1": "d1dbe359678ccab3647695e9523d8424840d0c01",
-                    "file_type": "mod",
-                    "install_path": null,
                     "display_name": "ViPhClient-1.0.0-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-1.0.0-1.8.9_ornithe.jar",
+                    "sha1": "ece239c3674f5b05ad92d8898caee01943309398",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
