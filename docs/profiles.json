@@ -3600,17 +3600,6 @@
                     ]
                 },
                 {
-                    "name": "PlayerLadder-fabric-0.8.1+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/RAkSewwA/versions/RGE2MQQY/PlayerLadder-fabric-0.8.1%2B26.3.jar",
-                    "sha1": "7c50cd804f3d9291d263b60d255226283579b9f0",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "New Super Player Ladder",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "grabvillager-1.1.0-26.3.jar",
                     "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/sm5NV3H5/grabvillager-1.1.0-26.3.jar",
                     "sha1": "34b3db4b610c53d7360967f2ca7f9daea3838736",
@@ -3874,7 +3863,7 @@
                 "Rodri_vf",
                 "aluwjf2"
             ],
-            "is_upcoming": null
+            "is_upcoming": true
         }
     ],
     "optional_mods": [
