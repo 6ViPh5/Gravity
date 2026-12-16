@@ -210,9 +210,9 @@
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.9-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/vkh5x5qi/entity_texture_features-7.2.9-26.3-fabric.jar",
-                    "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
+                    "name": "entity_texture_features-7.2.10-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDdsuQIE/entity_texture_features-7.2.10-26.3-fabric.jar",
+                    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -223,7 +223,8 @@
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
                         "entity_texture_features-7.2.7-26.3-fabric.jar",
-                        "entity_texture_features-7.2.8-26.3-fabric.jar"
+                        "entity_texture_features-7.2.8-26.3-fabric.jar",
+                        "entity_texture_features-7.2.9-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -961,9 +962,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.7.0+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric.jar",
-                    "sha1": "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc",
+                    "name": "Ixeris-4.7.1+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric.jar",
+                    "sha1": "86aff6ae8d1437bcd371c9e4c4d507fa6e28a434",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -972,7 +973,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "Ixeris-4.6.10+1.21.11-fabric.jar",
-                        "Ixeris-4.6.11+1.21.11-fabric.jar"
+                        "Ixeris-4.6.11+1.21.11-fabric.jar",
+                        "Ixeris-4.7.0+1.21.11-fabric.jar"
                     ]
                 }
             ],
@@ -1359,9 +1361,9 @@
                     ]
                 },
                 {
-                    "name": "Ixeris-4.7.0+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric.jar",
-                    "sha1": "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc",
+                    "name": "Ixeris-4.7.1+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric.jar",
+                    "sha1": "86aff6ae8d1437bcd371c9e4c4d507fa6e28a434",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1370,7 +1372,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "Ixeris-4.6.10+1.21.11-fabric.jar",
-                        "Ixeris-4.6.11+1.21.11-fabric.jar"
+                        "Ixeris-4.6.11+1.21.11-fabric.jar",
+                        "Ixeris-4.7.0+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -1644,9 +1647,9 @@
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.3+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/dA9JZJ7q/evergreenhud-3.10.3%2B1.21.11.jar",
-                    "sha1": "d279c82cded39e09e5987b95390c108b40507712",
+                    "name": "evergreenhud-3.10.4+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/4vxUYAX6/evergreenhud-3.10.4%2B1.21.11.jar",
+                    "sha1": "7072753e91846728da960ed6081d9fe4dcf20ce7",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "EvergreenHUD (FPS / CPS / Keystrokes HUD)",
@@ -1665,13 +1668,14 @@
                         "evergreenhud-3.9.19+1.21.11.jar",
                         "evergreenhud-3.10.0+1.21.11.jar",
                         "evergreenhud-3.10.1+1.21.11.jar",
-                        "evergreenhud-3.10.2+1.21.11.jar"
+                        "evergreenhud-3.10.2+1.21.11.jar",
+                        "evergreenhud-3.10.3+1.21.11.jar"
                     ]
                 },
                 {
-                    "name": "OneConfig-1.21.11-fabric-1.11.2.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/lekkY0wW/OneConfig-1.21.11-fabric-1.11.2.jar",
-                    "sha1": "6593e7df2964bcf8d57dd016e1c3243cd16eed0f",
+                    "name": "OneConfig-1.21.11-fabric-1.12.0.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/CPknNTHA/OneConfig-1.21.11-fabric-1.12.0.jar",
+                    "sha1": "6084b8d83370b34bc781afc53a4b3e8122026485",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1696,13 +1700,14 @@
                         "OneConfig-1.21.11-fabric-1.10.1.jar",
                         "OneConfig-1.21.11-fabric-1.10.4.jar",
                         "OneConfig-1.21.11-fabric-1.11.0.jar",
-                        "OneConfig-1.21.11-fabric-1.11.1.jar"
+                        "OneConfig-1.21.11-fabric-1.11.1.jar",
+                        "OneConfig-1.21.11-fabric-1.11.2.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.1.6.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/Ntn5pGJb/polycompose-1.21.11-fabric-3.1.6.jar",
-                    "sha1": "8c920bab0f8d7ccd5ded2d11f90cc5b0cfaee7de",
+                    "name": "polycompose-1.21.11-fabric-3.2.1.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/xRe0Q5TK/polycompose-1.21.11-fabric-3.2.1.jar",
+                    "sha1": "6e2bbb7a753c16433d67267cc5b9545bf8af0301",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1721,7 +1726,8 @@
                         "polycompose-1.21.11-fabric-3.1.2.jar",
                         "polycompose-1.21.11-fabric-3.1.3.jar",
                         "polycompose-1.21.11-fabric-3.1.4.jar",
-                        "polycompose-1.21.11-fabric-3.1.5.jar"
+                        "polycompose-1.21.11-fabric-3.1.5.jar",
+                        "polycompose-1.21.11-fabric-3.1.6.jar"
                     ]
                 }
             ],
@@ -1904,15 +1910,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyhitbox-1.4.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/VUar90RO/polyhitbox-1.4.5%2B1.8.9.jar",
-                    "sha1": "93537fc40c95349dcfad30fb45a55cea27e0d8da",
+                    "name": "polyhitbox-1.4.7+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/u2aEuv0m/polyhitbox-1.4.7%2B1.8.9.jar",
+                    "sha1": "a6e92aea74c3d3cff7e2cc3397ff3230e9bd26f0",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polyhitbox-1.4.5+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "damagetint-3.7.4+1.8.9.jar",
@@ -1959,15 +1968,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "argentum-1.2.0.jar",
-                    "url": "https://cdn.modrinth.com/data/QRMV06RW/versions/qsl3OHJv/argentum-1.2.0.jar",
-                    "sha1": "8a2d0f315cac1daca0beaa7e5507f0f11c846ff0",
+                    "name": "argentum-1.3.1.jar",
+                    "url": "https://cdn.modrinth.com/data/QRMV06RW/versions/VJAbZpdz/argentum-1.3.1.jar",
+                    "sha1": "48db746df96700768e44e209bef88575877776f2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "argentum-1.2.0.jar"
+                    ]
                 },
                 {
                     "name": "colorsaturation-1.3.5+1.8.9.jar",
@@ -2058,9 +2070,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iJD9y8IU/polyplus-2.7.0%2B1.8.9.jar",
-                    "sha1": "9b97537c91915c0695a8e4ebf10c756b96d3ab7f",
+                    "name": "polyplus-2.7.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iG0OnFBO/polyplus-2.7.1%2B1.8.9.jar",
+                    "sha1": "878a9229a3fba82835515babbb0a5c98e7760a62",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2069,19 +2081,23 @@
                     "allowed_users": null,
                     "replaces": [
                         "polyplus-2.6.7+1.8.9.jar",
-                        "polyplus-2.6.8+1.8.9.jar"
+                        "polyplus-2.6.8+1.8.9.jar",
+                        "polyplus-2.7.0+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "cera-1.2.0.jar",
-                    "url": "https://cdn.modrinth.com/data/z4ctq7MO/versions/rxbChkF8/cera-1.2.0.jar",
-                    "sha1": "738d2089c58f556430d4e58de949daabb6364741",
+                    "name": "cera-1.3.1.jar",
+                    "url": "https://cdn.modrinth.com/data/z4ctq7MO/versions/ud5ZTyZL/cera-1.3.1.jar",
+                    "sha1": "e584fe4c036695320506326652d4b99a52f357e2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "cera-1.2.0.jar"
+                    ]
                 },
                 {
                     "name": "PolyZoom-1.0.4.jar",
@@ -2128,9 +2144,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "bettergamma-2.3.4+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/thkBl7K2/bettergamma-2.3.4%2B1.8.9.jar",
-                    "sha1": "8dca701ce6b341bcaa62d3d54859c50f1fc29287",
+                    "name": "bettergamma-2.3.5+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/dmMVrvwX/bettergamma-2.3.5%2B1.8.9.jar",
+                    "sha1": "80008f59a8b01917207b3d9841df051bdf259312",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2138,7 +2154,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "bettergamma-2.3.3+1.8.9.jar"
+                        "bettergamma-2.3.3+1.8.9.jar",
+                        "bettergamma-2.3.4+1.8.9.jar"
                     ]
                 },
                 {
@@ -2363,9 +2380,9 @@
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.9-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/vkh5x5qi/entity_texture_features-7.2.9-26.3-fabric.jar",
-                    "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
+                    "name": "entity_texture_features-7.2.10-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDdsuQIE/entity_texture_features-7.2.10-26.3-fabric.jar",
+                    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -2376,7 +2393,8 @@
                         "entity_texture_features-7.2.5-26.3-fabric.jar",
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
                         "entity_texture_features-7.2.7-26.3-fabric.jar",
-                        "entity_texture_features-7.2.8-26.3-fabric.jar"
+                        "entity_texture_features-7.2.8-26.3-fabric.jar",
+                        "entity_texture_features-7.2.9-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -3148,9 +3166,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.0.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/d1jfXEU8/collective-26.3.0-9.0.jar",
-                    "sha1": "db4653ee6af277a65c697527e990ab986c7653dc",
+                    "name": "collective-26.3.0-9.1.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/kxvWoFYl/collective-26.3.0-9.1.jar",
+                    "sha1": "f0ecc94f5fe1972b2939d493a465d3fc3cba77dd",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3175,7 +3193,8 @@
                         "collective-26.3.0-8.94.jar",
                         "collective-26.3.0-8.96.jar",
                         "collective-26.3.0-8.97.jar",
-                        "collective-26.3.0-8.99.jar"
+                        "collective-26.3.0-8.99.jar",
+                        "collective-26.3.0-9.0.jar"
                     ]
                 },
                 {
@@ -3779,6 +3798,26 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "locked": true
+                },
+                {
+                    "name": "watermedia-3.0.4.jar",
+                    "display_name": "WATERMeDIA: Multimedia API",
+                    "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+                    "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "watermedia_binaries-3.0.4.jar",
+                    "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+                    "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "viphframes-1.4.1+26.3.jar",
+                    "display_name": "viphframes-1.4.1+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viphframes-1.4.1+26.3.jar",
+                    "sha1": "f63a498917161c5ddb2e678464dd1dad066665bc",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -4229,9 +4268,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "MossyLib-2.1.0+26.3+fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/q3Ih0SOY/MossyLib-2.1.0%2B26.3%2Bfabric.jar",
-                    "sha1": "b2269c86573efcaa6b817968a0c29e93ff302062",
+                    "name": "MossyLib-2.1.1+26.3+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/cVWe9ReK/MossyLib-2.1.1%2B26.3%2Bfabric.jar",
+                    "sha1": "a3a1cd5584eef1596935d16dc02f3c4dc2a365e8",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4243,7 +4282,8 @@
                     "incompatible_with": null,
                     "replaces": [
                         "MossyLib-1.6.0+26.3+fabric.jar",
-                        "MossyLib-2.0.0+26.3+fabric.jar"
+                        "MossyLib-2.0.0+26.3+fabric.jar",
+                        "MossyLib-2.1.0+26.3+fabric.jar"
                     ]
                 }
             ],
@@ -4679,9 +4719,9 @@
             ]
         },
         {
-            "name": "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
-            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/wwJBKQ1d/AccurateBlockPlacement-Reborn-1.4.9%2Bmc-26.3-26.4.jar",
-            "sha1": "aaaeaf7c9c7b9ee2fff2bd9fb1a4b52f9658dfaf",
+            "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar",
+            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/4FVvgJrm/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-26.3-26.4.jar",
+            "sha1": "d27198a1cb55632df3afd2f561282dc95bd0762d",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4693,7 +4733,8 @@
             "allowed_users": null,
             "replaces": [
                 "AccurateBlockPlacement-Reborn-1.4.7+mc-26.3.jar",
-                "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar"
+                "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar",
+                "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar"
             ]
         },
         {
@@ -5068,9 +5109,9 @@
             "allowed_users": null
         },
         {
-            "name": "ViaFabricPlus-5.1.4.jar",
-            "url": "https://cdn.modrinth.com/data/rIC2XJV4/versions/SEqOLZ4C/ViaFabricPlus-5.1.4.jar",
-            "sha1": "d96d7fec6b549d7cf9d5a56755ab9d0f512cae5c",
+            "name": "ViaFabricPlus-5.1.5.jar",
+            "url": "https://cdn.modrinth.com/data/rIC2XJV4/versions/ddMWr0Wr/ViaFabricPlus-5.1.5.jar",
+            "sha1": "77cd6036071a2b07a8bd4a2030051a9af5153171",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5083,7 +5124,8 @@
             "replaces": [
                 "ViaFabricPlus-5.1.1.jar",
                 "ViaFabricPlus-5.1.2.jar",
-                "ViaFabricPlus-5.1.3.jar"
+                "ViaFabricPlus-5.1.3.jar",
+                "ViaFabricPlus-5.1.4.jar"
             ]
         },
         {
