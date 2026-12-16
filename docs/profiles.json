@@ -2985,27 +2985,6 @@
                     "pack_order": 1
                 },
                 {
-                    "name": "dreamdisplays-fabric-26.3-1.10.12.jar",
-                    "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/mnXItaUD/dreamdisplays-fabric-26.3-1.10.12.jar",
-                    "sha1": "2d2465c3c6047c94daa9c7e2f9c62d44d9287879",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "Dream Displays",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "dreamdisplays-fabric-26.3-1.10.1.jar",
-                        "dreamdisplays-fabric-26.3-1.10.4.jar",
-                        "dreamdisplays-fabric-26.3-1.10.6.jar",
-                        "dreamdisplays-fabric-26.3-1.10.7.jar",
-                        "dreamdisplays-fabric-26.3-1.10.8.jar",
-                        "dreamdisplays-fabric-26.3-1.10.9.jar",
-                        "dreamdisplays-fabric-26.3-1.10.10.jar",
-                        "dreamdisplays-fabric-26.3-1.10.11.jar"
-                    ]
-                },
-                {
                     "name": "UnboundThirdPerson-mc26.3-v1.0.6-fabric.jar",
                     "url": "https://cdn.modrinth.com/data/PdTZt0rA/versions/kfgiQpXv/UnboundThirdPerson-mc26.3-v1.0.6-fabric.jar",
                     "sha1": "603a64e8884a1cd53a406a46cc0d5621ad7e590a",
