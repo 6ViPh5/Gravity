@@ -3148,9 +3148,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-8.99.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tn472RJd/collective-26.3.0-8.99.jar",
-                    "sha1": "0418806cdf2478eb8cff06acd0b8128f466c11fe",
+                    "name": "collective-26.3.0-9.0.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/d1jfXEU8/collective-26.3.0-9.0.jar",
+                    "sha1": "db4653ee6af277a65c697527e990ab986c7653dc",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3174,7 +3174,8 @@
                         "collective-26.3.0-8.92.jar",
                         "collective-26.3.0-8.94.jar",
                         "collective-26.3.0-8.96.jar",
-                        "collective-26.3.0-8.97.jar"
+                        "collective-26.3.0-8.97.jar",
+                        "collective-26.3.0-8.99.jar"
                     ]
                 },
                 {
@@ -3766,6 +3767,13 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "locked": true
+                },
+                {
+                    "name": "BendableCuboidsMerged-2.1.0+mc.26.3.jar",
+                    "display_name": "Bendable Cuboids",
+                    "url": "https://cdn.modrinth.com/data/OI3FlFon/versions/DbUl93Sa/BendableCuboidsMerged-2.1.0%2Bmc.26.3.jar",
+                    "sha1": "5f8037cadcbe6139dd3ad15e65b7a17aa38d54ea",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
