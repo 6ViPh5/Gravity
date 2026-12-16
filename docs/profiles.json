@@ -3770,10 +3770,15 @@
                 },
                 {
                     "name": "BendableCuboidsMerged-2.1.0+mc.26.3.jar",
-                    "display_name": "Bendable Cuboids",
                     "url": "https://cdn.modrinth.com/data/OI3FlFon/versions/DbUl93Sa/BendableCuboidsMerged-2.1.0%2Bmc.26.3.jar",
                     "sha1": "5f8037cadcbe6139dd3ad15e65b7a17aa38d54ea",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Bendable Cuboids",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "locked": true
                 }
             ],
             "req_user_type": "exclusive",
