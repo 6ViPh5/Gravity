@@ -1673,9 +1673,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.21.11-fabric-1.12.0.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/CPknNTHA/OneConfig-1.21.11-fabric-1.12.0.jar",
-                    "sha1": "6084b8d83370b34bc781afc53a4b3e8122026485",
+                    "name": "OneConfig-1.21.11-fabric-1.12.1.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/PMvxjaqv/OneConfig-1.21.11-fabric-1.12.1.jar",
+                    "sha1": "a776c930da6087ce19e4829e20c0e8a50cea2b5f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1701,7 +1701,8 @@
                         "OneConfig-1.21.11-fabric-1.10.4.jar",
                         "OneConfig-1.21.11-fabric-1.11.0.jar",
                         "OneConfig-1.21.11-fabric-1.11.1.jar",
-                        "OneConfig-1.21.11-fabric-1.11.2.jar"
+                        "OneConfig-1.21.11-fabric-1.11.2.jar",
+                        "OneConfig-1.21.11-fabric-1.12.0.jar"
                     ]
                 },
                 {
@@ -1775,9 +1776,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.8.9-ornithe-1.12.0.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/WiO927Zp/OneConfig-1.8.9-ornithe-1.12.0.jar",
-                    "sha1": "625361c247a25f6b99f3b3db032d486a4ebd929d",
+                    "name": "OneConfig-1.8.9-ornithe-1.12.1.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/pAOVQ9ZH/OneConfig-1.8.9-ornithe-1.12.1.jar",
+                    "sha1": "c38dde8715d1f8c0b28db833458643046d29ca61",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1786,7 +1787,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "OneConfig-1.8.9-ornithe-1.11.2.jar",
-                        "OneConfig-1.8.9-ornithe-1.11.3.jar"
+                        "OneConfig-1.8.9-ornithe-1.11.3.jar",
+                        "OneConfig-1.8.9-ornithe-1.12.0.jar"
                     ]
                 },
                 {
@@ -1958,15 +1960,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "Polydium-1.4.30.jar",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/OPsC6SL4/Polydium-1.4.30.jar",
-                    "sha1": "b9053b69d8aa05257f777300fb81593a72abc01c",
+                    "name": "Polydium-1.4.46.jar",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/fc4w5Vxb/Polydium-1.4.46.jar",
+                    "sha1": "e541dd12fb22908d45a1a6dec7caca5d65a6548b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "Polydium-1.4.30.jar"
+                    ]
                 },
                 {
                     "name": "argentum-1.3.1.jar",
@@ -2074,9 +2079,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.1+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iG0OnFBO/polyplus-2.7.1%2B1.8.9.jar",
-                    "sha1": "878a9229a3fba82835515babbb0a5c98e7760a62",
+                    "name": "polyplus-2.7.2+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/z6ETEqnL/polyplus-2.7.2%2B1.8.9.jar",
+                    "sha1": "ba033af43e6959fb3d366384d3907129b45fd6fc",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2086,7 +2091,8 @@
                     "replaces": [
                         "polyplus-2.6.7+1.8.9.jar",
                         "polyplus-2.6.8+1.8.9.jar",
-                        "polyplus-2.7.0+1.8.9.jar"
+                        "polyplus-2.7.0+1.8.9.jar",
+                        "polyplus-2.7.1+1.8.9.jar"
                     ]
                 },
                 {
@@ -3149,9 +3155,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.1.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/kxvWoFYl/collective-26.3.0-9.1.jar",
-                    "sha1": "f0ecc94f5fe1972b2939d493a465d3fc3cba77dd",
+                    "name": "collective-26.3.0-9.2.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/8Q1dHctx/collective-26.3.0-9.2.jar",
+                    "sha1": "a9351052a9875acd1a66975f99c469d64510f6b8",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3177,7 +3183,8 @@
                         "collective-26.3.0-8.96.jar",
                         "collective-26.3.0-8.97.jar",
                         "collective-26.3.0-8.99.jar",
-                        "collective-26.3.0-9.0.jar"
+                        "collective-26.3.0-9.0.jar",
+                        "collective-26.3.0-9.1.jar"
                     ]
                 },
                 {
@@ -3736,17 +3743,6 @@
                     ]
                 },
                 {
-                    "name": "viph-ideas-12.8+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-12.8+26.3.jar",
-                    "sha1": "a45d870e7897cce6aebbaff2741406bd47c51438",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viph-ideas-12.8+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
-                },
-                {
                     "name": "PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
                     "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/caGZhbw9/PlayerAnimationLibMerged-1.2.10%2Bmc.26.3.jar",
                     "sha1": "d578492077b46aa44d68312ee6b8dc9bd18e8b4c",
@@ -3805,15 +3801,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "viphframes-1.4.1+26.3.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viphframes-1.4.1+26.3.jar",
-                    "sha1": "f63a498917161c5ddb2e678464dd1dad066665bc",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "viphframes-1.4.1+26.3.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "viphframes-1.5.2+26.3.jar",
+                    "display_name": "viphframes-1.5.2+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viphframes-1.5.2+26.3.jar",
+                    "sha1": "f2682bbc9bcb59ec7487c0da5acc492cb4a0cfec",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "viph-ideas-13.2+26.3.jar",
+                    "display_name": "viph-ideas-13.2+26.3.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viph-ideas-13.2+26.3.jar",
+                    "sha1": "3be6b51943780e484e6ee85d9749ce60bf0d7a93",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
