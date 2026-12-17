@@ -2180,10 +2180,14 @@
                 },
                 {
                     "name": "ViPhClient-2.3.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.3.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.3.0-1.8.9_ornithe.jar",
                     "sha1": "887014b56d586bac549bd10f37e43de22d3cc241",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.3.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -6476,7 +6480,7 @@
             "target_profiles": [
                 "pvp1.8.9"
             ],
-            "display_name": "Dupe Click      [RIESGO DE BAN | TEST]",
+            "display_name": "Dupe Click [RIESGO DE BAN | TEST]",
             "req_user_type": "exclusive",
             "dependencies": null,
             "allowed_users": [
