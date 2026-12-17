@@ -1910,9 +1910,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyhitbox-1.4.7+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/u2aEuv0m/polyhitbox-1.4.7%2B1.8.9.jar",
-                    "sha1": "a6e92aea74c3d3cff7e2cc3397ff3230e9bd26f0",
+                    "name": "polyhitbox-1.4.8+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/vczFCqnP/polyhitbox-1.4.8%2B1.8.9.jar",
+                    "sha1": "79172143c6a396c3c7c4638f500735256efc7b48",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1920,7 +1920,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "polyhitbox-1.4.5+1.8.9.jar"
+                        "polyhitbox-1.4.5+1.8.9.jar",
+                        "polyhitbox-1.4.7+1.8.9.jar"
                     ]
                 },
                 {
@@ -2026,15 +2027,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "freelook-2.3.5+mc1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/S1v2ASLQ/versions/H42zlB8v/freelook-2.3.5%2Bmc1.8.9.jar",
-                    "sha1": "cf35fcd8f148efabaeb1d4f696824fba38335007",
+                    "name": "freelook-ornithe-3.0.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/S1v2ASLQ/versions/L44EVfmS/freelook-ornithe-3.0.0%2B1.8.9.jar",
+                    "sha1": "15d3f9e3d1376fbbf5ffaf2878e8a96aa1e9f820",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "freelook-2.3.5+mc1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "countdown-2.1.5+mc1.8.9.jar",
@@ -3780,23 +3784,36 @@
                 },
                 {
                     "name": "watermedia-3.0.4.jar",
-                    "display_name": "WATERMeDIA: Multimedia API",
                     "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
                     "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "WATERMeDIA: Multimedia API",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "watermedia_binaries-3.0.4.jar",
                     "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
                     "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 },
                 {
                     "name": "viphframes-1.4.1+26.3.jar",
-                    "display_name": "viphframes-1.4.1+26.3.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/Server/viphframes-1.4.1+26.3.jar",
                     "sha1": "f63a498917161c5ddb2e678464dd1dad066665bc",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "viphframes-1.4.1+26.3.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -4698,9 +4715,9 @@
             ]
         },
         {
-            "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar",
-            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/4FVvgJrm/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-26.3-26.4.jar",
-            "sha1": "d27198a1cb55632df3afd2f561282dc95bd0762d",
+            "name": "AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar",
+            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/aYoFUNfX/AccurateBlockPlacement-Reborn-1.4.11%2Bmc-26.3-26.4.jar",
+            "sha1": "5ed804d770af2e4733c9e7538f9ea738dcce57d8",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4713,7 +4730,8 @@
             "replaces": [
                 "AccurateBlockPlacement-Reborn-1.4.7+mc-26.3.jar",
                 "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar",
-                "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar"
+                "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
+                "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar"
             ]
         },
         {
