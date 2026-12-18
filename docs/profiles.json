@@ -1889,15 +1889,18 @@
                     ]
                 },
                 {
-                    "name": "overflowparticles-1.2.9+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/bLxZ0Rez/overflowparticles-1.2.9%2B1.8.9.jar",
-                    "sha1": "c898c6e356c66364f831598680f1aa121b3e66ba",
+                    "name": "overflowparticles-1.2.11+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/Tt0YSKQp/overflowparticles-1.2.11%2B1.8.9.jar",
+                    "sha1": "3994f66cd4fcac4d6415af7b948c782fb35f2abb",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "overflowparticles-1.2.9+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "polyblur-2.2.11+1.8.9.jar",
@@ -2078,9 +2081,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.2+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/z6ETEqnL/polyplus-2.7.2%2B1.8.9.jar",
-                    "sha1": "ba033af43e6959fb3d366384d3907129b45fd6fc",
+                    "name": "polyplus-2.7.5+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/8wSuJPxK/polyplus-2.7.5%2B1.8.9.jar",
+                    "sha1": "03aaf499a2e37ed13894f4141fd144e8fea5aa1f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2091,7 +2094,8 @@
                         "polyplus-2.6.7+1.8.9.jar",
                         "polyplus-2.6.8+1.8.9.jar",
                         "polyplus-2.7.0+1.8.9.jar",
-                        "polyplus-2.7.1+1.8.9.jar"
+                        "polyplus-2.7.1+1.8.9.jar",
+                        "polyplus-2.7.2+1.8.9.jar"
                     ]
                 },
                 {
@@ -2153,9 +2157,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "bettergamma-2.3.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/dmMVrvwX/bettergamma-2.3.5%2B1.8.9.jar",
-                    "sha1": "80008f59a8b01917207b3d9841df051bdf259312",
+                    "name": "bettergamma-2.4.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/Gw1jK3bn/bettergamma-2.4.0%2B1.8.9.jar",
+                    "sha1": "d6dffed299e393b05cb79eb5da121125f2201ce4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2164,7 +2168,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "bettergamma-2.3.3+1.8.9.jar",
-                        "bettergamma-2.3.4+1.8.9.jar"
+                        "bettergamma-2.3.4+1.8.9.jar",
+                        "bettergamma-2.3.5+1.8.9.jar"
                     ]
                 },
                 {
