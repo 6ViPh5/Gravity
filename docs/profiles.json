@@ -2206,6 +2206,28 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "LegacySkinLayers-1.0.2.jar",
+                    "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/41fJ1MLQ/LegacySkinLayers-1.0.2.jar",
+                    "sha1": "66508b33c1a49a163ac113b399f374d84bd3eb95",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Legacy 3D Skin Layers",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ranjG9Zq/versions/gmHZZe0a/mountopacity-1.2.3-hotfix.1%2B1.8.9-fabric.jar",
+                    "sha1": "6aaa8e3cbaa84de4600f0b2f932f46cc14550275",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "Mount Opacity",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -6513,20 +6535,6 @@
             "pack_order": 1
         },
         {
-            "name": "LegacySkinLayers-1.0.2.jar",
-            "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/41fJ1MLQ/LegacySkinLayers-1.0.2.jar",
-            "sha1": "66508b33c1a49a163ac113b399f374d84bd3eb95",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Legacy 3D Skin Layers",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "ViPhClient2-1.3.0-1.8.9_ornithe.jar",
             "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-1.3.0-1.8.9_ornithe.jar",
             "sha1": "86bc14f0511bd4bb6bd554c9cec6b9aca0c61c6f",
@@ -6542,20 +6550,6 @@
                 "6ViPh5",
                 "PabloR__"
             ]
-        },
-        {
-            "name": "mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/ranjG9Zq/versions/gmHZZe0a/mountopacity-1.2.3-hotfix.1%2B1.8.9-fabric.jar",
-            "sha1": "6aaa8e3cbaa84de4600f0b2f932f46cc14550275",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Mount Opacity",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
         },
         {
             "name": "oofmod-5.0.0+1.8.9.jar",
@@ -6581,6 +6575,62 @@
                 "pvp1.8.9"
             ],
             "display_name": "Favorita",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
+            "url": "https://cdn.modrinth.com/data/LznSKlJO/versions/u4rrfSE8/HealthVignette-2.3.0-1.8.9_ornithe.jar",
+            "sha1": "aaeda3007b3a2e22b60832ab14a3060213f90e14",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "teamcolors-1.2.5+1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/5xTNlgA1/versions/ru6o7lpb/teamcolors-1.2.5%2B1.8.9.jar",
+            "sha1": "57c550ab5b61652510daec66cd15a3192a4fe09c",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "TeamColors",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "packs-1.1.1+ornithe-1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/Y6puMYGO/packs-1.1.1%2Bornithe-1.8.9.jar",
+            "sha1": "93e850d5cc0ab591e308e919556e450e69d7d231",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Packs",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "LegacyEntityGlow-1.2.2.jar",
+            "url": "https://cdn.modrinth.com/data/NdHtWIqW/versions/NWUXsXRF/LegacyEntityGlow-1.2.2.jar",
+            "sha1": "d1beee4d1228d2db80d2b588d8dccca9b90288e3",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "LegacyEntityGlow",
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
@@ -7001,45 +7051,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
-            "url": "https://cdn.modrinth.com/data/LznSKlJO/versions/u4rrfSE8/HealthVignette-2.3.0-1.8.9_ornithe.jar",
-            "sha1": "aaeda3007b3a2e22b60832ab14a3060213f90e14",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
-        },
-        {
-            "name": "teamcolors-1.2.5+1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/5xTNlgA1/versions/ru6o7lpb/teamcolors-1.2.5%2B1.8.9.jar",
-            "sha1": "57c550ab5b61652510daec66cd15a3192a4fe09c",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "TeamColors"
-        },
-        {
-            "name": "packs-1.1.1+ornithe-1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/Y6puMYGO/packs-1.1.1%2Bornithe-1.8.9.jar",
-            "sha1": "93e850d5cc0ab591e308e919556e450e69d7d231",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "Packs"
-        },
-        {
-            "name": "LegacyEntityGlow-1.2.2.jar",
-            "url": "https://cdn.modrinth.com/data/NdHtWIqW/versions/NWUXsXRF/LegacyEntityGlow-1.2.2.jar",
-            "sha1": "d1beee4d1228d2db80d2b588d8dccca9b90288e3",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "LegacyEntityGlow"
         }
     ]
 }
