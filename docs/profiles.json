@@ -2198,10 +2198,14 @@
                 },
                 {
                     "name": "ViPhClient-2.5.1-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.5.1-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.5.1-1.8.9_ornithe.jar",
                     "sha1": "e34e56a12eed7c0900f4e47b261efb47ebc2537f",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.5.1-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -3839,6 +3843,25 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "deck_the_fir-fabric-26.3-1.1.0.jar",
+                    "url": "https://edge.forgecdn.net/files/10422/311/deck_the_fir-fabric-26.3-1.1.0.jar",
+                    "sha1": "189b28e3a885f60a9a9e2ab9b7ae7a8b4c01a284",
+                    "file_type": "mod",
+                    "display_name": "Deck the Fir"
+                },
+                {
+                    "name": "diegesis-fabric-26.3-1.0.0-beta.28.jar",
+                    "url": "https://edge.forgecdn.net/files/10422/118/diegesis-fabric-26.3-1.0.0-beta.28.jar",
+                    "sha1": "fdce6b5b0087207fc85df0ec9afc3604315ec3cd",
+                    "file_type": "mod"
+                },
+                {
+                    "name": "inventorybackups-fabric-26.3-3.2.0.jar",
+                    "url": "https://edge.forgecdn.net/files/9455/276/inventorybackups-fabric-26.3-3.2.0.jar",
+                    "sha1": "3bd174938739507362c80f5d23d7eac593e887cc",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": "exclusive",
@@ -6490,20 +6513,6 @@
             "allowed_users": null
         },
         {
-            "name": "MouseTweaks-2.6.2-mc1.8.9.jar",
-            "url": "https://edge.forgecdn.net/files/2287/384/MouseTweaks-2.6.2-mc1.8.9.jar",
-            "sha1": "46d91769523458413000cd1f5f9fe7824eb30187",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "ViPhClient2-1.3.0-1.8.9_ornithe.jar",
             "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-1.3.0-1.8.9_ornithe.jar",
             "sha1": "86bc14f0511bd4bb6bd554c9cec6b9aca0c61c6f",
@@ -6859,6 +6868,13 @@
                     "exclusive_group": null,
                     "incompatible_with": null,
                     "replaces": null
+                },
+                {
+                    "name": "Pocky-Shaders-2.2.3.zip",
+                    "display_name": "Pocky Shaders",
+                    "url": "https://edge.forgecdn.net/files/10237/172/Pocky-Shaders-2.2.3.zip",
+                    "sha1": "7070083b3012bdd7433376167c51cf111af329aa",
+                    "file_type": "shader"
                 }
             ],
             "allowed_users": null,
@@ -6907,6 +6923,46 @@
                 }
             ],
             "allowed_users": null
+        },
+        {
+            "name": "mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/ranjG9Zq/versions/gmHZZe0a/mountopacity-1.2.3-hotfix.1%2B1.8.9-fabric.jar",
+            "sha1": "6aaa8e3cbaa84de4600f0b2f932f46cc14550275",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Mount Opacity"
+        },
+        {
+            "name": "oofmod-5.0.0+1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/9TE1LEsK/versions/6CsLCgB8/oofmod-5.0.0%2B1.8.9.jar",
+            "sha1": "830865f633b429b4a3b1fdf309bdaa0757b3d70d",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Oof Mod"
+        },
+        {
+            "name": "favorita-1.3.0+1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/XLpX6IPW/versions/r613zALO/favorita-1.3.0%2B1.8.9.jar",
+            "sha1": "90feaf01cc4488d409a529590063aecdab57ebb6",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "Favorita"
+        },
+        {
+            "name": "rustling_leaves-fabric-26.3-2.9.3.jar",
+            "url": "https://edge.forgecdn.net/files/10270/476/rustling_leaves-fabric-26.3-2.9.3.jar",
+            "sha1": "28ca5e2fa5cdd98ae3a9adadf46f7f2c4e4ec6e7",
+            "file_type": "mod",
+            "target_profiles": [
+                "srvsurv"
+            ],
+            "display_name": "Rustling Leaves"
         }
     ]
 }
