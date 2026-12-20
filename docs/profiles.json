@@ -191,9 +191,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.16-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/GVxY2L5M/entity_model_features-3.3.16-26.3-fabric.jar",
-                    "sha1": "66860286e2e3a87e684734d238449401b68e4423",
+                    "name": "entity_model_features-3.3.17-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/UUP6jAsn/entity_model_features-3.3.17-26.3-fabric.jar",
+                    "sha1": "7bfb525117d498ab32f68e6aaf75d1d5bd2d6d00",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -205,13 +205,14 @@
                         "entity_model_features-3.3.11-26.3-fabric.jar",
                         "entity_model_features-3.3.12-26.3-fabric.jar",
                         "entity_model_features-3.3.13-26.3-fabric.jar",
-                        "entity_model_features-3.3.15-26.3-fabric.jar"
+                        "entity_model_features-3.3.15-26.3-fabric.jar",
+                        "entity_model_features-3.3.16-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.10-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDdsuQIE/entity_texture_features-7.2.10-26.3-fabric.jar",
-                    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
+                    "name": "entity_texture_features-7.2.11-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Zr5HBjAL/entity_texture_features-7.2.11-26.3-fabric.jar",
+                    "sha1": "fb0f338fdef0618b28c6c1473f8fbb86f314b75a",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -223,7 +224,8 @@
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
                         "entity_texture_features-7.2.7-26.3-fabric.jar",
                         "entity_texture_features-7.2.8-26.3-fabric.jar",
-                        "entity_texture_features-7.2.9-26.3-fabric.jar"
+                        "entity_texture_features-7.2.9-26.3-fabric.jar",
+                        "entity_texture_features-7.2.10-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -1870,15 +1872,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polynametag-1.4.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/I5YNlPeC/polynametag-1.4.0%2B1.8.9.jar",
-                    "sha1": "8972ab377e91645d02619c065dcc9fd27445d94c",
+                    "name": "polynametag-1.5.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/qparBfnm/polynametag-1.5.0%2B1.8.9.jar",
+                    "sha1": "c010ae393ee22b2a982f495c63984fa9dfd10fe3",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polynametag-1.4.0+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "evergreenhud-3.10.4+1.8.9.jar",
@@ -1895,9 +1900,9 @@
                     ]
                 },
                 {
-                    "name": "overflowparticles-1.2.11+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/Tt0YSKQp/overflowparticles-1.2.11%2B1.8.9.jar",
-                    "sha1": "3994f66cd4fcac4d6415af7b948c782fb35f2abb",
+                    "name": "overflowparticles-1.3.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/HAkt0FBT/overflowparticles-1.3.0%2B1.8.9.jar",
+                    "sha1": "b99711b5c58e39d7982f7473f96290d88ac285ef",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1905,7 +1910,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "overflowparticles-1.2.9+1.8.9.jar"
+                        "overflowparticles-1.2.9+1.8.9.jar",
+                        "overflowparticles-1.2.11+1.8.9.jar"
                     ]
                 },
                 {
@@ -1920,9 +1926,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyhitbox-1.4.8+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/vczFCqnP/polyhitbox-1.4.8%2B1.8.9.jar",
-                    "sha1": "79172143c6a396c3c7c4638f500735256efc7b48",
+                    "name": "polyhitbox-1.5.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/j412Pw57/polyhitbox-1.5.0%2B1.8.9.jar",
+                    "sha1": "9cae06a5d7665f08031fe75aea83f4bcb8f4d9b2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1931,19 +1937,23 @@
                     "allowed_users": null,
                     "replaces": [
                         "polyhitbox-1.4.5+1.8.9.jar",
-                        "polyhitbox-1.4.7+1.8.9.jar"
+                        "polyhitbox-1.4.7+1.8.9.jar",
+                        "polyhitbox-1.4.8+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "damagetint-3.7.4+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/OMa1HJkF/damagetint-3.7.4%2B1.8.9.jar",
-                    "sha1": "e24129f5a101457f6c93470b9599c22efc529b5a",
+                    "name": "damagetint-3.8.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/2RCPd5sp/damagetint-3.8.0%2B1.8.9.jar",
+                    "sha1": "b6bfbd58afc45a1b93ae64489b3caa93bac723e7",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "damagetint-3.7.4+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "polytime-1.3.5+1.8.9.jar",
@@ -2021,15 +2031,18 @@
                     ]
                 },
                 {
-                    "name": "polycrosshair-2.0.14+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/eu3NMzmW/polycrosshair-2.0.14%2B1.8.9.jar",
-                    "sha1": "9e578891360bf87672a340e7bdc4aa33947ac812",
+                    "name": "polycrosshair-2.1.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/p6b7w0Ur/polycrosshair-2.1.0%2B1.8.9.jar",
+                    "sha1": "0a6628c44e756849643fedd794a127586c33de09",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polycrosshair-2.0.14+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "chattweaks-1.2.5+1.8.9.jar",
@@ -2222,10 +2235,14 @@
                 },
                 {
                     "name": "ViPhClient-2.6.1-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.6.1-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.6.1-1.8.9_ornithe.jar",
                     "sha1": "e4356da18f2f2fe42a776ce5cfed8f956bfbac71",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.6.1-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -2409,9 +2426,9 @@
                     ]
                 },
                 {
-                    "name": "entity_model_features-3.3.16-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/GVxY2L5M/entity_model_features-3.3.16-26.3-fabric.jar",
-                    "sha1": "66860286e2e3a87e684734d238449401b68e4423",
+                    "name": "entity_model_features-3.3.17-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/UUP6jAsn/entity_model_features-3.3.17-26.3-fabric.jar",
+                    "sha1": "7bfb525117d498ab32f68e6aaf75d1d5bd2d6d00",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[EMF] Entity Model Features",
@@ -2423,13 +2440,14 @@
                         "entity_model_features-3.3.11-26.3-fabric.jar",
                         "entity_model_features-3.3.12-26.3-fabric.jar",
                         "entity_model_features-3.3.13-26.3-fabric.jar",
-                        "entity_model_features-3.3.15-26.3-fabric.jar"
+                        "entity_model_features-3.3.15-26.3-fabric.jar",
+                        "entity_model_features-3.3.16-26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "entity_texture_features-7.2.10-26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDdsuQIE/entity_texture_features-7.2.10-26.3-fabric.jar",
-                    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
+                    "name": "entity_texture_features-7.2.11-26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Zr5HBjAL/entity_texture_features-7.2.11-26.3-fabric.jar",
+                    "sha1": "fb0f338fdef0618b28c6c1473f8fbb86f314b75a",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "[ETF] Entity Texture Features",
@@ -2441,7 +2459,8 @@
                         "entity_texture_features-7.2.6-26.3-fabric.jar",
                         "entity_texture_features-7.2.7-26.3-fabric.jar",
                         "entity_texture_features-7.2.8-26.3-fabric.jar",
-                        "entity_texture_features-7.2.9-26.3-fabric.jar"
+                        "entity_texture_features-7.2.9-26.3-fabric.jar",
+                        "entity_texture_features-7.2.10-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -3243,9 +3262,9 @@
                     "pack_mode": "install"
                 },
                 {
-                    "name": "skyhunters_buried_halls-26.3-fabric-1.7.jar",
-                    "url": "https://cdn.modrinth.com/data/eYQydfuk/versions/4Juj8zTt/skyhunters_buried_halls-26.3-fabric-1.7.jar",
-                    "sha1": "174a7c3c32068c1cd584aff95da4b6a45e0abd9d",
+                    "name": "skyhunters_buried_halls-26.3-fabric-1.8.jar",
+                    "url": "https://cdn.modrinth.com/data/eYQydfuk/versions/MLNZZ56e/skyhunters_buried_halls-26.3-fabric-1.8.jar",
+                    "sha1": "14bc53dd1359e9df817a67025be4f85ccaec5281",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "SH: Buried Halls | Underground Dungeon Structures",
@@ -3253,7 +3272,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "skyhunters_buried_halls-26.3-fabric-1.6.1.jar"
+                        "skyhunters_buried_halls-26.3-fabric-1.6.1.jar",
+                        "skyhunters_buried_halls-26.3-fabric-1.7.jar"
                     ]
                 },
                 {
@@ -5912,7 +5932,8 @@
             "target_profiles": [
                 "opt1.21",
                 "pvp1.9",
-                "srvsurv"
+                "srvsurv",
+                "vanilla"
             ],
             "display_name": "Clearer Slot Highlight",
             "req_user_type": null,
@@ -6748,7 +6769,8 @@
             "file_type": "resourcepack",
             "install_path": null,
             "target_profiles": [
-                "srvsurv"
+                "srvsurv",
+                "vanilla"
             ],
             "display_name": "Faithful 32x",
             "req_user_type": null,
@@ -6762,7 +6784,8 @@
             "file_type": "resourcepack",
             "install_path": null,
             "target_profiles": [
-                "srvsurv"
+                "srvsurv",
+                "vanilla"
             ],
             "display_name": "Faithful 64x",
             "req_user_type": null,
@@ -6874,7 +6897,8 @@
             "file_type": "resourcepack",
             "install_path": null,
             "target_profiles": [
-                "srvsurv"
+                "srvsurv",
+                "vanilla"
             ],
             "display_name": "Low On Fire",
             "req_user_type": null,
@@ -7057,6 +7081,66 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
+        },
+        {
+            "name": "Default-Dark-Mode-26.3-2026.12.0.zip",
+            "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/9eI4vcjm/Default-Dark-Mode-26.3-2026.12.0.zip",
+            "sha1": "8e2402fc4f6290243af2222a8e1ea3add960e1d7",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Default Dark Mode"
+        },
+        {
+            "name": "Low Fire.zip",
+            "url": "https://cdn.modrinth.com/data/1jZGHJ05/versions/RP4ozzMC/Low%20Fire.zip",
+            "sha1": "0f8e2e5f6eb9f1e2fe35da7a7a0a355760998021",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Low Fire"
+        },
+        {
+            "name": "Low Shield.zip",
+            "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/4LeYKTYX/Low%20Shield.zip",
+            "sha1": "4b843b57dd0883fae0cdfece453ad359e1088d68",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Low Shield"
+        },
+        {
+            "name": "qrafty's-capitalized-font-4.1.zip",
+            "url": "https://cdn.modrinth.com/data/FA4ebMMU/versions/OfUda66d/qrafty%27s-capitalized-font-4.1.zip",
+            "sha1": "26ec39bbd57936d7a1356218cff71b2eaef22b8e",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "qrafty's Capitalized Font"
+        },
+        {
+            "name": "§a§lVocal Villagers §r§71.5.zip",
+            "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/dYoh6GWk/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.5.zip",
+            "sha1": "1f1022ee1a87b6524dce5fa7b6c51188ea161d38",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Vocal Villagers"
+        },
+        {
+            "name": "Default HD 512x Demo 1.5.2.7.zip",
+            "url": "https://cdn.modrinth.com/data/Vo7pxueF/versions/l4pMNHhl/Default%20HD%20512x%20Demo%201.5.2.7.zip",
+            "sha1": "adbc24be979da569f30bd2e63fb1530b727cc907",
+            "file_type": "resourcepack",
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Default HD 512x"
         }
     ]
 }
