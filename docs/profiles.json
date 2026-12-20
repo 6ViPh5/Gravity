@@ -2901,9 +2901,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "underlay-1.0.5-hotfix.1-fabric-mc26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/iltKD9qU/versions/cgd6spwv/underlay-1.0.5-hotfix.1-fabric-mc26.3.jar",
-                    "sha1": "41916b6e5e004f3ba83751c8b00f1ee22e6e839d",
+                    "name": "underlay-1.0.6-fabric-mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/iltKD9qU/versions/26LH7igL/underlay-1.0.6-fabric-mc26.3.jar",
+                    "sha1": "774a11da93c668d3cdbdd6c511b7c96a2fa0d810",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Underlay",
@@ -2911,7 +2911,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "underlay-1.0.5-fabric-mc26.3.jar"
+                        "underlay-1.0.5-fabric-mc26.3.jar",
+                        "underlay-1.0.5-hotfix.1-fabric-mc26.3.jar"
                     ]
                 },
                 {
@@ -3197,9 +3198,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.4.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/2PZksEGA/collective-26.3.0-9.4.jar",
-                    "sha1": "398422494d34843d9539f6bc273ae9231c5a8755",
+                    "name": "collective-26.3.0-9.5.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/B77v6Gxj/collective-26.3.0-9.5.jar",
+                    "sha1": "42fa28363d81047ff0de7f50dc6d4181ade06b76",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3227,7 +3228,8 @@
                         "collective-26.3.0-8.99.jar",
                         "collective-26.3.0-9.0.jar",
                         "collective-26.3.0-9.1.jar",
-                        "collective-26.3.0-9.2.jar"
+                        "collective-26.3.0-9.2.jar",
+                        "collective-26.3.0-9.4.jar"
                     ]
                 },
                 {
