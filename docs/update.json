@@ -1,9 +1,9 @@
 {
-  "version": "6.8.0",
+  "version": "6.8.2",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRkhRVW5DSzJrK0Jja0xMajZ5NmlkZFZ0L2M1dVNSRGVPMmhuRmRIL1J2Qk9NOHp3VnFZYWlKamJhK3RBc0dlbW5nSFd2WGczdVlKL0VRT2RnK3VCVEhwZ2pCemJDd2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc1NTU1CWZpbGU6R3Jhdml0eV82LjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Ni44LjAKOFNKWnF1NmdVaXFBdmRTWFNVSlgrSXBUWXR1NytubE5NTVJZc2JPcHdWTVRqbkdOMDRCK040L094bUQ5VnRHcU96ZlZxOGJoVHp2Rmt1Q0lVRzVoQVE9PQo=",
-      "url": "https://github.com/6ViPh5/Gravity/releases/download/gravity-launcher/Gravity_6.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRkhRVW5DSzJrK0I0TTFiZ2F0VG9qMzdaMUd4U3RaYVNmckluRFpBQzVwSmpsc2JPTEVDWGpLQ3ppRlh2T081YjFYS1pmYVI4MkVueEVWNWFpdUpwdTJka3dmbVV5U3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5MzExCWZpbGU6R3Jhdml0eV82LjguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Ni44LjIKbk1nRFV2M1FWM1VjWWdLSG1PUDNIalJlaEZoVzFtTitDMEhXbXFKNDFCM2I0TndUUHQzUWdGWXJkekc1L3pmeDlvcDhDWDQxZFNBM1NnZEN5STN0QWc9PQo=",
+      "url": "https://github.com/6ViPh5/Gravity/releases/download/gravity-launcher/Gravity_6.8.2_x64-setup.exe"
     }
   }
 }
