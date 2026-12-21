@@ -2226,15 +2226,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "LegacySkinLayers-1.0.2.jar",
-                    "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/41fJ1MLQ/LegacySkinLayers-1.0.2.jar",
-                    "sha1": "66508b33c1a49a163ac113b399f374d84bd3eb95",
+                    "name": "LegacySkinLayers-1.1.0.jar",
+                    "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/s93rClPj/LegacySkinLayers-1.1.0.jar",
+                    "sha1": "1907ea7766cb7b5bc4409c9546b70a25fcf3480a",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Legacy 3D Skin Layers",
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "LegacySkinLayers-1.0.2.jar"
+                    ]
                 },
                 {
                     "name": "mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar",
