@@ -1652,9 +1652,9 @@
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.4+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/4vxUYAX6/evergreenhud-3.10.4%2B1.21.11.jar",
-                    "sha1": "7072753e91846728da960ed6081d9fe4dcf20ce7",
+                    "name": "evergreenhud-3.10.5+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/4M4IDbuW/evergreenhud-3.10.5%2B1.21.11.jar",
+                    "sha1": "15a99385c6c395b1cbe7413b7fa5f95957caba88",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "EvergreenHUD (FPS / CPS / Keystrokes HUD)",
@@ -1674,7 +1674,8 @@
                         "evergreenhud-3.10.0+1.21.11.jar",
                         "evergreenhud-3.10.1+1.21.11.jar",
                         "evergreenhud-3.10.2+1.21.11.jar",
-                        "evergreenhud-3.10.3+1.21.11.jar"
+                        "evergreenhud-3.10.3+1.21.11.jar",
+                        "evergreenhud-3.10.4+1.21.11.jar"
                     ]
                 },
                 {
@@ -1861,15 +1862,18 @@
                     ]
                 },
                 {
-                    "name": "overflowanimations-5.1.13+1.8.9-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/NBQX27JU/overflowanimations-5.1.13%2B1.8.9-fabric.jar",
-                    "sha1": "bcfc8a1d465e395c1c5089ad54336c427b85d74a",
+                    "name": "overflowanimations-5.1.15+1.8.9-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/3yv2ISAw/overflowanimations-5.1.15%2B1.8.9-fabric.jar",
+                    "sha1": "14654fb0ad5720c6190b781e663761682877b4d5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "overflowanimations-5.1.13+1.8.9-fabric.jar"
+                    ]
                 },
                 {
                     "name": "polynametag-1.5.0+1.8.9.jar",
@@ -1886,9 +1890,9 @@
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.4+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/nOL4CuRf/evergreenhud-3.10.4%2B1.8.9.jar",
-                    "sha1": "63c65124f6064a7cab87aa9a4152d82cdc138f5b",
+                    "name": "evergreenhud-3.10.5+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/DPC2lQJA/evergreenhud-3.10.5%2B1.8.9.jar",
+                    "sha1": "3ed87050147e1e779a3864acd743d0c765fe50c4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1896,7 +1900,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "evergreenhud-3.10.3+1.8.9.jar"
+                        "evergreenhud-3.10.3+1.8.9.jar",
+                        "evergreenhud-3.10.4+1.8.9.jar"
                     ]
                 },
                 {
@@ -1978,9 +1983,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "Polydium-1.4.46.jar",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/fc4w5Vxb/Polydium-1.4.46.jar",
-                    "sha1": "e541dd12fb22908d45a1a6dec7caca5d65a6548b",
+                    "name": "Polydium-1.4.47.jar",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/NSWlYZIy/Polydium-1.4.47.jar",
+                    "sha1": "1e7cac41a8377a31dd1a1a3b50a0d28789abb0b8",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1988,7 +1993,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "Polydium-1.4.30.jar"
+                        "Polydium-1.4.30.jar",
+                        "Polydium-1.4.46.jar"
                     ]
                 },
                 {
@@ -2103,9 +2109,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.7+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/qKzmIlb5/polyplus-2.7.7%2B1.8.9.jar",
-                    "sha1": "4b9807d4bb7d2ddd024073402538988d4ee7f1e0",
+                    "name": "polyplus-2.7.10+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/tsrDbpw3/polyplus-2.7.10%2B1.8.9.jar",
+                    "sha1": "70751800c61d43161731fdf6607e0eab5d83c398",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2119,7 +2125,8 @@
                         "polyplus-2.7.1+1.8.9.jar",
                         "polyplus-2.7.2+1.8.9.jar",
                         "polyplus-2.7.5+1.8.9.jar",
-                        "polyplus-2.7.6+1.8.9.jar"
+                        "polyplus-2.7.6+1.8.9.jar",
+                        "polyplus-2.7.7+1.8.9.jar"
                     ]
                 },
                 {
@@ -2137,9 +2144,9 @@
                     ]
                 },
                 {
-                    "name": "PolyZoom-1.0.5.jar",
-                    "url": "https://cdn.modrinth.com/data/KRkUREPv/versions/1mlAtEYW/PolyZoom-1.0.5.jar",
-                    "sha1": "54f0238d33a6d9af8d43b0a0e7ea49eda5e30a02",
+                    "name": "PolyZoom-1.0.6.jar",
+                    "url": "https://cdn.modrinth.com/data/KRkUREPv/versions/Difq6vJ8/PolyZoom-1.0.6.jar",
+                    "sha1": "d68d0aa534f9772e55b7decce19e7265ca4ddf48",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2147,7 +2154,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "PolyZoom-1.0.4.jar"
+                        "PolyZoom-1.0.4.jar",
+                        "PolyZoom-1.0.5.jar"
                     ]
                 },
                 {
@@ -3215,9 +3223,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.5.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/B77v6Gxj/collective-26.3.0-9.5.jar",
-                    "sha1": "42fa28363d81047ff0de7f50dc6d4181ade06b76",
+                    "name": "collective-26.3.0-9.6.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/qRVDJ89o/collective-26.3.0-9.6.jar",
+                    "sha1": "f8fc34d04249d2894f46cce3bc5dc1ad56f9a8c5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3246,7 +3254,8 @@
                         "collective-26.3.0-9.0.jar",
                         "collective-26.3.0-9.1.jar",
                         "collective-26.3.0-9.2.jar",
-                        "collective-26.3.0-9.4.jar"
+                        "collective-26.3.0-9.4.jar",
+                        "collective-26.3.0-9.5.jar"
                     ]
                 },
                 {
@@ -3939,6 +3948,158 @@
         }
     ],
     "optional_mods": [
+        {
+            "name": "Clearer Slot Highlight.zip",
+            "url": "https://cdn.modrinth.com/data/NITh4Uod/versions/IEYjKwQ1/Clearer%20Slot%20Highlight.zip",
+            "sha1": "dd3bc0548a068a08760960fc9d1597c66c7ca2da",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla",
+                "opt1.21",
+                "pvp1.9",
+                "srvsurv"
+            ],
+            "display_name": "Clearer Slot Highlight",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "pack_mode": "install",
+            "pack_order": 2,
+            "recommended": true
+        },
+        {
+            "name": "Faithful 32x - 26.3.zip",
+            "url": "https://cdn.modrinth.com/data/w0TnApzs/versions/lDYpMiqk/Faithful%2032x%20-%2026.3.zip",
+            "sha1": "0f20dfdff314da4da3bdf365f66718e8c344075b",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla",
+                "srvsurv"
+            ],
+            "display_name": "Faithful 32x",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "Faithful 64x - Release 15.zip",
+            "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/6QfM0mZq/Faithful%2064x%20-%20Release%2015.zip",
+            "sha1": "b0e02f10d2e45151832360557fc84ddcc2b052e9",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla",
+                "srvsurv"
+            ],
+            "display_name": "Faithful 64x",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "LowOnFire v26.2§8.zip",
+            "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
+            "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla",
+                "srvsurv"
+            ],
+            "display_name": "Low On Fire",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "pack_mode": "install",
+            "pack_order": 4,
+            "recommended": true
+        },
+        {
+            "name": "Default-Dark-Mode-26.3-2026.12.0.zip",
+            "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/9eI4vcjm/Default-Dark-Mode-26.3-2026.12.0.zip",
+            "sha1": "8e2402fc4f6290243af2222a8e1ea3add960e1d7",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Default Dark Mode",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "Low Fire.zip",
+            "url": "https://cdn.modrinth.com/data/1jZGHJ05/versions/RP4ozzMC/Low%20Fire.zip",
+            "sha1": "0f8e2e5f6eb9f1e2fe35da7a7a0a355760998021",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Low Fire",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "Low Shield.zip",
+            "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/4LeYKTYX/Low%20Shield.zip",
+            "sha1": "4b843b57dd0883fae0cdfece453ad359e1088d68",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Low Shield",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "qrafty's-capitalized-font-4.1.zip",
+            "url": "https://cdn.modrinth.com/data/FA4ebMMU/versions/OfUda66d/qrafty%27s-capitalized-font-4.1.zip",
+            "sha1": "26ec39bbd57936d7a1356218cff71b2eaef22b8e",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "qrafty's Capitalized Font",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "§a§lVocal Villagers §r§71.5.zip",
+            "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/dYoh6GWk/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.5.zip",
+            "sha1": "1f1022ee1a87b6524dce5fa7b6c51188ea161d38",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Vocal Villagers",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "Default HD 512x Demo 1.5.2.7.zip",
+            "url": "https://cdn.modrinth.com/data/Vo7pxueF/versions/l4pMNHhl/Default%20HD%20512x%20Demo%201.5.2.7.zip",
+            "sha1": "adbc24be979da569f30bd2e63fb1530b727cc907",
+            "file_type": "resourcepack",
+            "install_path": null,
+            "target_profiles": [
+                "vanilla"
+            ],
+            "display_name": "Default HD 512x",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
         {
             "name": "Resourcify (26.3-fabric)-1.8.8.jar",
             "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/jOSph1PB/Resourcify%20%2826.3-fabric%29-1.8.8.jar",
@@ -5924,26 +6085,6 @@
             "exclusive_group": "effect"
         },
         {
-            "name": "Clearer Slot Highlight.zip",
-            "url": "https://cdn.modrinth.com/data/NITh4Uod/versions/IEYjKwQ1/Clearer%20Slot%20Highlight.zip",
-            "sha1": "dd3bc0548a068a08760960fc9d1597c66c7ca2da",
-            "file_type": "resourcepack",
-            "install_path": null,
-            "target_profiles": [
-                "opt1.21",
-                "pvp1.9",
-                "srvsurv",
-                "vanilla"
-            ],
-            "display_name": "Clearer Slot Highlight",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "pack_mode": "install",
-            "pack_order": 2,
-            "recommended": true
-        },
-        {
             "name": "Gamma-Utils-2.5.10+mc1.21.11.jar",
             "url": "https://cdn.modrinth.com/data/wdLuzzEP/versions/aVJkWMQl/Gamma-Utils-2.5.10%2Bmc1.21.11.jar",
             "sha1": "3f06271ea2c87634c23a37c97608b38fb78e015d",
@@ -6635,9 +6776,9 @@
             "allowed_users": null
         },
         {
-            "name": "packs-1.1.1+ornithe-1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/Y6puMYGO/packs-1.1.1%2Bornithe-1.8.9.jar",
-            "sha1": "93e850d5cc0ab591e308e919556e450e69d7d231",
+            "name": "packs-1.1.2+ornithe-1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/Cc6Eh6Sx/packs-1.1.2%2Bornithe-1.8.9.jar",
+            "sha1": "147f59ae26010cfe07a16fc0a33cffe0b9a05a8b",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -6646,7 +6787,10 @@
             "display_name": "Packs",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "replaces": [
+                "packs-1.1.1+ornithe-1.8.9.jar"
+            ]
         },
         {
             "name": "LegacyEntityGlow-1.2.2.jar",
@@ -6763,36 +6907,6 @@
             "allowed_users": null
         },
         {
-            "name": "Faithful 32x - 26.3.zip",
-            "url": "https://cdn.modrinth.com/data/w0TnApzs/versions/lDYpMiqk/Faithful%2032x%20-%2026.3.zip",
-            "sha1": "0f20dfdff314da4da3bdf365f66718e8c344075b",
-            "file_type": "resourcepack",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv",
-                "vanilla"
-            ],
-            "display_name": "Faithful 32x",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
-            "name": "Faithful 64x - Release 15.zip",
-            "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/6QfM0mZq/Faithful%2064x%20-%20Release%2015.zip",
-            "sha1": "b0e02f10d2e45151832360557fc84ddcc2b052e9",
-            "file_type": "resourcepack",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv",
-                "vanilla"
-            ],
-            "display_name": "Faithful 64x",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "Redstone Tweaks 2.5.6.zip",
             "url": "https://cdn.modrinth.com/data/RvfAlf4Z/versions/A19pA3wb/Redstone%20Tweaks%202.5.6.zip",
             "sha1": "8963f38860e9c19753e543d096a9a0cb262a9dfd",
@@ -6889,24 +7003,6 @@
                 }
             ],
             "allowed_users": null
-        },
-        {
-            "name": "LowOnFire v26.2§8.zip",
-            "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
-            "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
-            "file_type": "resourcepack",
-            "install_path": null,
-            "target_profiles": [
-                "srvsurv",
-                "vanilla"
-            ],
-            "display_name": "Low On Fire",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "pack_mode": "install",
-            "pack_order": 4,
-            "recommended": true
         },
         {
             "name": "durability-warning-1.3.0.jar",
@@ -7081,66 +7177,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "Default-Dark-Mode-26.3-2026.12.0.zip",
-            "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/9eI4vcjm/Default-Dark-Mode-26.3-2026.12.0.zip",
-            "sha1": "8e2402fc4f6290243af2222a8e1ea3add960e1d7",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "Default Dark Mode"
-        },
-        {
-            "name": "Low Fire.zip",
-            "url": "https://cdn.modrinth.com/data/1jZGHJ05/versions/RP4ozzMC/Low%20Fire.zip",
-            "sha1": "0f8e2e5f6eb9f1e2fe35da7a7a0a355760998021",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "Low Fire"
-        },
-        {
-            "name": "Low Shield.zip",
-            "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/4LeYKTYX/Low%20Shield.zip",
-            "sha1": "4b843b57dd0883fae0cdfece453ad359e1088d68",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "Low Shield"
-        },
-        {
-            "name": "qrafty's-capitalized-font-4.1.zip",
-            "url": "https://cdn.modrinth.com/data/FA4ebMMU/versions/OfUda66d/qrafty%27s-capitalized-font-4.1.zip",
-            "sha1": "26ec39bbd57936d7a1356218cff71b2eaef22b8e",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "qrafty's Capitalized Font"
-        },
-        {
-            "name": "§a§lVocal Villagers §r§71.5.zip",
-            "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/dYoh6GWk/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.5.zip",
-            "sha1": "1f1022ee1a87b6524dce5fa7b6c51188ea161d38",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "Vocal Villagers"
-        },
-        {
-            "name": "Default HD 512x Demo 1.5.2.7.zip",
-            "url": "https://cdn.modrinth.com/data/Vo7pxueF/versions/l4pMNHhl/Default%20HD%20512x%20Demo%201.5.2.7.zip",
-            "sha1": "adbc24be979da569f30bd2e63fb1530b727cc907",
-            "file_type": "resourcepack",
-            "target_profiles": [
-                "vanilla"
-            ],
-            "display_name": "Default HD 512x"
         }
     ]
 }
