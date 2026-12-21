@@ -1815,15 +1815,18 @@
                     ]
                 },
                 {
-                    "name": "ornithe-standard-libraries-0.27.0.jar",
-                    "url": "https://cdn.modrinth.com/data/EHGtwpJv/versions/ZiTNH2da/ornithe-standard-libraries-0.27.0.jar",
-                    "sha1": "607d24e1414a500b1189ceee4234809090172472",
+                    "name": "ornithe-standard-libraries-0.28.0.jar",
+                    "url": "https://cdn.modrinth.com/data/EHGtwpJv/versions/k2srwhb5/ornithe-standard-libraries-0.28.0.jar",
+                    "sha1": "48e4285a9fa654bf7f56c5884baa6bae5d66fa03",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "ornithe-standard-libraries-0.27.0.jar"
+                    ]
                 },
                 {
                     "name": "chatting-3.2.8+1.8.9.jar",
@@ -1998,9 +2001,9 @@
                     ]
                 },
                 {
-                    "name": "argentum-1.3.1.jar",
-                    "url": "https://cdn.modrinth.com/data/QRMV06RW/versions/VJAbZpdz/argentum-1.3.1.jar",
-                    "sha1": "48db746df96700768e44e209bef88575877776f2",
+                    "name": "argentum-1.3.2.jar",
+                    "url": "https://cdn.modrinth.com/data/QRMV06RW/versions/Cwu0SPxm/argentum-1.3.2.jar",
+                    "sha1": "3223e4ce2dcec4593198f0f6b461dc4532ec80e8",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2008,7 +2011,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "argentum-1.2.0.jar"
+                        "argentum-1.2.0.jar",
+                        "argentum-1.3.1.jar"
                     ]
                 },
                 {
@@ -2109,9 +2113,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.10+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/tsrDbpw3/polyplus-2.7.10%2B1.8.9.jar",
-                    "sha1": "70751800c61d43161731fdf6607e0eab5d83c398",
+                    "name": "polyplus-2.7.11+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iiKIy6Tc/polyplus-2.7.11%2B1.8.9.jar",
+                    "sha1": "ef5d4d3f4d386b8a5f99b05907e978f780466b40",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2126,13 +2130,14 @@
                         "polyplus-2.7.2+1.8.9.jar",
                         "polyplus-2.7.5+1.8.9.jar",
                         "polyplus-2.7.6+1.8.9.jar",
-                        "polyplus-2.7.7+1.8.9.jar"
+                        "polyplus-2.7.7+1.8.9.jar",
+                        "polyplus-2.7.10+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "cera-1.3.1.jar",
-                    "url": "https://cdn.modrinth.com/data/z4ctq7MO/versions/ud5ZTyZL/cera-1.3.1.jar",
-                    "sha1": "e584fe4c036695320506326652d4b99a52f357e2",
+                    "name": "cera-1.3.2.jar",
+                    "url": "https://cdn.modrinth.com/data/z4ctq7MO/versions/z9XqHPX4/cera-1.3.2.jar",
+                    "sha1": "f49da89a89ddd89abad240517403371e998f44e0",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2140,7 +2145,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "cera-1.2.0.jar"
+                        "cera-1.2.0.jar",
+                        "cera-1.3.1.jar"
                     ]
                 },
                 {
