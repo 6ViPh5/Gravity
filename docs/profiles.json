@@ -7192,10 +7192,10 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-1.14.0-1.8.9_ornithe.jar",
+            "name": "ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
             "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.14.0-1.8.9_ornithe.jar",
-            "sha1": "589737993bd8172a0190f6b72729c77a803b5e2d",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
+            "sha1": "b04f3ee8f5e43fa3b162981b50bb72fe1acabb33",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
