@@ -2055,15 +2055,18 @@
                     ]
                 },
                 {
-                    "name": "chattweaks-1.2.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/Nfd8FDMk/chattweaks-1.2.5%2B1.8.9.jar",
-                    "sha1": "6c3fe94a3f5cbfb0f4cfb66a5177b33890aed422",
+                    "name": "chattweaks-1.2.7+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/RfJL7Zhe/chattweaks-1.2.7%2B1.8.9.jar",
+                    "sha1": "0c088215d5e3531d99a4191abb256d65f1383847",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "chattweaks-1.2.5+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "freelook-ornithe-3.0.0+1.8.9.jar",
@@ -2113,9 +2116,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyplus-2.7.11+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iiKIy6Tc/polyplus-2.7.11%2B1.8.9.jar",
-                    "sha1": "ef5d4d3f4d386b8a5f99b05907e978f780466b40",
+                    "name": "polyplus-2.7.12+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/AXLzeaSq/polyplus-2.7.12%2B1.8.9.jar",
+                    "sha1": "3cc31f41a77a9de3e1e84490fc70cabe3d1039e0",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2131,7 +2134,8 @@
                         "polyplus-2.7.5+1.8.9.jar",
                         "polyplus-2.7.6+1.8.9.jar",
                         "polyplus-2.7.7+1.8.9.jar",
-                        "polyplus-2.7.10+1.8.9.jar"
+                        "polyplus-2.7.10+1.8.9.jar",
+                        "polyplus-2.7.11+1.8.9.jar"
                     ]
                 },
                 {
@@ -2251,15 +2255,11 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "ViPhClient-2.6.1-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.6.1-1.8.9_ornithe.jar",
-                    "sha1": "e4356da18f2f2fe42a776ce5cfed8f956bfbac71",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient-2.6.1-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "ViPhClient-2.7.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.7.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.7.0-1.8.9_ornithe.jar",
+                    "sha1": "f71321d93609374237d1aa5c8e593614589573ec",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6714,7 +6714,7 @@
             "target_profiles": [
                 "pvp1.8.9"
             ],
-            "display_name": "Dupe Click [RIESGO DE BAN | TEST]",
+            "display_name": "ViPhClient2",
             "req_user_type": "exclusive",
             "dependencies": null,
             "allowed_users": [
