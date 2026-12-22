@@ -6715,15 +6715,15 @@
             "sha1": "86bc14f0511bd4bb6bd554c9cec6b9aca0c61c6f",
             "file_type": "mod",
             "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
             "display_name": "ViPhClient2",
             "req_user_type": "exclusive",
             "dependencies": null,
             "allowed_users": [
                 "6ViPh5",
                 "PabloR__"
-            ],
-            "target_profiles": [
-                "pvp1.8.9"
             ]
         },
         {
@@ -6815,6 +6815,20 @@
                 "pvp1.8.9"
             ],
             "display_name": "LegacyEntityGlow",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
+            "name": "ViPhVisuals-1.12.0-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.12.0-1.8.9_ornithe.jar",
+            "sha1": "94b2b49bacfa30dbf4e47eb7fdc975356df921e3",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
@@ -7190,16 +7204,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "ViPhVisuals-1.12.0-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals-1.12.0-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.12.0-1.8.9_ornithe.jar",
-            "sha1": "94b2b49bacfa30dbf4e47eb7fdc975356df921e3",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
