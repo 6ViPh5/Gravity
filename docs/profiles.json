@@ -1769,9 +1769,9 @@
                     ]
                 },
                 {
-                    "name": "vanillahud-3.5.25+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/aJTWYBaz/vanillahud-3.5.25%2B1.8.9.jar",
-                    "sha1": "796de1acccad170b4c7533b9768ff0395c769886",
+                    "name": "vanillahud-3.5.26+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/h5H1FeXf/vanillahud-3.5.26%2B1.8.9.jar",
+                    "sha1": "727f44777dcffbe33ce623f1a8bcf78b36fdd2f9",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1779,7 +1779,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "vanillahud-3.5.22+1.8.9.jar"
+                        "vanillahud-3.5.22+1.8.9.jar",
+                        "vanillahud-3.5.25+1.8.9.jar"
                     ]
                 },
                 {
@@ -2256,15 +2257,11 @@
                     ]
                 },
                 {
-                    "name": "ViPhClient-2.7.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.7.0-1.8.9_ornithe.jar",
-                    "sha1": "f71321d93609374237d1aa5c8e593614589573ec",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient-2.7.0-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "ViPhClient-2.9.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.9.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.9.0-1.8.9_ornithe.jar",
+                    "sha1": "0f048294163867c3ae3ac2c05f110eab2b7a27b2",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6836,6 +6833,20 @@
             "allowed_users": null
         },
         {
+            "name": "ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
+            "sha1": "91fdd2e0498a1c13c3ab3e73c7646137be9e4325",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -7207,16 +7218,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
-            "sha1": "91fdd2e0498a1c13c3ab3e73c7646137be9e4325",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
