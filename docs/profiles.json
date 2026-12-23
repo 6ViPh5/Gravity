@@ -2167,9 +2167,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "bettergamma-2.4.1+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/DNj4EjCS/bettergamma-2.4.1%2B1.8.9.jar",
-                    "sha1": "38e960c2464e86cd32fef8b75d73631ec354711b",
+                    "name": "bettergamma-2.5.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/grsYIW8Z/bettergamma-2.5.0%2B1.8.9.jar",
+                    "sha1": "d91358c4508de8cdfce3244f4c263e009358116d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2180,7 +2180,8 @@
                         "bettergamma-2.3.3+1.8.9.jar",
                         "bettergamma-2.3.4+1.8.9.jar",
                         "bettergamma-2.3.5+1.8.9.jar",
-                        "bettergamma-2.4.0+1.8.9.jar"
+                        "bettergamma-2.4.0+1.8.9.jar",
+                        "bettergamma-2.4.1+1.8.9.jar"
                     ]
                 },
                 {
@@ -2257,10 +2258,10 @@
                     ]
                 },
                 {
-                    "name": "ViPhClient-2.9.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.9.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.9.0-1.8.9_ornithe.jar",
-                    "sha1": "0f048294163867c3ae3ac2c05f110eab2b7a27b2",
+                    "name": "ViPhClient-2.10.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.10.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.10.0-1.8.9_ornithe.jar",
+                    "sha1": "49f0106c75603ebcd1d50896c4a8532b93ea4614",
                     "file_type": "mod"
                 }
             ],
