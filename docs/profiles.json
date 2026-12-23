@@ -1879,9 +1879,9 @@
                     ]
                 },
                 {
-                    "name": "polynametag-1.5.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/qparBfnm/polynametag-1.5.0%2B1.8.9.jar",
-                    "sha1": "c010ae393ee22b2a982f495c63984fa9dfd10fe3",
+                    "name": "polynametag-1.5.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/tN3Yy2Rv/polynametag-1.5.1%2B1.8.9.jar",
+                    "sha1": "54318c51a1d8140077cf2649ab177351b73df8b8",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1889,7 +1889,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "polynametag-1.4.0+1.8.9.jar"
+                        "polynametag-1.4.0+1.8.9.jar",
+                        "polynametag-1.5.0+1.8.9.jar"
                     ]
                 },
                 {
@@ -6793,9 +6794,9 @@
             "allowed_users": null
         },
         {
-            "name": "packs-1.1.2+ornithe-1.8.9.jar",
-            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/Cc6Eh6Sx/packs-1.1.2%2Bornithe-1.8.9.jar",
-            "sha1": "147f59ae26010cfe07a16fc0a33cffe0b9a05a8b",
+            "name": "packs-1.2.0+ornithe-1.8.9.jar",
+            "url": "https://cdn.modrinth.com/data/luIt8aWe/versions/3ef8DMot/packs-1.2.0%2Bornithe-1.8.9.jar",
+            "sha1": "4aa889eae8c400b7e7cab6410799dd1b32d2a90e",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -6806,7 +6807,8 @@
             "dependencies": null,
             "allowed_users": null,
             "replaces": [
-                "packs-1.1.1+ornithe-1.8.9.jar"
+                "packs-1.1.1+ornithe-1.8.9.jar",
+                "packs-1.1.2+ornithe-1.8.9.jar"
             ]
         },
         {
