@@ -3236,9 +3236,9 @@
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.6.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/qRVDJ89o/collective-26.3.0-9.6.jar",
-                    "sha1": "f8fc34d04249d2894f46cce3bc5dc1ad56f9a8c5",
+                    "name": "collective-26.3.0-9.7.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/CWNvOkjf/collective-26.3.0-9.7.jar",
+                    "sha1": "c6b2eb4a3121c61042d4a8da13e4e2697832ba2c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3268,7 +3268,8 @@
                         "collective-26.3.0-9.1.jar",
                         "collective-26.3.0-9.2.jar",
                         "collective-26.3.0-9.4.jar",
-                        "collective-26.3.0-9.5.jar"
+                        "collective-26.3.0-9.5.jar",
+                        "collective-26.3.0-9.6.jar"
                     ]
                 },
                 {
@@ -3586,9 +3587,9 @@
                     "pack_mode": "forced"
                 },
                 {
-                    "name": "asphodel_api-1.4.5+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/qbUNlHoj/asphodel_api-1.4.5%2B26.3-fabric.jar",
-                    "sha1": "421a37158689e23095286bd8ef6ac633355841f2",
+                    "name": "asphodel_api-1.5.0+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Fz4cBRNV/asphodel_api-1.5.0%2B26.3-fabric.jar",
+                    "sha1": "527781f851169a32a85d64c4e36c02603dbccb47",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Asphodel API",
@@ -3599,13 +3600,14 @@
                         "asphodel_api-1.4.1+26.3-fabric.jar",
                         "asphodel_api-1.4.2+26.3-fabric.jar",
                         "asphodel_api-1.4.3+26.3-fabric.jar",
-                        "asphodel_api-1.4.4+26.3-fabric.jar"
+                        "asphodel_api-1.4.4+26.3-fabric.jar",
+                        "asphodel_api-1.4.5+26.3-fabric.jar"
                     ]
                 },
                 {
-                    "name": "grabvillager-1.1.0-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/sm5NV3H5/grabvillager-1.1.0-26.3.jar",
-                    "sha1": "34b3db4b610c53d7360967f2ca7f9daea3838736",
+                    "name": "grabvillager-2.0.0-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/FJX2GwgJ/versions/PntxQtFt/grabvillager-2.0.0-26.3.jar",
+                    "sha1": "fd27d3f3c850c23597d93b0fdfe8674eafe0f01b",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Grab Villager",
@@ -3613,7 +3615,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "grabvillager-1.0.13-26.3.jar"
+                        "grabvillager-1.0.13-26.3.jar",
+                        "grabvillager-1.1.0-26.3.jar"
                     ]
                 },
                 {
@@ -3813,9 +3816,9 @@
                     "pack_mode": "forced"
                 },
                 {
-                    "name": "havingablast-0.2.17-26.3-fabric.jar",
-                    "url": "https://edge.forgecdn.net/files/10108/246/havingablast-0.2.17-26.3-fabric.jar",
-                    "sha1": "f6c639663a48e933793b3369819866efe31832fc",
+                    "name": "havingablast-1.0.0-26.3-fabric.jar",
+                    "url": "https://edge.forgecdn.net/files/10527/271/havingablast-1.0.0-26.3-fabric.jar",
+                    "sha1": "199c3da6d287ecdbe7dbe6ff193c3ce48bc59f88",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Having a Blast",
@@ -3825,7 +3828,8 @@
                     "replaces": [
                         "havingablast-0.2.9-26.3-fabric.jar",
                         "havingablast-0.2.11-26.3-fabric.jar",
-                        "havingablast-0.2.13-26.3-fabric.jar"
+                        "havingablast-0.2.13-26.3-fabric.jar",
+                        "havingablast-0.2.17-26.3-fabric.jar"
                     ]
                 },
                 {
@@ -6820,6 +6824,20 @@
             "allowed_users": null
         },
         {
+            "name": "ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
+            "sha1": "6e35ca70630259a76d6a6c802db71ecdeff06cae",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -7190,16 +7208,6 @@
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
-        },
-        {
-            "name": "ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.15.2-1.8.9_ornithe.jar",
-            "sha1": "6e35ca70630259a76d6a6c802db71ecdeff06cae",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
