@@ -6842,7 +6842,10 @@
             "display_name": "LegacyEntityGlow",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "incompatible_with": [
+                "a3e42f5d4bb06bde16cceb897410cac1217eadfc"
+            ]
         },
         {
             "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
@@ -6856,7 +6859,28 @@
             "display_name": null,
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null
+            "allowed_users": null,
+            "incompatible_with": [
+                "a3e42f5d4bb06bde16cceb897410cac1217eadfc"
+            ]
+        },
+        {
+            "name": "ViPhVisuals-1.35.1-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.35.1-1.8.9_ornithe.jar",
+            "sha1": "a3e42f5d4bb06bde16cceb897410cac1217eadfc",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "incompatible_with": [
+                "aaeda3007b3a2e22b60832ab14a3060213f90e14",
+                "d1beee4d1228d2db80d2b588d8dccca9b90288e3"
+            ]
         },
         {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
@@ -7260,16 +7284,6 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
-        },
-        {
-            "name": "ViPhVisuals-1.35.1-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.35.1-1.8.9_ornithe.jar",
-            "sha1": "a3e42f5d4bb06bde16cceb897410cac1217eadfc",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
