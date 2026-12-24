@@ -2260,15 +2260,11 @@
                     ]
                 },
                 {
-                    "name": "ViPhClient-2.10.1-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.10.1-1.8.9_ornithe.jar",
-                    "sha1": "74bcfc0887d3536c3b1da9e5e2f435426090fcd5",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient-2.10.1-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "ViPhClient-2.15.2-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.15.2-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.15.2-1.8.9_ornithe.jar",
+                    "sha1": "2cdd925c8bd96dc5205e488a773a572e1d399b3c",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6843,20 +6839,6 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.17.1-1.8.9_ornithe.jar",
-            "sha1": "91fdd2e0498a1c13c3ab3e73c7646137be9e4325",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ViPhVisuals",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -7234,22 +7216,40 @@
             "url": "https://cdn.modrinth.com/data/sphlKNbh/versions/4ZRZrqtp/LivingWind-ClientEdition-Fabric-26.3.x-v1.5.1.1.jar",
             "sha1": "0a730fe6a77a94d75c0bb82d75ba9abbc2f85fa3",
             "file_type": "mod",
+            "install_path": null,
             "target_profiles": [
                 "srvsurv"
             ],
-            "display_name": "Living Wind: Client Edition"
+            "display_name": "Living Wind: Client Edition",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
         },
         {
             "name": "2D Functional blocks v1.2.zip",
             "url": "https://cdn.modrinth.com/data/fPiYqgG3/versions/P6rtvOKj/2D%20Functional%20blocks%20v1.2.zip",
             "sha1": "f78e66332e56b9d996e1fd156bf962edc7f18e3e",
             "file_type": "resourcepack",
+            "install_path": null,
             "target_profiles": [
                 "srvsurv"
             ],
             "display_name": "2D Functional Blocks",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
+        },
+        {
+            "name": "ViPhVisuals-1.33.1-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.33.1-1.8.9_ornithe.jar",
+            "sha1": "8017d1cab047ace23fdb2565b323cfa2ac301cab",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
