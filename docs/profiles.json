@@ -2289,15 +2289,11 @@
                     ]
                 },
                 {
-                    "name": "ViPhClient-2.15.2-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.15.2-1.8.9_ornithe.jar",
-                    "sha1": "2cdd925c8bd96dc5205e488a773a572e1d399b3c",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient-2.15.2-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
+                    "name": "ViPhClient-2.16.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.16.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.16.0-1.8.9_ornithe.jar",
+                    "sha1": "ed0dd4b409886aab87265827f65d0c270d265e7a",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6842,28 +6838,7 @@
             "display_name": "LegacyEntityGlow",
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "8017d1cab047ace23fdb2565b323cfa2ac301cab"
-            ]
-        },
-        {
-            "name": "ViPhVisuals-1.33.1-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.33.1-1.8.9_ornithe.jar",
-            "sha1": "8017d1cab047ace23fdb2565b323cfa2ac301cab",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ViPhVisuals",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "aaeda3007b3a2e22b60832ab14a3060213f90e14",
-                "d1beee4d1228d2db80d2b588d8dccca9b90288e3"
-            ]
+            "allowed_users": null
         },
         {
             "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
@@ -6877,10 +6852,7 @@
             "display_name": null,
             "req_user_type": null,
             "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "8017d1cab047ace23fdb2565b323cfa2ac301cab"
-            ]
+            "allowed_users": null
         },
         {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
@@ -7284,6 +7256,16 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
+        },
+        {
+            "name": "ViPhVisuals-1.35.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.35.0-1.8.9_ornithe.jar",
+            "sha1": "15d622601eb34b25d797a8194dca2bce80d26da2",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
