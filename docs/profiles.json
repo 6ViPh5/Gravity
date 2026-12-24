@@ -948,9 +948,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2.6+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/DlFLnWa6/matlib-1.0.2.6%2B1.21.11-fabric.jar",
-                    "sha1": "902e2ef11946ae4f1eb1f8984d4b2447914fd6aa",
+                    "name": "matlib-1.0.3+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/ocBCTIDb/matlib-1.0.3%2B1.21.11-fabric.jar",
+                    "sha1": "e31e015be43815086de99ba10801bf2a384163f3",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -963,7 +963,8 @@
                         "matlib-1.0.0+1.21.11-fabric.jar",
                         "matlib-1.0.1+1.21.11-fabric.jar",
                         "matlib-1.0.2+1.21.11-fabric.jar",
-                        "matlib-1.0.2.3+1.21.11-fabric.jar"
+                        "matlib-1.0.2.3+1.21.11-fabric.jar",
+                        "matlib-1.0.2.6+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -1348,9 +1349,9 @@
                     ]
                 },
                 {
-                    "name": "matlib-1.0.2.6+1.21.11-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/DlFLnWa6/matlib-1.0.2.6%2B1.21.11-fabric.jar",
-                    "sha1": "902e2ef11946ae4f1eb1f8984d4b2447914fd6aa",
+                    "name": "matlib-1.0.3+1.21.11-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/gnefBeV1/versions/ocBCTIDb/matlib-1.0.3%2B1.21.11-fabric.jar",
+                    "sha1": "e31e015be43815086de99ba10801bf2a384163f3",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1363,7 +1364,8 @@
                         "matlib-1.0.0+1.21.11-fabric.jar",
                         "matlib-1.0.1+1.21.11-fabric.jar",
                         "matlib-1.0.2+1.21.11-fabric.jar",
-                        "matlib-1.0.2.3+1.21.11-fabric.jar"
+                        "matlib-1.0.2.3+1.21.11-fabric.jar",
+                        "matlib-1.0.2.6+1.21.11-fabric.jar"
                     ]
                 },
                 {
@@ -6836,6 +6838,23 @@
             ]
         },
         {
+            "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
+            "url": "https://cdn.modrinth.com/data/LznSKlJO/versions/u4rrfSE8/HealthVignette-2.3.0-1.8.9_ornithe.jar",
+            "sha1": "aaeda3007b3a2e22b60832ab14a3060213f90e14",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": null,
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null,
+            "incompatible_with": [
+                "8017d1cab047ace23fdb2565b323cfa2ac301cab"
+            ]
+        },
+        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -7237,23 +7256,6 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
-        },
-        {
-            "name": "HealthVignette-2.3.0-1.8.9_ornithe.jar",
-            "url": "https://cdn.modrinth.com/data/LznSKlJO/versions/u4rrfSE8/HealthVignette-2.3.0-1.8.9_ornithe.jar",
-            "sha1": "aaeda3007b3a2e22b60832ab14a3060213f90e14",
-            "file_type": "mod",
-            "install_path": null,
-            "display_name": null,
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null,
-            "incompatible_with": [
-                "8017d1cab047ace23fdb2565b323cfa2ac301cab"
-            ],
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
