@@ -3057,9 +3057,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diorama-0.15.1+26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/ZXCF8uJP/diorama-0.15.1%2B26.3.jar",
-                    "sha1": "dbd2dfae3767d314fb715b211cc52269ea8b6577",
+                    "name": "diorama-0.16.0+26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/6rh5modQ/diorama-0.16.0%2B26.3.jar",
+                    "sha1": "5f16c8b6e17bfa660cef30351a370a0a5c885613",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Diorama",
@@ -3080,7 +3080,8 @@
                         "diorama-0.10.2+26.3.jar",
                         "diorama-0.11.0+26.3.jar",
                         "diorama-0.13.0+26.3.jar",
-                        "diorama-0.14.0+26.3.jar"
+                        "diorama-0.14.0+26.3.jar",
+                        "diorama-0.15.1+26.3.jar"
                     ]
                 },
                 {
@@ -5605,9 +5606,9 @@
             "allowed_users": null
         },
         {
-            "name": "diorama-0.15.1+26.3.jar",
-            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/ZXCF8uJP/diorama-0.15.1%2B26.3.jar",
-            "sha1": "dbd2dfae3767d314fb715b211cc52269ea8b6577",
+            "name": "diorama-0.16.0+26.3.jar",
+            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/6rh5modQ/diorama-0.16.0%2B26.3.jar",
+            "sha1": "5f16c8b6e17bfa660cef30351a370a0a5c885613",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5631,7 +5632,8 @@
                 "diorama-0.10.2+26.3.jar",
                 "diorama-0.11.0+26.3.jar",
                 "diorama-0.13.0+26.3.jar",
-                "diorama-0.14.0+26.3.jar"
+                "diorama-0.14.0+26.3.jar",
+                "diorama-0.15.1+26.3.jar"
             ]
         },
         {
