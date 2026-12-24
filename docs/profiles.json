@@ -1655,9 +1655,9 @@
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.5+1.21.11.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/4M4IDbuW/evergreenhud-3.10.5%2B1.21.11.jar",
-                    "sha1": "15a99385c6c395b1cbe7413b7fa5f95957caba88",
+                    "name": "evergreenhud-3.10.6+1.21.11.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/XGxc8bFs/evergreenhud-3.10.6%2B1.21.11.jar",
+                    "sha1": "6437e8a73bc7b0ef994c0f3f993b448dc858940d",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "EvergreenHUD (FPS / CPS / Keystrokes HUD)",
@@ -1678,7 +1678,8 @@
                         "evergreenhud-3.10.1+1.21.11.jar",
                         "evergreenhud-3.10.2+1.21.11.jar",
                         "evergreenhud-3.10.3+1.21.11.jar",
-                        "evergreenhud-3.10.4+1.21.11.jar"
+                        "evergreenhud-3.10.4+1.21.11.jar",
+                        "evergreenhud-3.10.5+1.21.11.jar"
                     ]
                 },
                 {
@@ -1772,9 +1773,9 @@
                     ]
                 },
                 {
-                    "name": "vanillahud-3.5.26+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/h5H1FeXf/vanillahud-3.5.26%2B1.8.9.jar",
-                    "sha1": "727f44777dcffbe33ce623f1a8bcf78b36fdd2f9",
+                    "name": "vanillahud-3.5.27+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/Z19zo37b/vanillahud-3.5.27%2B1.8.9.jar",
+                    "sha1": "683b9a2ae8219b176f3e8926d29f2680cbf97510",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1783,7 +1784,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "vanillahud-3.5.22+1.8.9.jar",
-                        "vanillahud-3.5.25+1.8.9.jar"
+                        "vanillahud-3.5.25+1.8.9.jar",
+                        "vanillahud-3.5.26+1.8.9.jar"
                     ]
                 },
                 {
@@ -1833,26 +1835,32 @@
                     ]
                 },
                 {
-                    "name": "chatting-3.2.8+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/nna6mwUl/chatting-3.2.8%2B1.8.9.jar",
-                    "sha1": "2b990438497779cfd81ba86c1c215134d98cfed2",
+                    "name": "chatting-3.2.10+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/D1Wkn0St/chatting-3.2.10%2B1.8.9.jar",
+                    "sha1": "0327a907dd6705a0861cefd76ce5f0b5b9f1253f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "chatting-3.2.8+1.8.9.jar"
+                    ]
                 },
                 {
-                    "name": "polysprint-1.3.8+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/JfTjwJ8J/polysprint-1.3.8%2B1.8.9.jar",
-                    "sha1": "db6112444d11569e65f5c2b59270335d2c1a8e4d",
+                    "name": "polysprint-1.3.9+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/Ff2jwx18/polysprint-1.3.9%2B1.8.9.jar",
+                    "sha1": "6eee22f39c97d9ba5c46635464a4c58f13e72c04",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polysprint-1.3.8+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "CrashPatch-2.3.3+1.8.9.jar",
@@ -1883,9 +1891,9 @@
                     ]
                 },
                 {
-                    "name": "polynametag-1.5.2+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/pn6U3J95/polynametag-1.5.2%2B1.8.9.jar",
-                    "sha1": "701b264c12450f86eba6034f60b3220c7352b520",
+                    "name": "polynametag-1.5.3+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/8JH7pAIi/polynametag-1.5.3%2B1.8.9.jar",
+                    "sha1": "640f2f37e8f500c39a89eea154e194efa64c0530",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1895,13 +1903,14 @@
                     "replaces": [
                         "polynametag-1.4.0+1.8.9.jar",
                         "polynametag-1.5.0+1.8.9.jar",
-                        "polynametag-1.5.1+1.8.9.jar"
+                        "polynametag-1.5.1+1.8.9.jar",
+                        "polynametag-1.5.2+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "evergreenhud-3.10.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/DPC2lQJA/evergreenhud-3.10.5%2B1.8.9.jar",
-                    "sha1": "3ed87050147e1e779a3864acd743d0c765fe50c4",
+                    "name": "evergreenhud-3.10.6+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/mFutk3mg/evergreenhud-3.10.6%2B1.8.9.jar",
+                    "sha1": "02bd8a429993771fe7a00e86d750095b189c1063",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1910,7 +1919,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "evergreenhud-3.10.3+1.8.9.jar",
-                        "evergreenhud-3.10.4+1.8.9.jar"
+                        "evergreenhud-3.10.4+1.8.9.jar",
+                        "evergreenhud-3.10.5+1.8.9.jar"
                     ]
                 },
                 {
@@ -1940,9 +1950,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "polyhitbox-1.5.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/j412Pw57/polyhitbox-1.5.0%2B1.8.9.jar",
-                    "sha1": "9cae06a5d7665f08031fe75aea83f4bcb8f4d9b2",
+                    "name": "polyhitbox-1.5.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Mptc0jo6/versions/pGdqryS5/polyhitbox-1.5.1%2B1.8.9.jar",
+                    "sha1": "73a9fd89aa0d6547d680b9add120f37cbb624290",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1952,13 +1962,14 @@
                     "replaces": [
                         "polyhitbox-1.4.5+1.8.9.jar",
                         "polyhitbox-1.4.7+1.8.9.jar",
-                        "polyhitbox-1.4.8+1.8.9.jar"
+                        "polyhitbox-1.4.8+1.8.9.jar",
+                        "polyhitbox-1.5.0+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "damagetint-3.8.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/2RCPd5sp/damagetint-3.8.0%2B1.8.9.jar",
-                    "sha1": "b6bfbd58afc45a1b93ae64489b3caa93bac723e7",
+                    "name": "damagetint-3.9.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/4UK7xNMP/damagetint-3.9.0%2B1.8.9.jar",
+                    "sha1": "b0b1f769ff15cc4e0400dcdcdc25d266879aeee4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1966,30 +1977,37 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "damagetint-3.7.4+1.8.9.jar"
+                        "damagetint-3.7.4+1.8.9.jar",
+                        "damagetint-3.8.0+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "polytime-1.3.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/bmtMI7Yn/polytime-1.3.5%2B1.8.9.jar",
-                    "sha1": "15b1ad526ff9b7fec67d8c528225586173d1159c",
+                    "name": "polytime-1.4.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/9eNbff2A/polytime-1.4.0%2B1.8.9.jar",
+                    "sha1": "7076868d2ac6912c4f8d480fd50df70754a3d1f9",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polytime-1.3.5+1.8.9.jar"
+                    ]
                 },
                 {
-                    "name": "behindyouv3-3.5.3+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/MLafWfJY/behindyouv3-3.5.3%2B1.8.9.jar",
-                    "sha1": "a35d6a52cebd4a0750a158e1591db30b297de216",
+                    "name": "behindyouv3-3.5.5+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/OMTrBJyl/behindyouv3-3.5.5%2B1.8.9.jar",
+                    "sha1": "7a20be9d17fe749b47a6be58d9de478831248805",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "behindyouv3-3.5.3+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "Polydium-1.4.47.jar",
@@ -2022,15 +2040,18 @@
                     ]
                 },
                 {
-                    "name": "colorsaturation-1.3.5+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/9tNnsbor/colorsaturation-1.3.5%2B1.8.9.jar",
-                    "sha1": "9c08c1fbe39b1fd040694414da14b9c45b046ed1",
+                    "name": "colorsaturation-1.3.7+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/L76FmLj8/colorsaturation-1.3.7%2B1.8.9.jar",
+                    "sha1": "915b5440ee25ff56ba4d789c55df2a9f39d93166",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "colorsaturation-1.3.5+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "polyweather-1.3.5+1.8.9.jar",
@@ -2047,9 +2068,9 @@
                     ]
                 },
                 {
-                    "name": "polycrosshair-2.1.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/p6b7w0Ur/polycrosshair-2.1.0%2B1.8.9.jar",
-                    "sha1": "0a6628c44e756849643fedd794a127586c33de09",
+                    "name": "polycrosshair-2.1.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/obfJASPU/versions/GI8iV9qt/polycrosshair-2.1.1%2B1.8.9.jar",
+                    "sha1": "d54a8aab79a92a0694a8ab5f90e1e2800e26b051",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2057,7 +2078,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "polycrosshair-2.0.14+1.8.9.jar"
+                        "polycrosshair-2.0.14+1.8.9.jar",
+                        "polycrosshair-2.1.0+1.8.9.jar"
                     ]
                 },
                 {
@@ -2086,15 +2108,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "soundtweaks-1.0.2+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/7hJZhArg/versions/7m7R8syM/soundtweaks-1.0.2%2B1.8.9.jar",
-                    "sha1": "e2a8b8b9a06599dac52455531bb0bc23a0847946",
+                    "name": "soundtweaks-1.0.4+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/7hJZhArg/versions/zueZVjzz/soundtweaks-1.0.4%2B1.8.9.jar",
+                    "sha1": "9a6e101a2901db389038e4926063293514ce6d40",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "soundtweaks-1.0.2+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "glintcolorizer-3.0.5+1.8.9.jar",
@@ -2200,9 +2225,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "LegacySkinLayers-1.1.0.jar",
-                    "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/s93rClPj/LegacySkinLayers-1.1.0.jar",
-                    "sha1": "1907ea7766cb7b5bc4409c9546b70a25fcf3480a",
+                    "name": "LegacySkinLayers-1.1.1.jar",
+                    "url": "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/RUUWWrjV/LegacySkinLayers-1.1.1.jar",
+                    "sha1": "14bc4e0c3d416d153d2f0fbc3eb7c2c67d196773",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Legacy 3D Skin Layers",
@@ -2210,7 +2235,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "LegacySkinLayers-1.0.2.jar"
+                        "LegacySkinLayers-1.0.2.jar",
+                        "LegacySkinLayers-1.1.0.jar"
                     ]
                 },
                 {
@@ -2225,9 +2251,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "chattweaks-1.2.7+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/RfJL7Zhe/chattweaks-1.2.7%2B1.8.9.jar",
-                    "sha1": "0c088215d5e3531d99a4191abb256d65f1383847",
+                    "name": "chattweaks-1.2.8+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/JG92NxUF/chattweaks-1.2.8%2B1.8.9.jar",
+                    "sha1": "f5b66af7a7ef274cb750c19bc48bac4722a207dd",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2235,7 +2261,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "chattweaks-1.2.5+1.8.9.jar"
+                        "chattweaks-1.2.5+1.8.9.jar",
+                        "chattweaks-1.2.7+1.8.9.jar"
                     ]
                 },
                 {
@@ -5016,9 +5043,9 @@
             ]
         },
         {
-            "name": "AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar",
-            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/aYoFUNfX/AccurateBlockPlacement-Reborn-1.4.11%2Bmc-26.3-26.4.jar",
-            "sha1": "5ed804d770af2e4733c9e7538f9ea738dcce57d8",
+            "name": "AccurateBlockPlacement-Reborn-1.4.12+mc-26.3-26.4.jar",
+            "url": "https://cdn.modrinth.com/data/kzwxhsjp/versions/FTV40dbO/AccurateBlockPlacement-Reborn-1.4.12%2Bmc-26.3-26.4.jar",
+            "sha1": "320bc15a846f040c3dd65f565a49d90e57732c65",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5032,7 +5059,8 @@
                 "AccurateBlockPlacement-Reborn-1.4.7+mc-26.3.jar",
                 "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar",
                 "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
-                "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar"
+                "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar",
+                "AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar"
             ]
         },
         {
