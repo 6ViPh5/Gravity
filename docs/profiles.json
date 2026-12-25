@@ -339,9 +339,9 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.21-build.2.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
-                    "sha1": "c5d8ef1c55daa321c7ec880e111376400d6d1c7b",
+                    "name": "modernfix-fabric-5.29.1-build.2+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ePSrE1Ng/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar",
+                    "sha1": "47993b3205b58d78c0c574d240d7c3e8706051a2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
@@ -350,7 +350,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "modernfix-5.27.20-build.2.jar",
-                        "modernfix-5.27.21-build.1.jar"
+                        "modernfix-5.27.21-build.1.jar",
+                        "modernfix-5.27.21-build.2.jar"
                     ]
                 },
                 {
@@ -1683,9 +1684,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.21.11-fabric-1.12.1.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/PMvxjaqv/OneConfig-1.21.11-fabric-1.12.1.jar",
-                    "sha1": "a776c930da6087ce19e4829e20c0e8a50cea2b5f",
+                    "name": "OneConfig-1.21.11-fabric-1.13.0.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/Qd3I7v58/OneConfig-1.21.11-fabric-1.13.0.jar",
+                    "sha1": "b7345e938b83dcc2e9ff194ce9d49497d1967540",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1712,13 +1713,14 @@
                         "OneConfig-1.21.11-fabric-1.11.0.jar",
                         "OneConfig-1.21.11-fabric-1.11.1.jar",
                         "OneConfig-1.21.11-fabric-1.11.2.jar",
-                        "OneConfig-1.21.11-fabric-1.12.0.jar"
+                        "OneConfig-1.21.11-fabric-1.12.0.jar",
+                        "OneConfig-1.21.11-fabric-1.12.1.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.21.11-fabric-3.2.2.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/FGlzmysW/polycompose-1.21.11-fabric-3.2.2.jar",
-                    "sha1": "2421b645556b1fc6c1562a3005a4987372a4b9d8",
+                    "name": "polycompose-1.21.11-fabric-3.3.0.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/NXFq3Q3b/polycompose-1.21.11-fabric-3.3.0.jar",
+                    "sha1": "5936e8fa192fe1be015713c80fff3d93416fe368",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1739,7 +1741,8 @@
                         "polycompose-1.21.11-fabric-3.1.4.jar",
                         "polycompose-1.21.11-fabric-3.1.5.jar",
                         "polycompose-1.21.11-fabric-3.1.6.jar",
-                        "polycompose-1.21.11-fabric-3.2.1.jar"
+                        "polycompose-1.21.11-fabric-3.2.1.jar",
+                        "polycompose-1.21.11-fabric-3.2.2.jar"
                     ]
                 }
             ],
@@ -1789,9 +1792,9 @@
                     ]
                 },
                 {
-                    "name": "OneConfig-1.8.9-ornithe-1.12.1.jar",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/pAOVQ9ZH/OneConfig-1.8.9-ornithe-1.12.1.jar",
-                    "sha1": "c38dde8715d1f8c0b28db833458643046d29ca61",
+                    "name": "OneConfig-1.8.9-ornithe-1.13.0.jar",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/wNeqdFgU/OneConfig-1.8.9-ornithe-1.13.0.jar",
+                    "sha1": "1693e8e5ca64be45299293636bdf5f617a7967ca",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1801,13 +1804,14 @@
                     "replaces": [
                         "OneConfig-1.8.9-ornithe-1.11.2.jar",
                         "OneConfig-1.8.9-ornithe-1.11.3.jar",
-                        "OneConfig-1.8.9-ornithe-1.12.0.jar"
+                        "OneConfig-1.8.9-ornithe-1.12.0.jar",
+                        "OneConfig-1.8.9-ornithe-1.12.1.jar"
                     ]
                 },
                 {
-                    "name": "polycompose-1.8.9-ornithe-3.2.2.jar",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/WeEosnI4/polycompose-1.8.9-ornithe-3.2.2.jar",
-                    "sha1": "63d21ee224baae8897979373eb7fe1d02d71cf59",
+                    "name": "polycompose-1.8.9-ornithe-3.3.0.jar",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/DiKGdmSF/polycompose-1.8.9-ornithe-3.3.0.jar",
+                    "sha1": "830fc1f41362654117a1ab765a41e777b9645684",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1817,7 +1821,8 @@
                     "replaces": [
                         "polycompose-1.8.9-ornithe-3.1.6.jar",
                         "polycompose-1.8.9-ornithe-3.1.7.jar",
-                        "polycompose-1.8.9-ornithe-3.2.1.jar"
+                        "polycompose-1.8.9-ornithe-3.2.1.jar",
+                        "polycompose-1.8.9-ornithe-3.2.2.jar"
                     ]
                 },
                 {
@@ -2197,9 +2202,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "bettergamma-2.5.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/grsYIW8Z/bettergamma-2.5.0%2B1.8.9.jar",
-                    "sha1": "d91358c4508de8cdfce3244f4c263e009358116d",
+                    "name": "bettergamma-2.5.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/GbTwnB48/versions/GfXoMjbu/bettergamma-2.5.1%2B1.8.9.jar",
+                    "sha1": "39655b9abafc8f53c6e6cfd0cdd18ac58d0383fa",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2211,7 +2216,8 @@
                         "bettergamma-2.3.4+1.8.9.jar",
                         "bettergamma-2.3.5+1.8.9.jar",
                         "bettergamma-2.4.0+1.8.9.jar",
-                        "bettergamma-2.4.1+1.8.9.jar"
+                        "bettergamma-2.4.1+1.8.9.jar",
+                        "bettergamma-2.5.0+1.8.9.jar"
                     ]
                 },
                 {
@@ -2268,9 +2274,9 @@
                     ]
                 },
                 {
-                    "name": "polyplus-2.7.13+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/cTCiVnRK/polyplus-2.7.13%2B1.8.9.jar",
-                    "sha1": "855dbce7599e1e7249bfab6af408d3840fb54614",
+                    "name": "polyplus-2.8.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/SHIWzCYM/polyplus-2.8.0%2B1.8.9.jar",
+                    "sha1": "2f940d980ec7ebc701863d6c35e3b7f266713ef5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2288,7 +2294,8 @@
                         "polyplus-2.7.7+1.8.9.jar",
                         "polyplus-2.7.10+1.8.9.jar",
                         "polyplus-2.7.11+1.8.9.jar",
-                        "polyplus-2.7.12+1.8.9.jar"
+                        "polyplus-2.7.12+1.8.9.jar",
+                        "polyplus-2.7.13+1.8.9.jar"
                     ]
                 },
                 {
@@ -2632,9 +2639,9 @@
                     ]
                 },
                 {
-                    "name": "modernfix-5.27.21-build.2.jar",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
-                    "sha1": "c5d8ef1c55daa321c7ec880e111376400d6d1c7b",
+                    "name": "modernfix-fabric-5.29.1-build.2+mc26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ePSrE1Ng/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar",
+                    "sha1": "47993b3205b58d78c0c574d240d7c3e8706051a2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "ModernFix-mVUS",
@@ -2643,7 +2650,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "modernfix-5.27.20-build.2.jar",
-                        "modernfix-5.27.21-build.1.jar"
+                        "modernfix-5.27.21-build.1.jar",
+                        "modernfix-5.27.21-build.2.jar"
                     ]
                 },
                 {
