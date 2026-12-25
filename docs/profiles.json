@@ -1835,9 +1835,9 @@
                     ]
                 },
                 {
-                    "name": "chatting-3.2.10+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/D1Wkn0St/chatting-3.2.10%2B1.8.9.jar",
-                    "sha1": "0327a907dd6705a0861cefd76ce5f0b5b9f1253f",
+                    "name": "chatting-3.2.11+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/dGemfG9H/chatting-3.2.11%2B1.8.9.jar",
+                    "sha1": "ce186e7d632f1939aab1cd0e70610f59b6facb58",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1845,7 +1845,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "chatting-3.2.8+1.8.9.jar"
+                        "chatting-3.2.8+1.8.9.jar",
+                        "chatting-3.2.10+1.8.9.jar"
                     ]
                 },
                 {
@@ -2251,9 +2252,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "chattweaks-1.2.8+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/JG92NxUF/chattweaks-1.2.8%2B1.8.9.jar",
-                    "sha1": "f5b66af7a7ef274cb750c19bc48bac4722a207dd",
+                    "name": "chattweaks-1.2.9+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/A7bdntxt/chattweaks-1.2.9%2B1.8.9.jar",
+                    "sha1": "d29800fd67cc232bfb0fcd85a30cb9bd51a491d5",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2262,13 +2263,14 @@
                     "allowed_users": null,
                     "replaces": [
                         "chattweaks-1.2.5+1.8.9.jar",
-                        "chattweaks-1.2.7+1.8.9.jar"
+                        "chattweaks-1.2.7+1.8.9.jar",
+                        "chattweaks-1.2.8+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "polyplus-2.7.12+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/AXLzeaSq/polyplus-2.7.12%2B1.8.9.jar",
-                    "sha1": "3cc31f41a77a9de3e1e84490fc70cabe3d1039e0",
+                    "name": "polyplus-2.7.13+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/cTCiVnRK/polyplus-2.7.13%2B1.8.9.jar",
+                    "sha1": "855dbce7599e1e7249bfab6af408d3840fb54614",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2285,7 +2287,8 @@
                         "polyplus-2.7.6+1.8.9.jar",
                         "polyplus-2.7.7+1.8.9.jar",
                         "polyplus-2.7.10+1.8.9.jar",
-                        "polyplus-2.7.11+1.8.9.jar"
+                        "polyplus-2.7.11+1.8.9.jar",
+                        "polyplus-2.7.12+1.8.9.jar"
                     ]
                 },
                 {
@@ -3773,15 +3776,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "2.0.2+26.3+fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/TfSvU3a3/versions/GMv7pih4/2.0.2%2B26.3%2Bfabric.jar",
-                    "sha1": "8607d3e530e2223153ae823be9fd6e59af4ae9ef",
+                    "name": "3.0.0+26.3+fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/TfSvU3a3/versions/fszSA6dU/3.0.0%2B26.3%2Bfabric.jar",
+                    "sha1": "299045ff41717c41f6a7c98654a3ad0bc7f258a4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "2.0.2+26.3+fabric.jar"
+                    ]
                 },
                 {
                     "name": "nerb-fabric-0.6.2+26.3.jar",
@@ -3962,9 +3968,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diegesis-fabric-26.3-1.0.0-beta.29.jar",
-                    "url": "https://edge.forgecdn.net/files/10541/198/diegesis-fabric-26.3-1.0.0-beta.29.jar",
-                    "sha1": "2df8af11810bee7cc6bdd13d695f394a9de5c9fe",
+                    "name": "diegesis-fabric-26.3-1.0.0-beta.30.jar",
+                    "url": "https://edge.forgecdn.net/files/10590/700/diegesis-fabric-26.3-1.0.0-beta.30.jar",
+                    "sha1": "d9805943b6ae57e14881082b0a8d0d77eef9c3b0",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3972,7 +3978,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "diegesis-fabric-26.3-1.0.0-beta.28.jar"
+                        "diegesis-fabric-26.3-1.0.0-beta.28.jar",
+                        "diegesis-fabric-26.3-1.0.0-beta.29.jar"
                     ]
                 },
                 {
