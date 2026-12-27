@@ -73,9 +73,9 @@
                     "locked": true
                 },
                 {
-                    "name": "animatica-0.7.1+beta.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/wNkjqMbi/animatica-0.7.1%2Bbeta.1%2B26.3-fabric.jar",
-                    "sha1": "c2166e54af3929f842dbd5918c0056566184b527",
+                    "name": "animatica-0.8.0+beta.1+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/On2zEc8k/animatica-0.8.0%2Bbeta.1%2B26.3-fabric.jar",
+                    "sha1": "cbaa7879ad2c65d3b2535b1bec5cfba2854f03a4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Animatica Refabricated",
@@ -88,7 +88,8 @@
                         "animatica-0.7.0+beta.1+26.3.jar",
                         "animatica-0.7.0+beta.2+26.3.jar",
                         "animatica-0.7.0+beta.3+26.3-fabric.jar",
-                        "animatica-0.7.0+beta.4+26.3-fabric.jar"
+                        "animatica-0.7.0+beta.4+26.3-fabric.jar",
+                        "animatica-0.7.1+beta.1+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -2376,9 +2377,9 @@
                     "locked": true
                 },
                 {
-                    "name": "animatica-0.7.1+beta.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/wNkjqMbi/animatica-0.7.1%2Bbeta.1%2B26.3-fabric.jar",
-                    "sha1": "c2166e54af3929f842dbd5918c0056566184b527",
+                    "name": "animatica-0.8.0+beta.1+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/On2zEc8k/animatica-0.8.0%2Bbeta.1%2B26.3-fabric.jar",
+                    "sha1": "cbaa7879ad2c65d3b2535b1bec5cfba2854f03a4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Animatica Refabricated",
@@ -2391,7 +2392,8 @@
                         "animatica-0.7.0+beta.1+26.3.jar",
                         "animatica-0.7.0+beta.2+26.3.jar",
                         "animatica-0.7.0+beta.3+26.3-fabric.jar",
-                        "animatica-0.7.0+beta.4+26.3-fabric.jar"
+                        "animatica-0.7.0+beta.4+26.3-fabric.jar",
+                        "animatica-0.7.1+beta.1+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -3644,9 +3646,9 @@
                     "pack_mode": "forced"
                 },
                 {
-                    "name": "asphodel_api-1.5.0+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Fz4cBRNV/asphodel_api-1.5.0%2B26.3-fabric.jar",
-                    "sha1": "527781f851169a32a85d64c4e36c02603dbccb47",
+                    "name": "asphodel_api-1.5.1+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/64bkyNU1/asphodel_api-1.5.1%2B26.3-fabric.jar",
+                    "sha1": "0d9d5b9da088ba71e9fc8ee1e1ddb9240ac75388",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Asphodel API",
@@ -3658,7 +3660,8 @@
                         "asphodel_api-1.4.2+26.3-fabric.jar",
                         "asphodel_api-1.4.3+26.3-fabric.jar",
                         "asphodel_api-1.4.4+26.3-fabric.jar",
-                        "asphodel_api-1.4.5+26.3-fabric.jar"
+                        "asphodel_api-1.4.5+26.3-fabric.jar",
+                        "asphodel_api-1.5.0+26.3-fabric.jar"
                     ]
                 },
                 {
