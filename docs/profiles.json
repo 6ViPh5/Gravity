@@ -3984,9 +3984,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diegesis-fabric-26.3-1.0.0-beta.31.jar",
-                    "url": "https://edge.forgecdn.net/files/10613/964/diegesis-fabric-26.3-1.0.0-beta.31.jar",
-                    "sha1": "2dab928f5906fbf82c3a966ce0ec629e3d5cc206",
+                    "name": "diegesis-fabric-26.3-1.0.0-beta.34.jar",
+                    "url": "https://edge.forgecdn.net/files/10641/15/diegesis-fabric-26.3-1.0.0-beta.34.jar",
+                    "sha1": "eddcaccb39034d6753b61510d800e338f0c5cc4c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3996,7 +3996,8 @@
                     "replaces": [
                         "diegesis-fabric-26.3-1.0.0-beta.28.jar",
                         "diegesis-fabric-26.3-1.0.0-beta.29.jar",
-                        "diegesis-fabric-26.3-1.0.0-beta.30.jar"
+                        "diegesis-fabric-26.3-1.0.0-beta.30.jar",
+                        "diegesis-fabric-26.3-1.0.0-beta.31.jar"
                     ]
                 },
                 {
@@ -4025,7 +4026,8 @@
                 "Rodri_vf",
                 "aluwjf",
                 "aluwjf2"
-            ]
+            ],
+            "is_upcoming": null
         }
     ],
     "optional_mods": [
