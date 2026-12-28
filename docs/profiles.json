@@ -1829,9 +1829,9 @@
                     ]
                 },
                 {
-                    "name": "ornithe-standard-libraries-0.28.0.jar",
-                    "url": "https://cdn.modrinth.com/data/EHGtwpJv/versions/k2srwhb5/ornithe-standard-libraries-0.28.0.jar",
-                    "sha1": "48e4285a9fa654bf7f56c5884baa6bae5d66fa03",
+                    "name": "ornithe-standard-libraries-0.29.0.jar",
+                    "url": "https://cdn.modrinth.com/data/EHGtwpJv/versions/bR0aayod/ornithe-standard-libraries-0.29.0.jar",
+                    "sha1": "c59775005312cfdcaf4308da870e2fa29e99b8f2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1839,7 +1839,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "ornithe-standard-libraries-0.27.0.jar"
+                        "ornithe-standard-libraries-0.27.0.jar",
+                        "ornithe-standard-libraries-0.28.0.jar"
                     ]
                 },
                 {
@@ -2020,9 +2021,9 @@
                     ]
                 },
                 {
-                    "name": "Polydium-1.4.47.jar",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/NSWlYZIy/Polydium-1.4.47.jar",
-                    "sha1": "1e7cac41a8377a31dd1a1a3b50a0d28789abb0b8",
+                    "name": "polydium-1.5.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/Z0U4NUOJ/polydium-1.5.0%2B1.8.9.jar",
+                    "sha1": "6bfb831a40d6d2ae8f862c9eba72018383b2ffe1",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2031,7 +2032,8 @@
                     "allowed_users": null,
                     "replaces": [
                         "Polydium-1.4.30.jar",
-                        "Polydium-1.4.46.jar"
+                        "Polydium-1.4.46.jar",
+                        "Polydium-1.4.47.jar"
                     ]
                 },
                 {
@@ -2304,10 +2306,14 @@
                 },
                 {
                     "name": "ViPhClient-2.38.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.38.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.38.0-1.8.9_ornithe.jar",
                     "sha1": "c0ffff5e21caeb4be919b40dbbc47c3683398383",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.38.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -3183,9 +3189,9 @@
                     ]
                 },
                 {
-                    "name": "naturalist-2.1.1-fabric-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/C7htfo4O/naturalist-2.1.1-fabric-26.3.jar",
-                    "sha1": "704106da7bffb6234bf94af0c336da4b9c4cbab7",
+                    "name": "naturalist-2.1.2-fabric-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/FA2DESX9/naturalist-2.1.2-fabric-26.3.jar",
+                    "sha1": "4510eb59930226df1e23cb92ffaffbc8ea69dd04",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3193,7 +3199,8 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "naturalist-2.0.7-fabric-26.3.jar"
+                        "naturalist-2.0.7-fabric-26.3.jar",
+                        "naturalist-2.1.1-fabric-26.3.jar"
                     ]
                 },
                 {
@@ -3983,9 +3990,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "diegesis-fabric-26.3-1.0.0-beta.34.jar",
-                    "url": "https://edge.forgecdn.net/files/10641/15/diegesis-fabric-26.3-1.0.0-beta.34.jar",
-                    "sha1": "eddcaccb39034d6753b61510d800e338f0c5cc4c",
+                    "name": "diegesis-fabric-26.3-1.0.0-beta.35.jar",
+                    "url": "https://edge.forgecdn.net/files/10668/692/diegesis-fabric-26.3-1.0.0-beta.35.jar",
+                    "sha1": "972f137619f9df679c9c50259642bd23296783f4",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3996,7 +4003,8 @@
                         "diegesis-fabric-26.3-1.0.0-beta.28.jar",
                         "diegesis-fabric-26.3-1.0.0-beta.29.jar",
                         "diegesis-fabric-26.3-1.0.0-beta.30.jar",
-                        "diegesis-fabric-26.3-1.0.0-beta.31.jar"
+                        "diegesis-fabric-26.3-1.0.0-beta.31.jar",
+                        "diegesis-fabric-26.3-1.0.0-beta.34.jar"
                     ]
                 },
                 {
@@ -4323,9 +4331,9 @@
             "recommended": true
         },
         {
-            "name": "chat_heads-1.3.7-fabric-26.3.jar",
-            "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/wdc9fQKt/chat_heads-1.3.7-fabric-26.3.jar",
-            "sha1": "aeccde70b8af721aed13fd2155c25a1c60bb258b",
+            "name": "chat_heads-1.3.8-fabric-26.3.jar",
+            "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/8dBdnnEf/chat_heads-1.3.8-fabric-26.3.jar",
+            "sha1": "7b53b886a55ba145ca8c14dcb6902c65d17fbfb8",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4338,7 +4346,8 @@
             "allowed_users": null,
             "replaces": [
                 "chat_heads-1.3.2-fabric-26.3.jar",
-                "chat_heads-1.3.3-fabric-26.3.jar"
+                "chat_heads-1.3.3-fabric-26.3.jar",
+                "chat_heads-1.3.7-fabric-26.3.jar"
             ],
             "recommended": true
         },
@@ -6887,20 +6896,6 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-1.67.0-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.67.0-1.8.9_ornithe.jar",
-            "sha1": "48d0b515a4569a11127e6c776cf3eab38c5bb8c1",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ViPhVisuals",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "bedrock-hotbar-1.11.3-fabric+26.3.jar",
             "url": "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar",
             "sha1": "c6a7b4b9a0d2c9ff0c285c36d509bdb65f8b2026",
@@ -7231,9 +7226,9 @@
             "allowed_users": null
         },
         {
-            "name": "litematica-fabric-26.3-0.29.2.jar",
-            "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/wY6SgUwn/litematica-fabric-26.3-0.29.2.jar",
-            "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
+            "name": "litematica-fabric-26.3-0.29.3.jar",
+            "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/1x4fInAx/litematica-fabric-26.3-0.29.3.jar",
+            "sha1": "8b00ddd612084fda523a4db11e2da0579f51f3ff",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -7243,9 +7238,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "malilib-fabric-26.3-0.30.3.jar",
-                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
-                    "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
+                    "name": "malilib-fabric-26.3-0.30.4.jar",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/FYrw9l7s/malilib-fabric-26.3-0.30.4.jar",
+                    "sha1": "a78005a409385d9d34b53605908ed87ee15245c9",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -7255,10 +7250,15 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "malilib-fabric-26.3-0.30.3.jar"
+                    ]
                 }
             ],
-            "allowed_users": null
+            "allowed_users": null,
+            "replaces": [
+                "litematica-fabric-26.3-0.29.2.jar"
+            ]
         },
         {
             "name": "rustling_leaves-fabric-26.3-2.9.4.jar",
@@ -7306,6 +7306,16 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
+        },
+        {
+            "name": "ViPhVisuals-1.68.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.68.0-1.8.9_ornithe.jar",
+            "sha1": "2abf7f58bd99aeb87790f34803130621e68ba11d",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
