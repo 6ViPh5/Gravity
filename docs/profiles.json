@@ -123,23 +123,6 @@
                     ]
                 },
                 {
-                    "name": "BadOptimizations-3.0.3-26.1-4.jar",
-                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
-                    "sha1": "483298522b28c2248294211075c22edec227eaf4",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "BadOptimizations",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "BadOptimizations-2.4.1-26.3-fabric.jar",
-                        "BadOptimizations-3.0.0-26.1-3.jar",
-                        "BadOptimizations-3.0.1-26.1-4.jar",
-                        "BadOptimizations-3.0.2-26.1-4.jar"
-                    ]
-                },
-                {
                     "name": "cloth-config-fabric-26.3.172.jar",
                     "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
                     "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
@@ -584,6 +567,23 @@
                     "replaces": [
                         "sodium-extra-fabric-0.9.6+mc26.3.jar",
                         "sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar"
+                    ]
+                },
+                {
+                    "name": "BadOptimizations-3.0.3-26.1-4.jar",
+                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
+                    "sha1": "483298522b28c2248294211075c22edec227eaf4",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "BadOptimizations",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "replaces": [
+                        "BadOptimizations-2.4.1-26.3-fabric.jar",
+                        "BadOptimizations-3.0.0-26.1-3.jar",
+                        "BadOptimizations-3.0.1-26.1-4.jar",
+                        "BadOptimizations-3.0.2-26.1-4.jar"
                     ]
                 }
             ],
@@ -2430,23 +2430,6 @@
                     ]
                 },
                 {
-                    "name": "BadOptimizations-3.0.3-26.1-4.jar",
-                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
-                    "sha1": "483298522b28c2248294211075c22edec227eaf4",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "BadOptimizations",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null,
-                    "replaces": [
-                        "BadOptimizations-2.4.1-26.3-fabric.jar",
-                        "BadOptimizations-3.0.0-26.1-3.jar",
-                        "BadOptimizations-3.0.1-26.1-4.jar",
-                        "BadOptimizations-3.0.2-26.1-4.jar"
-                    ]
-                },
-                {
                     "name": "cloth-config-fabric-26.3.172.jar",
                     "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
                     "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
@@ -3992,6 +3975,34 @@
                     "allowed_users": null
                 },
                 {
+                    "name": "inventorybackups-fabric-26.3-3.2.0.jar",
+                    "url": "https://edge.forgecdn.net/files/9455/276/inventorybackups-fabric-26.3-3.2.0.jar",
+                    "sha1": "3bd174938739507362c80f5d23d7eac593e887cc",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": null,
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
+                },
+                {
+                    "name": "BadOptimizations-3.0.3-26.1-4.jar",
+                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
+                    "sha1": "483298522b28c2248294211075c22edec227eaf4",
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "BadOptimizations",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null,
+                    "replaces": [
+                        "BadOptimizations-2.4.1-26.3-fabric.jar",
+                        "BadOptimizations-3.0.0-26.1-3.jar",
+                        "BadOptimizations-3.0.1-26.1-4.jar",
+                        "BadOptimizations-3.0.2-26.1-4.jar"
+                    ]
+                },
+                {
                     "name": "diegesis-fabric-26.3-1.0.0-beta.36.jar",
                     "url": "https://edge.forgecdn.net/files/10693/600/diegesis-fabric-26.3-1.0.0-beta.36.jar",
                     "sha1": "284bfd5ff8c4f83268d9079f29a52e0336ceab32",
@@ -4009,17 +4020,6 @@
                         "diegesis-fabric-26.3-1.0.0-beta.34.jar",
                         "diegesis-fabric-26.3-1.0.0-beta.35.jar"
                     ]
-                },
-                {
-                    "name": "inventorybackups-fabric-26.3-3.2.0.jar",
-                    "url": "https://edge.forgecdn.net/files/9455/276/inventorybackups-fabric-26.3-3.2.0.jar",
-                    "sha1": "3bd174938739507362c80f5d23d7eac593e887cc",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": null,
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
                 }
             ],
             "req_user_type": "exclusive",
@@ -6882,20 +6882,6 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-1.70.1-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.70.1-1.8.9_ornithe.jar",
-            "sha1": "3736fbe0c5382304acdad2937390351c2aa32776",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ViPhVisuals",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "ViPhClient2-2.2.0-1.8.9_ornithe.jar",
             "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-2.2.0-1.8.9_ornithe.jar",
             "sha1": "fb545abda81d9ada14ac47fc4e43639cdf8f2faf",
@@ -7320,6 +7306,16 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
+        },
+        {
+            "name": "ViPhVisuals-1.80.1-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhVisuals-1.80.1-1.8.9_ornithe.jar",
+            "sha1": "cde03467d8c4dc95fcd81b5aa9972956bd3d8ace",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
