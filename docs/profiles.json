@@ -7318,10 +7318,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-1.91.1-1.8.9_ornithe.jar",
+            "name": "ViPhVisuals-1.92.0-1.8.9_ornithe.jar",
             "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.91.1-1.8.9_ornithe.jar",
-            "sha1": "6103008382a84159a84c2d80ceb38bfeb326e5ab",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.92.0-1.8.9_ornithe.jar",
+            "sha1": "4708b78d5cc6ce2ddef499c4133095affac7f1b8",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
