@@ -2022,9 +2022,9 @@
                     ]
                 },
                 {
-                    "name": "polydium-1.5.1+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/BvELumf0/polydium-1.5.1%2B1.8.9.jar",
-                    "sha1": "d3555141829ac313fa625394d2a171c247d3151d",
+                    "name": "polydium-1.6.0+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/r9ugJj0c/polydium-1.6.0%2B1.8.9.jar",
+                    "sha1": "a9accce6e934c2bdb3b2a45eef947fdd19a8a016",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2035,7 +2035,8 @@
                         "Polydium-1.4.30.jar",
                         "Polydium-1.4.46.jar",
                         "Polydium-1.4.47.jar",
-                        "polydium-1.5.0+1.8.9.jar"
+                        "polydium-1.5.0+1.8.9.jar",
+                        "polydium-1.5.1+1.8.9.jar"
                     ]
                 },
                 {
@@ -7318,10 +7319,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-1.92.0-1.8.9_ornithe.jar",
+            "name": "ViPhVisuals-1.93.0-1.8.9_ornithe.jar",
             "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.92.0-1.8.9_ornithe.jar",
-            "sha1": "4708b78d5cc6ce2ddef499c4133095affac7f1b8",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.93.0-1.8.9_ornithe.jar",
+            "sha1": "52fc0cd627e252f65717d36bf42a8f8e2f5b9b47",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
