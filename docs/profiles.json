@@ -1929,15 +1929,18 @@
                     ]
                 },
                 {
-                    "name": "polyblur-2.2.11+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/xT45UG5o/versions/Dez1w99Z/polyblur-2.2.11%2B1.8.9.jar",
-                    "sha1": "4d78ee69701c5d29e6e10178a38e58943bc9b3a7",
+                    "name": "polyblur-2.2.13+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/xT45UG5o/versions/93Vts3Ev/polyblur-2.2.13%2B1.8.9.jar",
+                    "sha1": "79c4c89562a05563a298d8ec286059ed39557f10",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "polyblur-2.2.11+1.8.9.jar"
+                    ]
                 },
                 {
                     "name": "polyhitbox-1.5.1+1.8.9.jar",
@@ -4952,9 +4955,9 @@
             ]
         },
         {
-            "name": "sounds-3.0.0+26.4-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/LPfU5Kqh/sounds-3.0.0%2B26.4-fabric.jar",
-            "sha1": "5c6a11f9e53d8274e76681b115dbaf2941f4e84b",
+            "name": "sounds-3.0.1+26.4-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/DhIzbT9g/sounds-3.0.1%2B26.4-fabric.jar",
+            "sha1": "c015c85a2964de8d3b764150d2ae33e78b4dc62b",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5005,7 +5008,8 @@
             "allowed_users": null,
             "replaces": [
                 "sounds-2.6.0+26.3-fabric.jar",
-                "sounds-2.8.0+26.4-fabric.jar"
+                "sounds-2.8.0+26.4-fabric.jar",
+                "sounds-3.0.0+26.4-fabric.jar"
             ]
         },
         {
@@ -7420,10 +7424,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-2.6.1-1.8.9_ornithe.jar",
+            "name": "ViPhVisuals-2.6.2-1.8.9_ornithe.jar",
             "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.6.1-1.8.9_ornithe.jar",
-            "sha1": "807f13d358fcd2f2220f77a1b2c95358176cda2e",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.6.2-1.8.9_ornithe.jar",
+            "sha1": "5109b58565fc409110ede7cfe65c5bb7d63adbe2",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
