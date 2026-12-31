@@ -2000,9 +2000,9 @@
                     ]
                 },
                 {
-                    "name": "polydium-1.6.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/r9ugJj0c/polydium-1.6.0%2B1.8.9.jar",
-                    "sha1": "a9accce6e934c2bdb3b2a45eef947fdd19a8a016",
+                    "name": "polydium-1.6.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/YJAHUKzy/polydium-1.6.1%2B1.8.9.jar",
+                    "sha1": "619524fe8586d8cc51a64d38397b48663a05a1a2",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2014,7 +2014,8 @@
                         "Polydium-1.4.46.jar",
                         "Polydium-1.4.47.jar",
                         "polydium-1.5.0+1.8.9.jar",
-                        "polydium-1.5.1+1.8.9.jar"
+                        "polydium-1.5.1+1.8.9.jar",
+                        "polydium-1.6.0+1.8.9.jar"
                     ]
                 },
                 {
@@ -6417,15 +6418,15 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-2.1.0-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.1.0-1.8.9_ornithe.jar",
-            "sha1": "b305b716cdf0309ad00c9e7390dee6b107689f86",
+            "name": "ViPhClient2-3.0.0-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-3.0.0-1.8.9_ornithe.jar",
+            "sha1": "a3330146160918156d519ae89ff24b130318a104",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
                 "pvp1.8.9"
             ],
-            "display_name": "ViPhVisuals",
+            "display_name": "ViPhClient2",
             "req_user_type": null,
             "dependencies": null,
             "allowed_users": null
@@ -7419,10 +7420,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhClient2-3.0.0-1.8.9_ornithe.jar",
-            "display_name": "ViPhClient2",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-3.0.0-1.8.9_ornithe.jar",
-            "sha1": "a3330146160918156d519ae89ff24b130318a104",
+            "name": "ViPhVisuals-2.5.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.5.0-1.8.9_ornithe.jar",
+            "sha1": "12e2cb2fe3a5c9f7a92fdcb59edf5e0e133a8a90",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
