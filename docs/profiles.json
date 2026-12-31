@@ -323,9 +323,9 @@
                     ]
                 },
                 {
-                    "name": "modmenu-22.0.0-rc.3.jar",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar",
-                    "sha1": "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6",
+                    "name": "modmenu-22.0.0.jar",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Rs4sM3lN/modmenu-22.0.0.jar",
+                    "sha1": "62622d6e76fb3db6fa891223786e8088ac0c7835",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Mod Menu",
@@ -336,7 +336,8 @@
                         "modmenu-21.0.0.jar",
                         "modmenu-21.0.1.jar",
                         "modmenu-21.0.2.jar",
-                        "modmenu-21.0.3.jar"
+                        "modmenu-21.0.3.jar",
+                        "modmenu-22.0.0-rc.3.jar"
                     ]
                 },
                 {
@@ -2262,9 +2263,9 @@
                     ]
                 },
                 {
-                    "name": "polyplus-2.8.0+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/SHIWzCYM/polyplus-2.8.0%2B1.8.9.jar",
-                    "sha1": "2f940d980ec7ebc701863d6c35e3b7f266713ef5",
+                    "name": "polyplus-2.8.1+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/xCC9lsAA/polyplus-2.8.1%2B1.8.9.jar",
+                    "sha1": "c3958919757a81ce0901ef8239c520201975d40f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2283,14 +2284,15 @@
                         "polyplus-2.7.10+1.8.9.jar",
                         "polyplus-2.7.11+1.8.9.jar",
                         "polyplus-2.7.12+1.8.9.jar",
-                        "polyplus-2.7.13+1.8.9.jar"
+                        "polyplus-2.7.13+1.8.9.jar",
+                        "polyplus-2.8.0+1.8.9.jar"
                     ]
                 },
                 {
-                    "name": "ViPhClient-2.39.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.39.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.39.0-1.8.9_ornithe.jar",
-                    "sha1": "c59f35b7aae4b53376f09e328227def8a4839196",
+                    "name": "ViPhClient-2.40.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.40.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.40.0-1.8.9_ornithe.jar",
+                    "sha1": "2baec656d43b1b4cbd2e4fd1400a05a2b4f9a67d",
                     "file_type": "mod"
                 }
             ],
@@ -3199,9 +3201,9 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "beautifiedchatclient-26.3.0-4.0.jar",
-                    "url": "https://cdn.modrinth.com/data/mtIxmNw5/versions/ZoMRtsXT/beautifiedchatclient-26.3.0-4.0.jar",
-                    "sha1": "ea4fa1445aefba69063ed71c136e1b81a75629da",
+                    "name": "beautifiedchatclient-26.3.0-4.1.jar",
+                    "url": "https://cdn.modrinth.com/data/mtIxmNw5/versions/ijyJnFhA/beautifiedchatclient-26.3.0-4.1.jar",
+                    "sha1": "af23e0e95cf5fb78de5957b46601483beb72781f",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3209,13 +3211,14 @@
                     "dependencies": null,
                     "allowed_users": null,
                     "replaces": [
-                        "beautifiedchatclient-26.3.0-3.0.jar"
+                        "beautifiedchatclient-26.3.0-3.0.jar",
+                        "beautifiedchatclient-26.3.0-4.0.jar"
                     ]
                 },
                 {
-                    "name": "collective-26.3.0-9.11.jar",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/xyCQXYjh/collective-26.3.0-9.11.jar",
-                    "sha1": "9437796880db72565ec90dde575339f1739726bc",
+                    "name": "collective-26.3.0-9.13.jar",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/BjldRMpW/collective-26.3.0-9.13.jar",
+                    "sha1": "8e3aac5cba917c2b72911358bdffecb67d59a6ce",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -3249,7 +3252,8 @@
                         "collective-26.3.0-9.6.jar",
                         "collective-26.3.0-9.7.jar",
                         "collective-26.3.0-9.8.jar",
-                        "collective-26.3.0-9.9.jar"
+                        "collective-26.3.0-9.9.jar",
+                        "collective-26.3.0-9.11.jar"
                     ]
                 },
                 {
@@ -3569,9 +3573,9 @@
                     "pack_mode": "forced"
                 },
                 {
-                    "name": "asphodel_api-1.5.1+26.3-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/64bkyNU1/asphodel_api-1.5.1%2B26.3-fabric.jar",
-                    "sha1": "0d9d5b9da088ba71e9fc8ee1e1ddb9240ac75388",
+                    "name": "asphodel_api-1.5.7+26.3-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Zg94NaPU/asphodel_api-1.5.7%2B26.3-fabric.jar",
+                    "sha1": "59c21ede959cc0949c1e77c5cadf939a938ede64",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": "Asphodel API",
@@ -3584,7 +3588,8 @@
                         "asphodel_api-1.4.3+26.3-fabric.jar",
                         "asphodel_api-1.4.4+26.3-fabric.jar",
                         "asphodel_api-1.4.5+26.3-fabric.jar",
-                        "asphodel_api-1.5.0+26.3-fabric.jar"
+                        "asphodel_api-1.5.0+26.3-fabric.jar",
+                        "asphodel_api-1.5.1+26.3-fabric.jar"
                     ]
                 },
                 {
@@ -4177,9 +4182,9 @@
             ]
         },
         {
-            "name": "better-clouds-1.16.0-beta.7+26.4.1-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/bkxobyaf/better-clouds-1.16.0-beta.7%2B26.4.1-fabric.jar",
-            "sha1": "60ed7b1d700367cf96d8524f9806c54944b54b0a",
+            "name": "better-clouds-1.16.0-beta.8+26.4.1-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/b9Hvcnca/better-clouds-1.16.0-beta.8%2B26.4.1-fabric.jar",
+            "sha1": "d49da2ae5535d25334320ac12c825134622c1399",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4216,7 +4221,8 @@
                 "better-clouds-1.15.0-beta.8+26.3-fabric.jar",
                 "better-clouds-1.15.0+26.3-fabric.jar",
                 "better-clouds-1.15.1+26.3-fabric.jar",
-                "better-clouds-1.15.2+26.3-fabric.jar"
+                "better-clouds-1.15.2+26.3-fabric.jar",
+                "better-clouds-1.16.0-beta.7+26.4.1-fabric.jar"
             ]
         },
         {
@@ -4300,9 +4306,9 @@
             ]
         },
         {
-            "name": "elytratrails-1.6.12-26.4.jar",
-            "url": "https://cdn.modrinth.com/data/dWMHBEAQ/versions/YKHvVTcW/elytratrails-1.6.12-26.4.jar",
-            "sha1": "b7779d8b8147507203e0d23baeaecb528d097dda",
+            "name": "elytratrails-1.6.13-26.4.1.jar",
+            "url": "https://cdn.modrinth.com/data/dWMHBEAQ/versions/br5CBK75/elytratrails-1.6.13-26.4.1.jar",
+            "sha1": "6124d78d7e44f430a7749549892bd2b3c515cf56",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4319,7 +4325,8 @@
                 "elytratrails-1.6.9-26.3.jar",
                 "elytratrails-1.6.10-26.3.jar",
                 "elytratrails-1.6.11-26.3.jar",
-                "elytratrails-1.6.12-26.3.jar"
+                "elytratrails-1.6.12-26.3.jar",
+                "elytratrails-1.6.12-26.4.jar"
             ]
         },
         {
@@ -4786,9 +4793,9 @@
             "recommended": true
         },
         {
-            "name": "DetailArmorBarReconstructed-5.4.0-beta.1-26.4.1-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/Si9Uim4y/versions/jbyeXDaR/DetailArmorBarReconstructed-5.4.0-beta.1-26.4.1-fabric.jar",
-            "sha1": "2bc14e2d942cb83a271f778bbad2b592ed8117da",
+            "name": "DetailArmorBarReconstructed-5.5.0-26.4.1-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/Si9Uim4y/versions/TTwBD8Jb/DetailArmorBarReconstructed-5.5.0-26.4.1-fabric.jar",
+            "sha1": "632386e1888f92092036b3a3a4e11114391b9f30",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4798,9 +4805,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "EclipseUI-fabric-1.1.0-fabric-26.4.1.jar",
-                    "url": "https://cdn.modrinth.com/data/99cGtHRy/versions/NFZuvGH1/EclipseUI-fabric-1.1.0-fabric-26.4.1.jar",
-                    "sha1": "f8024e16dd1793152f5fcd2a753dbc3a289414ff",
+                    "name": "EclipseUI-fabric-1.1.1-fabric-26.4.1.jar",
+                    "url": "https://cdn.modrinth.com/data/99cGtHRy/versions/ij9kKdpN/EclipseUI-fabric-1.1.1-fabric-26.4.1.jar",
+                    "sha1": "17cf298d99120bdaeb82852a6f0ff4570e315db3",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4813,7 +4820,8 @@
                     "replaces": [
                         "EclipseUI-fabric-1.0.5-fabric-26.3.jar",
                         "EclipseUI-fabric-1.0.6-fabric-26.3.jar",
-                        "EclipseUI-fabric-1.1.0-fabric-26.3.jar"
+                        "EclipseUI-fabric-1.1.0-fabric-26.3.jar",
+                        "EclipseUI-fabric-1.1.0-fabric-26.4.1.jar"
                     ]
                 }
             ],
@@ -4821,7 +4829,8 @@
             "replaces": [
                 "DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar",
                 "DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar",
-                "DetailArmorBarReconstructed-5.4.0-beta.1-26.3-fabric.jar"
+                "DetailArmorBarReconstructed-5.4.0-beta.1-26.3-fabric.jar",
+                "DetailArmorBarReconstructed-5.4.0-beta.1-26.4.1-fabric.jar"
             ],
             "recommended": true
         },
@@ -4938,9 +4947,9 @@
             ]
         },
         {
-            "name": "sounds-2.8.0+26.4-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/C9J3ROxR/sounds-2.8.0%2B26.4-fabric.jar",
-            "sha1": "0bcc2070e9f75244a750318c0c0424ada639ed1d",
+            "name": "sounds-3.0.0+26.4-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/LPfU5Kqh/sounds-3.0.0%2B26.4-fabric.jar",
+            "sha1": "5c6a11f9e53d8274e76681b115dbaf2941f4e84b",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -4950,9 +4959,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "mru-1.0.48+26.4-fabric.jar",
-                    "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/cruacA1y/mru-1.0.48%2B26.4-fabric.jar",
-                    "sha1": "5492da361d1346aced6a0bf13d7d61e6fb86ec3d",
+                    "name": "mru-1.0.49+26.4-fabric.jar",
+                    "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/xUJdEoXC/mru-1.0.49%2B26.4-fabric.jar",
+                    "sha1": "8cec3a288ad78971274c66f5c1103a7f0d9bbfda",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -4965,7 +4974,8 @@
                     "replaces": [
                         "mru-1.0.43+26.3-fabric.jar",
                         "mru-1.0.44+26.3-fabric.jar",
-                        "mru-1.0.45+26.3-fabric.jar"
+                        "mru-1.0.45+26.3-fabric.jar",
+                        "mru-1.0.48+26.4-fabric.jar"
                     ]
                 },
                 {
@@ -4989,7 +4999,8 @@
             ],
             "allowed_users": null,
             "replaces": [
-                "sounds-2.6.0+26.3-fabric.jar"
+                "sounds-2.6.0+26.3-fabric.jar",
+                "sounds-2.8.0+26.4-fabric.jar"
             ]
         },
         {
@@ -6402,6 +6413,20 @@
             "allowed_users": null
         },
         {
+            "name": "ViPhVisuals-1.95.0-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.95.0-1.8.9_ornithe.jar",
+            "sha1": "cf6bca5583fe8b13b54b3128ec9bcb28de7f5b0d",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "Faithful 64x - Release 15.zip",
             "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/6QfM0mZq/Faithful%2064x%20-%20Release%2015.zip",
             "sha1": "b0e02f10d2e45151832360557fc84ddcc2b052e9",
@@ -6777,9 +6802,9 @@
             ]
         },
         {
-            "name": "DetailArmorBarReconstructed-5.4.0-beta.1-26.3-fabric.jar",
-            "url": "https://cdn.modrinth.com/data/Si9Uim4y/versions/nrm8XDca/DetailArmorBarReconstructed-5.4.0-beta.1-26.3-fabric.jar",
-            "sha1": "9d1beb587c0b44a89b2c644942d2cf81f59d71dc",
+            "name": "DetailArmorBarReconstructed-5.5.0-26.3-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/Si9Uim4y/versions/yQqXEyY4/DetailArmorBarReconstructed-5.5.0-26.3-fabric.jar",
+            "sha1": "2094e45ba968ca35770039573a5238a1f93194f5",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -6789,9 +6814,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "EclipseUI-fabric-1.1.0-fabric-26.3.jar",
-                    "url": "https://cdn.modrinth.com/data/99cGtHRy/versions/hdUOmZtw/EclipseUI-fabric-1.1.0-fabric-26.3.jar",
-                    "sha1": "a1b84e8ca744b47bf4c8e68bec4278744698cbf6",
+                    "name": "EclipseUI-fabric-1.1.1-fabric-26.3.jar",
+                    "url": "https://cdn.modrinth.com/data/99cGtHRy/versions/roP5iYzu/EclipseUI-fabric-1.1.1-fabric-26.3.jar",
+                    "sha1": "9a1f071d605b6fa8f55c6fa9642a990e3747a210",
                     "file_type": "mod",
                     "install_path": null,
                     "target_profiles": null,
@@ -6803,14 +6828,16 @@
                     "incompatible_with": null,
                     "replaces": [
                         "EclipseUI-fabric-1.0.5-fabric-26.3.jar",
-                        "EclipseUI-fabric-1.0.6-fabric-26.3.jar"
+                        "EclipseUI-fabric-1.0.6-fabric-26.3.jar",
+                        "EclipseUI-fabric-1.1.0-fabric-26.3.jar"
                     ]
                 }
             ],
             "allowed_users": null,
             "replaces": [
                 "DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar",
-                "DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar"
+                "DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar",
+                "DetailArmorBarReconstructed-5.4.0-beta.1-26.3-fabric.jar"
             ],
             "recommended": true
         },
@@ -7241,9 +7268,9 @@
             "req_user_type": null,
             "dependencies": [
                 {
-                    "name": "Mellow v3.5.zip",
-                    "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
-                    "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
+                    "name": "Mellow v3.5.1.zip",
+                    "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/PBhzx8fG/Mellow%20v3.5.1.zip",
+                    "sha1": "3a0aa9c5b03115ac16d84422151a9353c5c7f198",
                     "file_type": "shader",
                     "install_path": null,
                     "target_profiles": null,
@@ -7253,7 +7280,9 @@
                     "allowed_users": null,
                     "exclusive_group": null,
                     "incompatible_with": null,
-                    "replaces": null
+                    "replaces": [
+                        "Mellow v3.5.zip"
+                    ]
                 },
                 {
                     "name": "miniature-shader-2.19.zip",
@@ -7386,20 +7415,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-1.95.0-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-1.95.0-1.8.9_ornithe.jar",
-            "sha1": "cf6bca5583fe8b13b54b3128ec9bcb28de7f5b0d",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
-        },
-        {
-            "name": "ViPhClient2-2.6.0-1.8.9_ornithe.jar",
+            "name": "ViPhClient2-3.0.0-1.8.9_ornithe.jar",
             "display_name": "ViPhClient2",
-            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient2-2.6.0-1.8.9_ornithe.jar",
-            "sha1": "bae74b4169d3dea2c1fbe4682ca6475bdd8a5a59",
+            "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.40.0-1.8.9_ornithe.jar",
+            "sha1": "a3330146160918156d519ae89ff24b130318a104",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
