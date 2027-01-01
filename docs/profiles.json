@@ -565,9 +565,6 @@
                     ]
                 }
             ],
-            "req_user_type": null,
-            "allowed_users": null,
-            "is_upcoming": true,
             "group": "Vanilla"
         },
         {
