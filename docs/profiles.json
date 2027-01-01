@@ -2305,10 +2305,14 @@
                 },
                 {
                     "name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
-                    "display_name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
                     "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.42.0-1.8.9_ornithe.jar",
                     "sha1": "b4ca179a47594ded2288729d11bb74b556d38faf",
-                    "file_type": "mod"
+                    "file_type": "mod",
+                    "install_path": null,
+                    "display_name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
+                    "req_user_type": null,
+                    "dependencies": null,
+                    "allowed_users": null
                 }
             ],
             "req_user_type": null,
@@ -5195,9 +5199,9 @@
             "allowed_users": null
         },
         {
-            "name": "diorama-0.16.0+26.4.jar",
-            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/KiXN1xyb/diorama-0.16.0%2B26.4.jar",
-            "sha1": "a68622467260cfa742be68f2bcff562d581f16f6",
+            "name": "diorama-0.17.0+26.4.jar",
+            "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/tyEKP0Af/diorama-0.17.0%2B26.4.jar",
+            "sha1": "9dcc02dcd846bb9c9590cf47e4b99691960f9b31",
             "file_type": "mod",
             "install_path": null,
             "target_profiles": [
@@ -5223,7 +5227,8 @@
                 "diorama-0.13.0+26.3.jar",
                 "diorama-0.14.0+26.3.jar",
                 "diorama-0.15.1+26.3.jar",
-                "diorama-0.16.0+26.3.jar"
+                "diorama-0.16.0+26.3.jar",
+                "diorama-0.16.0+26.4.jar"
             ]
         },
         {
