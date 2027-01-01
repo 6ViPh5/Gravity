@@ -2302,6 +2302,13 @@
                     "req_user_type": null,
                     "dependencies": null,
                     "allowed_users": null
+                },
+                {
+                    "name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
+                    "display_name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
+                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.42.0-1.8.9_ornithe.jar",
+                    "sha1": "b4ca179a47594ded2288729d11bb74b556d38faf",
+                    "file_type": "mod"
                 }
             ],
             "req_user_type": null,
@@ -6436,6 +6443,20 @@
             "allowed_users": null
         },
         {
+            "name": "ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
+            "sha1": "356d82787bd461d9e057e0aedfdb5a874b43ec93",
+            "file_type": "mod",
+            "install_path": null,
+            "target_profiles": [
+                "pvp1.8.9"
+            ],
+            "display_name": "ViPhVisuals",
+            "req_user_type": null,
+            "dependencies": null,
+            "allowed_users": null
+        },
+        {
             "name": "Faithful 64x - Release 15.zip",
             "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/6QfM0mZq/Faithful%2064x%20-%20Release%2015.zip",
             "sha1": "b0e02f10d2e45151832360557fc84ddcc2b052e9",
@@ -7422,16 +7443,6 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
-        },
-        {
-            "name": "ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
-            "sha1": "356d82787bd461d9e057e0aedfdb5a874b43ec93",
-            "file_type": "mod",
-            "target_profiles": [
-                "pvp1.8.9"
-            ]
         }
     ]
 }
