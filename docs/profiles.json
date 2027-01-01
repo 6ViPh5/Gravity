@@ -2174,15 +2174,18 @@
                     "allowed_users": null
                 },
                 {
-                    "name": "smartsearch-1.2.2-ornithe.jar",
-                    "url": "https://cdn.modrinth.com/data/N5EQhK31/versions/93KATZ6d/smartsearch-1.2.2-ornithe.jar",
-                    "sha1": "dc50192fb900bf65c81665194d6d61d9975649fe",
+                    "name": "smartsearch-1.2.3+ornithe.jar",
+                    "url": "https://cdn.modrinth.com/data/N5EQhK31/versions/CjLje0kT/smartsearch-1.2.3%2Bornithe.jar",
+                    "sha1": "dc315b4539c406e55eeae3e08c371635e1ffe0a7",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
                     "req_user_type": null,
                     "dependencies": null,
-                    "allowed_users": null
+                    "allowed_users": null,
+                    "replaces": [
+                        "smartsearch-1.2.2-ornithe.jar"
+                    ]
                 },
                 {
                     "name": "pylon-0.3.3.jar",
@@ -7426,10 +7429,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-2.10.0-1.8.9_ornithe.jar",
+            "name": "ViPhVisuals-2.11.0-1.8.9_ornithe.jar",
             "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.10.0-1.8.9_ornithe.jar",
-            "sha1": "9f2012cc4e0ff1f5fb58fa03fa4fff3fb68b7c5b",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.11.0-1.8.9_ornithe.jar",
+            "sha1": "50dc9a1683c89d62241183dc79aef8d4a46827be",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
