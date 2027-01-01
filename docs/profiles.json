@@ -565,6 +565,9 @@
                     ]
                 }
             ],
+            "req_user_type": null,
+            "allowed_users": null,
+            "is_upcoming": null,
             "group": "Vanilla"
         },
         {
@@ -1755,9 +1758,9 @@
                     ]
                 },
                 {
-                    "name": "vanillahud-3.5.27+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/Z19zo37b/vanillahud-3.5.27%2B1.8.9.jar",
-                    "sha1": "683b9a2ae8219b176f3e8926d29f2680cbf97510",
+                    "name": "vanillahud-3.5.28+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/UJv1di4N/vanillahud-3.5.28%2B1.8.9.jar",
+                    "sha1": "8ec79fe3bb76a665e53b20bd3cab8901c8f45b7c",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -1767,7 +1770,8 @@
                     "replaces": [
                         "vanillahud-3.5.22+1.8.9.jar",
                         "vanillahud-3.5.25+1.8.9.jar",
-                        "vanillahud-3.5.26+1.8.9.jar"
+                        "vanillahud-3.5.26+1.8.9.jar",
+                        "vanillahud-3.5.27+1.8.9.jar"
                     ]
                 },
                 {
@@ -2288,17 +2292,6 @@
                         "polyplus-2.7.13+1.8.9.jar",
                         "polyplus-2.8.0+1.8.9.jar"
                     ]
-                },
-                {
-                    "name": "ViPhClient-2.40.0-1.8.9_ornithe.jar",
-                    "url": "https://github.com/6ViPh5/Gravity/raw/refs/heads/main/docs/mods/pvp1.8/ViPhClient-2.40.0-1.8.9_ornithe.jar",
-                    "sha1": "2baec656d43b1b4cbd2e4fd1400a05a2b4f9a67d",
-                    "file_type": "mod",
-                    "install_path": null,
-                    "display_name": "ViPhClient-2.40.0-1.8.9_ornithe.jar",
-                    "req_user_type": null,
-                    "dependencies": null,
-                    "allowed_users": null
                 },
                 {
                     "name": "ViPhClient-2.42.0-1.8.9_ornithe.jar",
@@ -6445,20 +6438,6 @@
             "allowed_users": null
         },
         {
-            "name": "ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.8.0-1.8.9_ornithe.jar",
-            "sha1": "356d82787bd461d9e057e0aedfdb5a874b43ec93",
-            "file_type": "mod",
-            "install_path": null,
-            "target_profiles": [
-                "pvp1.8.9"
-            ],
-            "display_name": "ViPhVisuals",
-            "req_user_type": null,
-            "dependencies": null,
-            "allowed_users": null
-        },
-        {
             "name": "Faithful 64x - Release 15.zip",
             "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/6QfM0mZq/Faithful%2064x%20-%20Release%2015.zip",
             "sha1": "b0e02f10d2e45151832360557fc84ddcc2b052e9",
@@ -7445,6 +7424,16 @@
             "allowed_users": null,
             "pack_mode": "install",
             "pack_order": 6
+        },
+        {
+            "name": "ViPhVisuals-2.10.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisuals",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.10.0-1.8.9_ornithe.jar",
+            "sha1": "9f2012cc4e0ff1f5fb58fa03fa4fff3fb68b7c5b",
+            "file_type": "mod",
+            "target_profiles": [
+                "pvp1.8.9"
+            ]
         }
     ]
 }
