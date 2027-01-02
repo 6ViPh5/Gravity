@@ -2271,9 +2271,9 @@
                     ]
                 },
                 {
-                    "name": "polyplus-2.8.1+1.8.9.jar",
-                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/xCC9lsAA/polyplus-2.8.1%2B1.8.9.jar",
-                    "sha1": "c3958919757a81ce0901ef8239c520201975d40f",
+                    "name": "polyplus-2.8.2+1.8.9.jar",
+                    "url": "https://cdn.modrinth.com/data/Iw9mZi4a/versions/XhrqJYxH/polyplus-2.8.2%2B1.8.9.jar",
+                    "sha1": "aaaa6fbc9cb56a9e70315bb9c393a19408ab3fd6",
                     "file_type": "mod",
                     "install_path": null,
                     "display_name": null,
@@ -2293,7 +2293,8 @@
                         "polyplus-2.7.11+1.8.9.jar",
                         "polyplus-2.7.12+1.8.9.jar",
                         "polyplus-2.7.13+1.8.9.jar",
-                        "polyplus-2.8.0+1.8.9.jar"
+                        "polyplus-2.8.0+1.8.9.jar",
+                        "polyplus-2.8.1+1.8.9.jar"
                     ]
                 },
                 {
@@ -7429,10 +7430,10 @@
             "pack_order": 6
         },
         {
-            "name": "ViPhVisuals-2.12.0-1.8.9_ornithe.jar",
-            "display_name": "ViPhVisuals",
-            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.12.0-1.8.9_ornithe.jar",
-            "sha1": "d64bae792f1ccbfd902dc8a55f7fe90cd800890e",
+            "name": "ViPhVisuals-2.13.0-1.8.9_ornithe.jar",
+            "display_name": "ViPhVisual",
+            "url": "https://github.com/6ViPh5/Gravity/releases/download/mods/ViPhVisuals-2.13.0-1.8.9_ornithe.jar",
+            "sha1": "4150244ccf1b6fe957ff0bd43422e0edebf68060",
             "file_type": "mod",
             "target_profiles": [
                 "pvp1.8.9"
